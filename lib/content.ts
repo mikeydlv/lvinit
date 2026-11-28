@@ -238,6 +238,19 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+    title: "The 215 Beltway Trail Now Goes Under Charleston: What Changed for Summerlin Walkers and Riders",
+    dek: "Clark County built trail tunnels under Charleston at the 215, so Beltway Trail users no longer cross eight lanes at the interchange. What was built, what it cost and what's still unconfirmed.",
+    byline: "LVINIT Editorial",
+    date: "November 2026",
+    publishedAt: "2026-11-28",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-WESTERN-BELTWAY-TRAIL-CHARLESTON-UNDERCROSSING. No LVINIT photography
+    // of the undercrossing yet, so the card renders its designed fallback.
+    href: "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+  },
+  {
     slug: "nevada-dmv-silverado-office-henderson-closed-south-las-vegas",
     title: "The Henderson DMV Is Gone. What to Know About Nevada’s New Silverado DMV in the South Valley",
     dek: "Nevada DMV closed its Henderson office and moved it, plus CDL services, into one big new office off Valley View. Where it is, hours, appointments and what you can skip the trip for.",
