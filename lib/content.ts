@@ -238,6 +238,19 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "va-dental-clinic-roseman-henderson-veterans",
+    title: "Henderson Now Has a VA Dental Clinic: What Veterans Should Know About the New Clinic at Roseman",
+    dek: "VA Southern Nevada opened a five-chair dental clinic for eligible veterans inside Roseman University's dental school on Sunset Way. Where it is, who qualifies and how to ask about an appointment.",
+    byline: "LVINIT Editorial",
+    date: "November 2026",
+    publishedAt: "2026-11-30",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-ROSEMAN-VA-DENTAL-CLINIC-HENDERSON. No LVINIT photography of the
+    // clinic yet, so the card renders its designed fallback.
+    href: "/guides/va-dental-clinic-roseman-henderson-veterans",
+  },
+  {
     slug: "west-flamingo-senior-center-expansion-spring-valley-las-vegas",
     title: "West Flamingo Senior Center Just Got Bigger: What Changed for 50+ Residents in Spring Valley",
     dek: "Clark County added about 2,400 square feet and remodeled the interior of the senior center at Flamingo and Jones. What was built, what it offers adults 50 and older, and what's still unconfirmed.",
