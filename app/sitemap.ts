@@ -268,6 +268,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/northwest-regional-park-log-cabin-el-capitan-las-vegas`,
+      lastModified: new Date("2026-12-01"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/west-flamingo-senior-center-expansion-spring-valley-las-vegas`,
       lastModified: new Date("2026-11-29"),
       changeFrequency: "monthly",

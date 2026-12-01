@@ -238,6 +238,23 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "northwest-regional-park-log-cabin-el-capitan-las-vegas",
+    title: "A 147-Acre Regional Park Is Planned for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan",
+    dek: "Planning Commission approved the city's Northwest Regional Park 7-0; City Council votes Dec. 16. What Phase 1 includes, from a dog park to an amphitheater, and what isn't settled yet.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-01",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-NORTHWEST-REGIONAL-PARK-LOG-CABIN-EL-CAPITAN (PC minutes + staff
+    // report read). Card image = LVINIT drone still near Monument Hills
+    // (northwest area context, not the park site; the article says so).
+    image: "/images/editorial/monument-hills-new-homes-aerial-desert-mountains.jpg",
+    imageAlt:
+      "Aerial of new single-story homes with solar panels bordering open desert in northwest Las Vegas, with a mountain range on the horizon.",
+    href: "/guides/northwest-regional-park-log-cabin-el-capitan-las-vegas",
+  },
+  {
     slug: "va-dental-clinic-roseman-henderson-veterans",
     title: "Henderson Now Has a VA Dental Clinic: What Veterans Should Know About the New Clinic at Roseman",
     dek: "VA Southern Nevada opened a five-chair dental clinic for eligible veterans inside Roseman University's dental school on Sunset Way. Where it is, who qualifies and how to ask about an appointment.",
