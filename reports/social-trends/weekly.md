@@ -1,33 +1,34 @@
 # LVINIT Weekly Trend Summary
-WEEK ENDING: 2026-11-23
+WEEK ENDING: 2026-11-30
 
-_Built from 7 daily reports: 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23. Discovery only — nothing has been published._
+_Built from 7 daily reports: 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30. Discovery only — nothing has been published._
 
 # BEST CONTENT OPPORTUNITIES THIS WEEK
 
-1. **Texas real estate firm kicks off $110M senior housing project in Henderson** — 30/40, P2 — STRONG OPPORTUNITY, UNDER CONSTRUCTION  
-Full write-up: 2026-11-18-local-trends.md
+1. **Ward 2 Looks Forward To The Holidays** — 27/40, P3 — WATCH / POSSIBLE, RUMORED / UNCONFIRMED  
+Full write-up: 2026-11-24-local-trends.md
 
-2. **Ward 6 Holiday Happenings + More Updates - Nov. 19, 2026** — 28/40, P2 — STRONG OPPORTUNITY, PROPOSED  
-Full write-up: 2026-11-19-local-trends.md
+2. **Henderson Animal Protection Services Kicks off ‘Home for the Holidays’ Pet Adoption Event** — 27/40, P3 — WATCH / POSSIBLE, RUMORED / UNCONFIRMED  
+Full write-up: 2026-11-25-local-trends.md
 
-3. **Roseman University breaks ground on Summerlin medical simulation building** — 28/40, P2 — STRONG OPPORTUNITY, UNDER CONSTRUCTION  
-Full write-up: 2026-11-20-local-trends.md
+3. **Developer Files Plans for Costco-Anchored Shopping Center in Northwest Las Vegas** — 27/40, P3 — WATCH / POSSIBLE, PROPOSED  
+Full write-up: 2026-11-25-local-trends.md
 
 # BEST FIELD SHOOT
 
-**Texas real estate firm kicks off $110M senior housing project in Henderson** — 30/40, P2 — STRONG OPPORTUNITY, UNDER CONSTRUCTION  
-Where: The site itself in Henderson — confirm the location from the source before driving out.  
-Full write-up: 2026-11-18-local-trends.md
+**Ward 2 Looks Forward To The Holidays** — 27/40, P3 — WATCH / POSSIBLE, RUMORED / UNCONFIRMED  
+Where: The site itself in City of Las Vegas — confirm the location from the source before driving out.  
+Full write-up: 2026-11-24-local-trends.md
 
 # BEST CAROUSEL
 
-Nothing this week earned this slot.
+**Harry Reid Airport Lifts Connector Tunnel Lane Closures as Thanksgiving Travel Rush Kicks Off Across Las Vegas** — 25/40, P3 — WATCH / POSSIBLE, RUMORED / UNCONFIRMED  
+Full write-up: 2026-11-24-local-trends.md
 
 # BEST SHORT-FORM VIDEO
 
-**Ward 6 Holiday Happenings + More Updates - Nov. 19, 2026** — 28/40, P2 — STRONG OPPORTUNITY, PROPOSED  
-Full write-up: 2026-11-19-local-trends.md
+**Henderson Animal Protection Services Kicks off ‘Home for the Holidays’ Pet Adoption Event** — 27/40, P3 — WATCH / POSSIBLE, RUMORED / UNCONFIRMED  
+Full write-up: 2026-11-25-local-trends.md
 
 # BEST LONG-FORM VIDEO
 
@@ -35,13 +36,13 @@ Nothing this week earned this slot.
 
 # BEST LVINIT ARTICLE
 
-**Roseman University breaks ground on Summerlin medical simulation building** — 28/40, P2 — STRONG OPPORTUNITY, UNDER CONSTRUCTION  
-Angle: Possible update to /guides/summerlin-parkway-trail-summerlin-las-vegas  
-Full write-up: 2026-11-20-local-trends.md
+**Developer Files Plans for Costco-Anchored Shopping Center in Northwest Las Vegas** — 27/40, P3 — WATCH / POSSIBLE, PROPOSED  
+Angle: Possible update to /guides/hualapai-grand-teton-police-substation-park-northwest-las-vegas  
+Full write-up: 2026-11-25-local-trends.md
 
 # TOP EMERGING NEIGHBORHOOD
 
-**Clark County** — 11 topics this week: Two Nevada state lawmakers step down ahead of legislative session; Road traffic victims honored during Clark County ceremony; Clark County Wins Urban Land Institute Nevada Award For Spring Mountain Redevelopment Plan; U.S. loses measles elimination status, Clark County vaccination rate remains below recommended level
+**Clark County** — 3 topics this week: E-bike sparks blaze at east Las Vegas apartment complex; Sixth rider death in Clark County this month spurs push for safety classes at CSN; Clark County plans school closures, mergers as enrollment continues dropping
 
 # TOP AUDIENCE QUESTION
 
@@ -49,8 +50,8 @@ No clear, recurring audience question surfaced this week.
 
 # TOP DEVELOPMENT TO WATCH
 
-**Texas real estate firm kicks off $110M senior housing project in Henderson** — UNDER CONSTRUCTION, 30/40, Henderson. First seen 2026-11-18; last change 2026-11-18.  
-Rules-only mode — source summary: Austin-based Investcor Development held a ceremonial groundbreaking Tuesday for a 234-unit senior housing complex.
+**Ward 2 Looks Forward To The Holidays** — RUMORED / UNCONFIRMED, 27/40, City of Las Vegas. First seen 2026-11-24; last change 2026-11-24.  
+Rules-only mode — source summary: What's New in Ward 2 Residents of Ward 2, Thanksgiving is almost here and so is the end of my service to you as your councilwoman. Amidst this cheerful season of giving and gratitude, I am filled with joy as I reflect upon the 14 months I have had to serve Ward 2 and the city of Las Vegas. From Breakfast Buzz to Small Business Spotlights and ribbon cuttings, each of our events and interactions have served to grow my love for this ward and its residents. No matter who you are or where you live in Ward 2, whether it be in a house, apartment, condo or rented room, know that you are represented at
 
 # ONE THING MIKEY SHOULD NOT WASTE TIME ON
 
