@@ -238,6 +238,23 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+    title: "Is a Costco Coming to Skye Canyon? What's Planned at Skye Canyon Park Drive and I-11, and Why City Staff Say No",
+    dek: "A 24-acre shopping center anchored by a store labeled Costco goes to Planning Commission Dec. 8 with a staff denial recommendation. The sticking point is Brent Lane, next to two elementary schools.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-02",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-COSTCO-SKYE-CANYON-I11 (Dec. 8 PC agenda + staff report read). Card
+    // image = LVINIT drone still of Sunstone model homes (master plan
+    // context, not the shopping center site; the article says so).
+    image: "/images/editorial/sunstone-northwest-las-vegas-model-homes-aerial.jpg",
+    imageAlt:
+      "Aerial view of a new-home model complex at Sunstone in northwest Las Vegas, with graded lots and mountains beyond.",
+    href: "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+  },
+  {
     slug: "northwest-regional-park-log-cabin-el-capitan-las-vegas",
     title: "A 147-Acre Regional Park Is Planned for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan",
     dek: "Planning Commission approved the city's Northwest Regional Park 7-0; City Council votes Dec. 16. What Phase 1 includes, from a dog park to an amphitheater, and what isn't settled yet.",
