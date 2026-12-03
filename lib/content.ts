@@ -238,6 +238,23 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "driverless-uber-las-vegas-motional-robotaxi",
+    title: "Driverless Ubers Are Now Live in Las Vegas: How It Works, How to Opt In (or Say No), and What We Still Don't Know",
+    dek: "Motional's IONIQ 5 robotaxis now run on Uber in Las Vegas with nobody in the driver's seat. Which rides can match you with one, how to opt in or switch, and what hasn't been published.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-03",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-MOTIONAL-UBER-FULLY-DRIVERLESS-LV (Motional Dec. 2 release read).
+    // Card image = LVINIT still of I-15 and the south Strip (context only,
+    // no robotaxi shown; the article says so).
+    image: "/images/editorial/las-vegas-strip-i15-high-rise-window-view.jpg",
+    imageAlt:
+      "High-rise window view of I-15 traffic beside Las Vegas Strip resorts including New York-New York and the Luxor pyramid.",
+    href: "/guides/driverless-uber-las-vegas-motional-robotaxi",
+  },
+  {
     slug: "costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
     title: "Is a Costco Coming to Skye Canyon? What's Planned at Skye Canyon Park Drive and I-11, and Why City Staff Say No",
     dek: "A 24-acre shopping center anchored by a store labeled Costco goes to Planning Commission Dec. 8 with a staff denial recommendation. The sticking point is Brent Lane, next to two elementary schools.",
