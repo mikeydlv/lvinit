@@ -245,6 +245,23 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "arts-district-robotaxi-charging-yard-main-street-las-vegas",
+    title: "A Robotaxi Charging Yard Is Coming to Main Street in the Arts District. Here's What Las Vegas Approved",
+    dek: "The City Council voted 7-0 to allow a gated, 24-hour EV charging lot for passenger fleet vehicles between Main and Commerce, north of Charleston. What's planned, what the city required, and what's still unknown.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-04",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar assignment
+    // LR-ARTS-DISTRICT-ROBOTAXI-CHARGING-YARD (Dec. 2 action minutes + staff
+    // report read). Card image = Mikey's July 2026 Main Street photo
+    // (neighborhood context, not the approved lot; the article says so).
+    image: "/images/features/downtown-arts-district-main-street-shops.webp",
+    imageAlt:
+      "Shaded Main Street sidewalk in the Las Vegas Arts District with pedestrians, parked cars and storefronts. Neighborhood context, not the approved charging-yard site.",
+    href: "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+  },
+  {
     slug: "driverless-uber-las-vegas-motional-robotaxi",
     title: "Driverless Ubers Are Now Live in Las Vegas: How It Works, How to Opt In (or Say No), and What We Still Don't Know",
     dek: "Motional's IONIQ 5 robotaxis now run on Uber in Las Vegas with nobody in the driver's seat. Which rides can match you with one, how to opt in or switch, and what hasn't been published.",

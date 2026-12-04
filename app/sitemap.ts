@@ -273,6 +273,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/driverless-uber-las-vegas-motional-robotaxi`,
       lastModified: new Date("2026-12-03"),
       changeFrequency: "monthly",
