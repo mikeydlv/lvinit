@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildStoryMetadata, type StoryMeta } from "@/lib/story";
-import { StoryPage, StoryLede, StorySection } from "@/components/story";
+import {
+  StoryPage,
+  StoryLede,
+  StorySection,
+  StoryGallery,
+} from "@/components/story";
 
 // ---------------------------------------------------------------------------
 // NEW & NOTEWORTHY — Life Time Durango, 8555 W. Sunset Rd, southwest Las Vegas
@@ -37,6 +42,9 @@ import { StoryPage, StoryLede, StorySection } from "@/components/story";
 // the Life Time Durango building and outdoor pool area before opening,
 // uploaded to public/images/hero/. Alt text describes only what's visible.
 // Still no Life Time renderings (rights not confirmed).
+// Inline photo (added 2026-12-03, right after the lede): Mikey's closer drone
+// shot of the front entrance and outdoor pools, so readers get a clear look
+// at the building the hero text overlays.
 // ---------------------------------------------------------------------------
 
 const PATH = "/guides/life-time-durango-opening-southwest-las-vegas";
@@ -45,6 +53,9 @@ const TITLE =
 const HERO = "/images/hero/life-time-durango-club-drone-southwest-las-vegas.webp";
 const HERO_ALT =
   "Drone view of the Life Time Durango club in southwest Las Vegas before opening: the stone-and-glass Life Time building with palm trees out front, a new parking lot, and an outdoor pool area with waterslides and shade cabanas, with a freeway, office buildings and mountains beyond under a cloudy sky.";
+const CLUB = "/images/life-time-durango-club-entrance-pools-drone-southwest-las-vegas.webp";
+const CLUB_ALT =
+  "Closer drone view of the Life Time Durango club before opening: the main entrance with LifeCafe and LifeSpa signs behind a row of palm trees, the outdoor pools and waterslides to the right, work trucks and lifts out front, and a new parking lot in the foreground, with the Durango casino tower and mountains in the distance.";
 const linkCls =
   "text-lvinit-blue underline underline-offset-4 decoration-transparent hover:decoration-lvinit-blue";
 const extCls = "text-lvinit-blue underline underline-offset-4";
@@ -117,6 +128,18 @@ export default function LifeTimeDurangoPage() {
       <StoryLede
         kicker="New & Noteworthy"
         lead="If you've driven past Durango and Sunset lately, you've seen it: the huge new building on the southeast corner, across Sunset from IKEA. It's Life Time Durango, and Life Time's own location page now says it's arriving December 14. The company describes it as a 128,000-square-foot athletic country club on 15 acres, with indoor and outdoor pools, indoor pickleball, kids space and coworking under one roof."
+      />
+
+      <StoryGallery
+        columns={1}
+        images={[
+          {
+            src: CLUB,
+            alt: CLUB_ALT,
+            caption:
+              "Life Time Durango from the air before opening, with the outdoor pools and waterslides on the right.",
+          },
+        ]}
       />
 
       <StorySection heading="What it is and where">
