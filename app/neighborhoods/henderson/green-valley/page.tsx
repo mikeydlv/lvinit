@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Container from "@/components/ui/Container";
 import { buildStoryMetadata, type StoryMeta } from "@/lib/story";
@@ -82,6 +83,7 @@ const PHOTOS: {
   hero: { src: string; alt: string; width: number; height: number } | null;
   district: GalleryImage[];
   residential: GalleryImage[];
+  forum: GalleryImage | null;
 } = {
   hero: {
     src: "/images/hero/the-district-green-valley-ranch-henderson-sculpture-hero.webp",
@@ -105,6 +107,12 @@ const PHOTOS: {
   ],
   // Reserved for Mikey's residential-street stills (see handoff). Empty = hidden.
   residential: [],
+  // Inline in #weekday, under the Multigen / library / arena paragraph.
+  forum: {
+    src: "/images/lees-family-forum.png",
+    alt: "The front of Lee’s Family Forum in Henderson under a blue sky, with the arena name across the facade, The Saddlery and ticket office signs, glass entry doors, an American flag on a tall pole, and a palm on the left.",
+    caption: "Lee’s Family Forum, at 200 S. Green Valley Pkwy.",
+  },
 };
 
 const meta: StoryMeta = {
@@ -658,6 +666,24 @@ export default function GreenValleyPage() {
           errand-and-exercise stop for a lot of Green Valley, whichever part
           you live in.
         </p>
+        {PHOTOS.forum && (
+          <figure className="mt-8">
+            <div className="relative aspect-[16/9] w-full overflow-hidden bg-lvinit-lightgray">
+              <Image
+                src={PHOTOS.forum.src}
+                alt={PHOTOS.forum.alt}
+                fill
+                sizes="(max-width: 768px) 100vw, 680px"
+                className="object-cover"
+              />
+            </div>
+            {PHOTOS.forum.caption && (
+              <figcaption className="mt-3 text-caption text-lvinit-warmgray">
+                {PHOTOS.forum.caption}
+              </figcaption>
+            )}
+          </figure>
+        )}
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
           Trails along Paseo Verde
