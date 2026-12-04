@@ -433,8 +433,11 @@ export const guides: Guide[] = [
     publishedAt: "2026-11-20",
     category: "Local Feature",
     // Built by the LVINIT Daily Publisher from Local Radar assignment
-    // LR-LIFE-TIME-DURANGO. No LVINIT photography of the club yet, so the
-    // card renders its designed non-photographic fallback.
+    // LR-LIFE-TIME-DURANGO. Card image = Mikey's drone photo of the club
+    // (same image as the article hero).
+    image: "/images/hero/life-time-durango-club-drone-southwest-las-vegas.webp",
+    imageAlt:
+      "Drone view of the Life Time Durango club in southwest Las Vegas before opening: the stone-and-glass Life Time building with palm trees out front, a new parking lot, and an outdoor pool area with waterslides and shade cabanas, with a freeway, office buildings and mountains beyond under a cloudy sky.",
     href: "/guides/life-time-durango-opening-southwest-las-vegas",
   },
   {

@@ -341,7 +341,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides/life-time-durango-opening-southwest-las-vegas`,
-      lastModified: new Date("2026-11-20"),
+      lastModified: new Date("2026-12-03"),
       changeFrequency: "monthly",
       priority: 0.7,
     },

@@ -33,16 +33,18 @@ import { StoryPage, StoryLede, StorySection } from "@/components/story";
 // investment/construction cost ($29M is unverified); the RJ's 125,500 sq ft
 // figure; grand-opening event details and hours; history of the site; any
 // claim the club is open; any claim LVINIT toured it; any endorsement.
-// IMAGERY — No Life Time or Durango/Sunset photography exists in the image
-// library and no first-party media was added before this run. Photoless
-// StoryHero and no card image, per the standard fallback. No Life Time
-// renderings (rights not confirmed) and no generic southwest aerials standing
-// in for this site.
+// IMAGERY — Hero and card image (added 2026-12-03): Mikey's own drone photo of
+// the Life Time Durango building and outdoor pool area before opening,
+// uploaded to public/images/hero/. Alt text describes only what's visible.
+// Still no Life Time renderings (rights not confirmed).
 // ---------------------------------------------------------------------------
 
 const PATH = "/guides/life-time-durango-opening-southwest-las-vegas";
 const TITLE =
   "Life Time Durango Is Set to Open Dec. 14. Here's What's Going Into the Big Club Across From IKEA";
+const HERO = "/images/hero/life-time-durango-club-drone-southwest-las-vegas.webp";
+const HERO_ALT =
+  "Drone view of the Life Time Durango club in southwest Las Vegas before opening: the stone-and-glass Life Time building with palm trees out front, a new parking lot, and an outdoor pool area with waterslides and shade cabanas, with a freeway, office buildings and mountains beyond under a cloudy sky.";
 const linkCls =
   "text-lvinit-blue underline underline-offset-4 decoration-transparent hover:decoration-lvinit-blue";
 const extCls = "text-lvinit-blue underline underline-offset-4";
@@ -53,8 +55,12 @@ const meta: StoryMeta = {
   description:
     "Life Time says its 128,000-square-foot Durango club at Durango and Sunset, across from IKEA, is arriving Dec. 14. Pools, pickleball, kids space and coworking: what's planned and what isn't public yet.",
   path: PATH,
+  image: HERO,
+  imageWidth: 1872,
+  imageHeight: 907,
+  imageAlt: HERO_ALT,
   datePublished: "2026-11-20",
-  dateModified: "2026-11-20",
+  dateModified: "2026-12-03",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -74,6 +80,8 @@ export default function LifeTimeDurangoPage() {
         headline: TITLE,
         subheadline:
           "The building at Durango and Sunset has a date. Here's what Life Time says is inside, who it's for, and what still isn't public.",
+        image: HERO,
+        imageAlt: HERO_ALT,
         backLink: { label: "All guides", href: "/guides" },
       }}
       relatedStories={{
@@ -292,9 +300,10 @@ export default function LifeTimeDurangoPage() {
             confirm one from a primary source, so I&rsquo;m leaving it out.
           </li>
           <li>
-            <span className="text-lvinit-black">Photos.</span> There are no
-            LVINIT photos of the club yet, so this page has no imagery rather
-            than a rendering or a stand-in from somewhere else.
+            <span className="text-lvinit-black">What the photo shows.</span>{" "}
+            The drone shot at the top is mine, taken before opening. It shows
+            the outside of the building and pool area only, not anything
+            inside.
           </li>
         </ul>
       </StorySection>
