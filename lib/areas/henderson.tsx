@@ -263,6 +263,7 @@ export const mapOmitted = [
 export const communities: AreaCommunity[] = [
   {
     name: "Green Valley",
+    href: "/neighborhoods/henderson/green-valley",
     where: "West-central Henderson, around Green Valley Pkwy between I-215 and Horizon Ridge Pkwy",
     summary:
       "Southern Nevada's first master-planned community, and it beat Summerlin to it by twelve years. American Nevada Corporation started planning in 1973 and held the grand opening on 24 October 1978. The master community covers 8,400 acres, which makes it larger than several whole cities elsewhere.",
@@ -275,6 +276,8 @@ export const communities: AreaCommunity[] = [
   },
   {
     name: "Green Valley Ranch",
+    // Covered as one of the three parts in the Green Valley guide.
+    href: "/neighborhoods/henderson/green-valley#parts",
     where: "South of Green Valley proper, around Paseo Verde Pkwy and Green Valley Pkwy",
     summary:
       "A newer community inside the Green Valley master community's boundaries, begun in 1994. People use the two names interchangeably and they are not interchangeable: Green Valley Ranch is a part of Green Valley, roughly sixteen years younger.",
