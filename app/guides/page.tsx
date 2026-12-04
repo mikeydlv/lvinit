@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import GuideCard from "@/components/GuideCard";
-import { publishedGuides } from "@/lib/content";
+import { guidesIndex } from "@/lib/content";
 import { SITE_URL } from "@/lib/story";
 
 // ---------------------------------------------------------------------------
@@ -46,7 +46,7 @@ export default function GuidesIndexPage() {
           </p>
 
           <div className="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-            {publishedGuides.map((guide) => (
+            {guidesIndex.map((guide) => (
               <GuideCard key={guide.slug} guide={guide} headingLevel="h2" />
             ))}
           </div>

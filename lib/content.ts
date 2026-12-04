@@ -182,6 +182,13 @@ export type Guide = {
    * homepage feed and `/guides` — while still living in the registry.
    */
   status?: "published" | "draft";
+  /**
+   * Temporary editorial pin. A pinned guide is moved to the top of the
+   * `/guides` index (`guidesIndex`) regardless of its date. It does NOT
+   * change `publishedAt`, the homepage "Latest" feed, or the sitemap.
+   * Remove the flag to unpin.
+   */
+  pinned?: boolean;
   pullQuote?: string;
   /**
    * The card image, in /public/images. Either a real photograph of this story
@@ -432,6 +439,9 @@ export const guides: Guide[] = [
     date: "November 2026",
     publishedAt: "2026-11-20",
     category: "Local Feature",
+    // Pinned to the top of /guides at Mikey's request (2026-12-03), ahead of
+    // the Dec. 14 opening. Remove `pinned` to return it to date order.
+    pinned: true,
     // Built by the LVINIT Daily Publisher from Local Radar assignment
     // LR-LIFE-TIME-DURANGO. Card image = Mikey's drone photo of the club
     // (same image as the article hero).
@@ -1736,6 +1746,15 @@ export const publishedGuides: Guide[] = guides
     return byDate !== 0 ? byDate : a.index - b.index;
   })
   .map(({ guide }) => guide);
+
+/**
+ * The `/guides` index order: pinned guides first (in `publishedGuides`
+ * order), then everything else newest first.
+ */
+export const guidesIndex: Guide[] = [
+  ...publishedGuides.filter((guide) => guide.pinned),
+  ...publishedGuides.filter((guide) => !guide.pinned),
+];
 
 /** The newest `count` published guides — what "Latest from LVINIT" renders. */
 export function latestGuides(count = 3): Guide[] {
