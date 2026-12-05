@@ -273,6 +273,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/las-vegas-convention-center-lot-outdoor-events-siegel`,
+      lastModified: new Date("2026-12-05"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas`,
       lastModified: new Date("2026-12-04"),
       changeFrequency: "monthly",
