@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "las-vegas-convention-center-lot-outdoor-events-siegel",
+    title: "The Big Empty Lot Between the Strip and the Convention Center Is Approved for Outdoor Events",
+    dek: "Clark County voted 7-0 to let a Siegel company use the nearly 10-acre paved lot at Las Vegas Blvd and Convention Center Dr for live entertainment, food-truck events, pop-ups and parking. What's planned, what staff pushed back on, and what's unknown.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-05",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar fallback
+    // LR-SIEGEL-LVCC-LOT-FAIRGROUND (Legistar Dec. 2 action + staff report
+    // read). No first-party photo of the lot exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug las-vegas-convention-center-lot-outdoor-events-siegel \
+    //     --category "Local Feature" --subject "Convention Center Lot" \
+    //     --out lvcc-lot-outdoor-events-editorial-cover.webp
+    image: "/images/covers/lvcc-lot-outdoor-events-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/las-vegas-convention-center-lot-outdoor-events-siegel",
+  },
+  {
     slug: "arts-district-robotaxi-charging-yard-main-street-las-vegas",
     title: "A Robotaxi Charging Yard Is Coming to Main Street in the Arts District. Here's What Las Vegas Approved",
     dek: "The City Council voted 7-0 to allow a gated, 24-hour EV charging lot for passenger fleet vehicles between Main and Commerce, north of Charleston. What's planned, what the city required, and what's still unknown.",
@@ -1709,7 +1728,7 @@ export const guides: Guide[] = [
   {
     slug: "municipal-gym-downtown-summerlin",
     title: "Municipal Gym Is Coming to Downtown Summerlin: What We Know Before the Nov. 2 Founding Sale",
-    dek: "The Mark Wahlberg-backed gym is headed to 2315 Summa Drive, with a one-day Founding Members sale Nov. 2 and an early 2027 opening. Posted rates, terms and what's unconfirmed.",
+    dek: "The Mark Wahlberg-backed gym at 2315 Summa Drive now opens Dec. 29, 2026, per Wahlberg's announcement. Posted rates, terms and what's unconfirmed.",
     byline: "LVINIT Editorial",
     date: "October 2026",
     publishedAt: "2026-10-29",

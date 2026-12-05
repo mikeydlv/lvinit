@@ -22,7 +22,9 @@ import {
 // - News 3, Nov 14, 2024: 32,000 sq ft former Bed Bath & Beyond space, south
 //   end of the center; first Municipal Gym; EoS Fitness; then expected to open
 //   by 2026; amenity list (2024).
-// DELIBERATELY OMITTED: firm opening date, whether the 2024 square footage and
+// UPDATE 2026-12-05 (Daily Publisher secondary action): Dec 29, 2026 opening
+// per Fox5 Dec 2 (Wahlberg social video, attributed). Hours/event unpublished.
+// DELIBERATELY OMITTED: whether the 2024 square footage and
 // amenity list are unchanged, contract/fee terms beyond the posted page,
 // celebrity quotes, anything from the unread Review-Journal piece.
 // IMAGERY — Hero is the LVINIT-supplied storefront photo at 2315 Summa Drive
@@ -62,7 +64,7 @@ const meta: StoryMeta = {
   imageHeight: 736,
   imageAlt: HERO_ALT,
   datePublished: "2026-10-29",
-  dateModified: "2026-10-29",
+  dateModified: "2026-12-05",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -119,7 +121,7 @@ export default function MunicipalGymDowntownSummerlinPage() {
     >
       <StoryLede
         kicker="New & Noteworthy"
-        lead="Municipal Gym, the fitness brand tied to actor Mark Wahlberg, is coming to Downtown Summerlin at 2315 Summa Drive. It is not open. Opening is listed as early 2027, and a one-day, online-only Founding Members sale is set for Monday, November 2. Here's what the official page and local reporting actually say."
+        lead="Municipal Gym, the fitness brand tied to actor Mark Wahlberg, is coming to Downtown Summerlin at 2315 Summa Drive. It is not open. Update, Dec. 5: Wahlberg announced in a social video that it opens Monday, December 29, 2026, earlier than the early 2027 timeline first reported (Fox5, Dec. 2). The one-day, online-only Founding Members sale ran Monday, November 2. Here's what the official page and local reporting actually say."
       />
 
       <StorySection heading="What's confirmed">
@@ -132,10 +134,10 @@ export default function MunicipalGymDowntownSummerlinPage() {
             former Bed Bath &amp; Beyond space on the south end of the center.
           </li>
           <li>
-            <span className="text-lvinit-black">When:</span> early 2027, per
-            Fox5. In 2024 News 3 reported it was expected to open by 2026, so
-            the timeline has slipped. The official page says only
-            &ldquo;Coming Soon.&rdquo;
+            <span className="text-lvinit-black">When:</span> Monday, December
+            29, 2026, according to a social video from Mark Wahlberg reported
+            by Fox5 on Dec. 2. Fox5 had earlier reported early 2027. The
+            official page doesn&rsquo;t list an opening date.
           </li>
           <li>
             <span className="text-lvinit-black">The preview:</span> a free
@@ -252,11 +254,10 @@ export default function MunicipalGymDowntownSummerlinPage() {
       <StorySection muted heading="What's still unconfirmed">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">A firm opening date.</span>{" "}
-            &ldquo;Early 2027&rdquo; is what Fox5 reported. The storefront
-            window graphics in the photo above read &ldquo;late winter
-            2026,&rdquo; which looks older than that report, so I&rsquo;m
-            going with the later, published timeline.
+            <span className="text-lvinit-black">Opening-day details.</span>{" "}
+            The Dec. 29 date comes from Wahlberg&rsquo;s announcement as
+            reported by Fox5. Hours and any grand-opening event haven&rsquo;t
+            been published.
           </li>
           <li>
             <span className="text-lvinit-black">The final amenity list.</span>{" "}
@@ -293,6 +294,19 @@ export default function MunicipalGymDowntownSummerlinPage() {
               rel="noopener noreferrer"
             >
               municipalgym.com
+            </a>
+          </li>
+          <li>
+            <span className="text-lvinit-black">Fox5</span>, &ldquo;Mark
+            Wahlberg announces opening date for Municipal Gym in
+            Summerlin,&rdquo; Dec. 2, 2026.{" "}
+            <a
+              href="https://www.fox5vegas.com/2026/12/02/mark-wahlberg-announces-opening-date-municipal-gym-summerlin/"
+              className={extCls}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              fox5vegas.com
             </a>
           </li>
           <li>
