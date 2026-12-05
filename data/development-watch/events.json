@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": {
     "01c19f40d9a1": {
       "id": "DEV-2026-11-11-004",
@@ -6208,11 +6208,15 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-20",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-20",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-05",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -6751,6 +6755,53 @@
           "NOT_MATERIAL",
           "NOT_NEW",
           "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "81ca595f276b": {
+      "id": "DEV-2026-12-05-001",
+      "fingerprint": "81ca595f276b",
+      "entity_id": "DEV-GRAND-CANYON",
+      "entity_name": "Grand Canyon",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-05",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 33,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/loophole-in-fees-closing-jan-1-at-grand-canyon-10-other-national-parks",
+          "authority": 8,
+          "published": "2026-12-05T00:19:27.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW"
         ],
         "queued": []
       }
@@ -7323,11 +7374,15 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-20",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-20",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-05",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -7663,11 +7718,15 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-10-20",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-20",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-05",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -9332,9 +9391,9 @@
       "status": "under construction",
       "prior_status": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-10-16",
-      "times_seen": 1,
-      "lifecycle": "RESOLVED",
+      "last_seen": "2026-12-05",
+      "times_seen": 2,
+      "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
           "date": "2026-10-16",
@@ -9343,6 +9402,10 @@
         {
           "date": "2026-12-02",
           "lifecycle": "RESOLVED (aged out)"
+        },
+        {
+          "date": "2026-12-05",
+          "lifecycle": "PERSISTING"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -9361,6 +9424,12 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU0xNmZsWlBQdm5iNGZvMm1VaDhYaWhUQWk2OTlEZTJRWFJhdHpTeGk3WnhENUQ5VWV5MEt1VEJ6eUc0OC1URnJFVERva0F4Q05xdkpGZzlmQTR3ekdmVU1FZ3RseWpEN0NTc2RzampZMHFXTDNRUDZEQW5idDVTVGx5UkhlbkY3dFFVZGhVYVdWTlpxYlJ5YkNYVFViN2ZUUzhpQ3dkQU83M2tqRnNiVVNPSzY",
           "authority": 8,
           "published": "2026-10-16T00:27:29.000Z"
+        },
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZHdOVGliVWRuWHhmZFB1MlM1dk1IZlEwN0J5cDgtNnM2QUpJeW04ZGRORWYzVTVuVWxLWmQ1NF8yUVE0TjAxRmNUbHMtR0ZkSkJKaEJJVEY0cE5GNVZuZ0JWLVU3akR0SjI1S21VY2JWYjdtNW93T1BGeFdvRWhZaFhTc3c1bUtkcGVzU1N6U1NlVTRpT1dGcVZYNS03bm9xUDdpaDFVY0x6dmZCaXhIdmlhdUtFVVpYT0JUX2V2NEprLXNIUDloaXhR",
+          "authority": 8,
+          "published": "2026-12-01T16:29:30.000Z"
         }
       ],
       "superseded_by": null,
@@ -9371,6 +9440,7 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
