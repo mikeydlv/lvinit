@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/vegas-loop-downtown-las-vegas-tunnel-expansion`,
+      lastModified: new Date("2026-12-06"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas`,
       lastModified: new Date("2026-12-04"),
       changeFrequency: "monthly",

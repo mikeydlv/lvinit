@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "vegas-loop-downtown-las-vegas-tunnel-expansion",
+    title: "The Vegas Loop Just Got Approval to Tunnel Under More of Downtown Las Vegas. Here's Where",
+    dek: "The city Planning Commission voted 6-0 to add Grand Central Parkway, West Carson, a Charleston-to-Main stretch and the Sahara corridor to where Loop tunnels may run. What was approved, what wasn't, and where the project stands.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-06",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar fallback #2
+    // LR-VEGAS-LOOP-DOWNTOWN-TUNNEL-EXPANSION-2026 (Nov. 10 PC action minutes
+    // + staff report read). No first-party photo of these streets exists, so
+    // it carries a generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug vegas-loop-downtown-las-vegas-tunnel-expansion \
+    //     --category "Local Feature" --subject "Vegas Loop Downtown" \
+    //     --out vegas-loop-downtown-editorial-cover.webp
+    image: "/images/covers/vegas-loop-downtown-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/vegas-loop-downtown-las-vegas-tunnel-expansion",
+  },
+  {
     slug: "las-vegas-convention-center-lot-outdoor-events-siegel",
     title: "The Big Empty Lot Between the Strip and the Convention Center Is Approved for Outdoor Events",
     dek: "Clark County voted 7-0 to let a Siegel company use the nearly 10-acre paved lot at Las Vegas Blvd and Convention Center Dr for live entertainment, food-truck events, pop-ups and parking. What's planned, what staff pushed back on, and what's unknown.",
