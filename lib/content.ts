@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas",
+    title: "K.O. Knudson Middle School Could Get a New Campus on St. Louis Avenue. Here's What CCSD Is Proposing",
+    dek: "CCSD wants to clear the East St. Louis Avenue swing campus and build a new 195,900-square-foot middle school to replace the 1961 Knudson campus on Atlantic Street. What's planned, the traffic changes, and the Dec. 8 hearing.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-07",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-KO-KNUDSON-MIDDLE-SCHOOL-REPLACEMENT-ST-LOUIS (Dec 8 PC agenda +
+    // staff report read). No first-party photo of either campus exists, so
+    // it carries a generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug ko-knudson-middle-school-new-campus-st-louis-avenue \
+    //     --category "Local Feature" --subject "Knudson Middle School" \
+    //     --out ko-knudson-middle-school-editorial-cover.webp
+    image: "/images/covers/ko-knudson-middle-school-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas",
+  },
+  {
     slug: "vegas-loop-downtown-las-vegas-tunnel-expansion",
     title: "The Vegas Loop Just Got Approval to Tunnel Under More of Downtown Las Vegas. Here's Where",
     dek: "The city Planning Commission voted 6-0 to add Grand Central Parkway, West Carson, a Charleston-to-Main stretch and the Sahara corridor to where Loop tunnels may run. What was approved, what wasn't, and where the project stands.",
