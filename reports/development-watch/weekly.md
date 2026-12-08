@@ -1,18 +1,16 @@
-# LVINIT Development Watch — week ending 2026-11-30
+# LVINIT Development Watch — week ending 2026-12-07
 
-_7 daily report(s)._
+_6 daily report(s)._
 
 - **1 meaningful change**
-- 5 monitor items
+- 3 monitor items
 - 0 source conflicts
-- 1513 duplicate/noise items suppressed (2 duplicate events, 1511 gate noise, 0 routine agenda items) · 3117 unchanged documents skipped
+- 1775 duplicate/noise items suppressed (8 duplicate events, 1767 gate noise, 0 routine agenda items) · 3018 unchanged documents skipped
 
 ## Meaningful changes
-- **DEV-2026-11-26-001** Wells Park — first time this project has been seen · 54/100 · Medium · ADD_TO_NEIGHBORHOOD_GUIDE → /neighborhoods/henderson
+- **DEV-2026-12-07-001** Peaks — proposed → partially open · 71/100 · High · UPDATE_EXISTING_ARTICLE → /guides/summerlin-vs-henderson-vs-southwest-las-vegas
 
 ## Monitor
-- DEV-2026-11-24-001 NASA's Johnson Space Center — filed · Medium
-- DEV-2026-11-25-001 Unnamed residential (Henderson) — "Adopt a furry friend at 'Home for the Holidays' event" — unclear · Low
-- DEV-2026-11-25-002 Unnamed mixed use (Northwest Las Vegas) — "Developer Files Plans for Costco-Anchored Shopping Center in Northwest Las Vegas" — proposed · Low
-- DEV-2026-11-28-001 Unnamed residential (Clark County) — "Clark County Opens Welcome Home Land Trust Applications" — partially open · Low
-- DEV-2026-11-30-001 Cadence — proposed · Medium
+- DEV-2026-12-03-001 Death Valley National Park — under construction · Medium
+- DEV-2026-12-04-001 Unnamed residential (Las Vegas (valley-wide)) — "Boyd sells former casino site for nearly $29M after housing project lands approvals" — approved · Low
+- DEV-2026-12-07-002 Unnamed employment (Las Vegas (valley-wide)) — "$137 million in tax breaks approved for 4 Nevada data centers" — approved · Low
