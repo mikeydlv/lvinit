@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/i-215-westbound-widening-stephanie-to-i-11-henderson`,
+      lastModified: new Date("2026-12-08"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas`,
       lastModified: new Date("2026-12-07"),
       changeFrequency: "monthly",
