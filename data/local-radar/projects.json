@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "local-radar",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "projects": {
     "LR-CHILDRENS-HOSPITAL-HARRY-REID": {
       "name": "Intermountain Health Felicia and Ben Horowitz Children's Hospital",
@@ -1235,9 +1235,9 @@
     "LR-WAYNE-NEWTON-CASA-DE-SHENANDOAH-77-LOTS-APPROVAL": {
       "name": "Casa de Shenandoah (Wayne Newton's former ranch): 77-lot Blue Heron subdivision approved",
       "first_discovered": "2026-11-20",
-      "last_checked": "2026-12-06",
+      "last_checked": "2026-12-08",
       "classification": "WRITE (update to existing coverage)",
-      "status": "Re-checked Legistar event 3037: item 27 (VS-26-0573) Approved; items 28-30 (WS, PUD, TM) still show no action. Stays CONDITIONAL.",
+      "status": "Legistar Web API returned 403 again tonight. Not re-checked. Stays CONDITIONAL.",
       "importantDate": "2026-11-18",
       "sources": [
         "https://clark.legistar.com/View.ashx?M=A&ID=1461746&GUID=9DAFE3CF-DD93-4996-98F2-9EE8ABD86C3A",
@@ -1269,7 +1269,8 @@
         "2026-11-30: Legistar API shows item 27 (VS-26-0573) Approved; items 28-30 (the 77-lot PUD/TM/WS) have no recorded action yet. Still CONDITIONAL.",
         "2026-12-01: Legistar Web API re-read (event 3037): item 27 still Approved; items 28-30 (WS-26-0572, PUD-26-0571, TM-26-500130) still show no recorded action; minutes still Draft. Unchanged; stays CONDITIONAL.",
         "2026-12-02: Items 28-30 still unrecorded.",
-        "2026-12-06: Re-checked Legistar event 3037: item 27 (VS-26-0573) Approved; items 28-30 (WS, PUD, TM) still show no action. Stays CONDITIONAL."
+        "2026-12-06: Re-checked Legistar event 3037: item 27 (VS-26-0573) Approved; items 28-30 (WS, PUD, TM) still show no action. Stays CONDITIONAL.",
+        "2026-12-08: Legistar Web API returned 403 again tonight. Not re-checked. Stays CONDITIONAL."
       ]
     },
     "LR-WEST-FLAMINGO-SENIOR-CENTER-EXPANSION": {
@@ -1767,9 +1768,9 @@
     "LR-RED-ROCK-LEGACY-TRAIL-SR159-UNDERCROSSING": {
       "name": "Red Rock Legacy Trail undercrossing at SR 159 (trail through the wash under the existing bridges)",
       "first_discovered": "2026-11-28",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-08",
       "classification": "WRITE",
-      "status": "Not used Dec 6 (Publisher needed a new URL). Unchanged; READY fallback #1 (update). Legistar unreachable tonight.",
+      "status": "Not re-read tonight (Clark County Legistar Web API still 403/unavailable). Remains READY update; now fallback #2.",
       "importantDate": "2026-12-01",
       "sources": [
         "https://www.clarkcountynv.gov/assets/documents/business/business_opportunities/608038-26-sdj.pdf",
@@ -1795,7 +1796,8 @@
         "2026-12-02: Dec 1 BCC item 8: no recorded action yet.",
         "2026-12-04: Contract awarded; resolves the prior CONDITIONAL.",
         "2026-12-06: Promoted to tomorrow's READY primary (update). Re-checked Legistar event 3029 tonight: item 8 itself now shows no per-item action, but SEC. 5 'CONSENT AGENDA: Items No. 5 through No. 24' is recorded Approved/Pass (mover McCurdy), so item 8 was approved as part of the consent block. Live guide on main still has no undercrossing mention (checked 812a9d8). NTP date still unpublished.",
-        "2026-12-07: Not used Dec 6 (Publisher needed a new URL). Unchanged; READY fallback #1 (update). Legistar unreachable tonight."
+        "2026-12-07: Not used Dec 6 (Publisher needed a new URL). Unchanged; READY fallback #1 (update). Legistar unreachable tonight.",
+        "2026-12-08: Not re-read tonight (Clark County Legistar Web API still 403/unavailable). Remains READY update; now fallback #2."
       ]
     },
     "LR-GLADIUS-SHOW-NUISANCE-ORDER": {
@@ -2099,20 +2101,26 @@
         {
           "date": "2026-12-07",
           "classification": "WRITE"
+        },
+        {
+          "date": "2026-12-08",
+          "classification": "WRITE (article published)",
+          "note": "run 46"
         }
       ],
       "notes": [
         "2026-12-02: New; staff report READ. READY fallback #2.",
-        "2026-12-07: Promoted to READY primary (new URL). Dec 8 PC agenda + staff report re-read: still item 31, staff recommends approval."
+        "2026-12-07: Promoted to READY primary (new URL). Dec 8 PC agenda + staff report re-read: still item 31, staff recommends approval.",
+        "2026-12-08: PUBLISHED on main as PR #166 (aaea0bb) at /guides/ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas. Retired from the queue. The Dec 8 PC vote (item 31) happens Tue; a one-line outcome update is the follow-up."
       ],
       "sources": [
         "https://lasvegas.primegov.com/Public/CompiledDocument/62793",
         "https://lasvegas.primegov.com/Public/CompiledDocument/62792"
       ],
-      "last_checked": "2026-12-07",
-      "status": "Promoted to READY primary (new URL). Dec 8 PC agenda + staff report re-read: still item 31, staff recommends approval.",
+      "last_checked": "2026-12-08",
+      "status": "PUBLISHED on main as PR #166 (aaea0bb) at /guides/ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas. Retired from the queue. The Dec 8 PC vote (item 31) happens Tue; a one-line outcome update is the follow-up.",
       "importantDate": "2026-12-08",
-      "classification": "WRITE"
+      "classification": "WRITE (article published)"
     },
     "LR-IRON-MOUNTAIN-PLAZA-SKYE-VILLAGE": {
       "name": "Iron Mountain Plaza: 116,115 sq ft shopping center at Iron Mountain Rd & Skye Village Rd (26-0543, Pacific Classic, LLC)",
@@ -2296,9 +2304,9 @@
     "LR-FIRST-FRIDAY-PAUSE-ARTS-DISTRICT": {
       "name": "First Friday paused in the 18b Arts District (return targeted for Feb 2027); interim artist-led art crawls",
       "first_discovered": "2026-12-06",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-08",
       "classification": "WRITE (update to existing coverage)",
-      "status": "ffflv.org re-read: still paused, no return date. Arts District guide still not updated. READY fallback #2 (update).",
+      "status": "Not re-read tonight. Remains READY update; dropped from the two fallback slots in favour of a new-URL lead, kept as an alternate. Note: the new Charleston storm drain lead touches the same Arts District page context.",
       "importantDate": "2027-02-05",
       "sources": [
         "https://www.ffflv.org/",
@@ -2315,7 +2323,8 @@
       ],
       "notes": [
         "2026-12-06: New.",
-        "2026-12-07: ffflv.org re-read: still paused, no return date. Arts District guide still not updated. READY fallback #2 (update)."
+        "2026-12-07: ffflv.org re-read: still paused, no return date. Arts District guide still not updated. READY fallback #2 (update).",
+        "2026-12-08: Not re-read tonight. Remains READY update; dropped from the two fallback slots in favour of a new-URL lead, kept as an alternate. Note: the new Charleston storm drain lead touches the same Arts District page context."
       ]
     },
     "LR-EASTSIDE-CANNERY-ADJACENT-LENNAR": {
@@ -2357,6 +2366,60 @@
       ],
       "notes": [
         "2026-12-07: New. KTNV read; primary not read."
+      ]
+    },
+    "LR-I215-WB-WIDENING-STEPHANIE-I11-HENDERSON": {
+      "name": "I-215 Westbound Widening, Stephanie Street to I-11 (City of Henderson with NDOT)",
+      "first_discovered": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "classification": "WRITE",
+      "status": "[2026-12-08] NEW. Virtual public meeting opened Dec 7; in-person meeting Thu Dec 10, 5-7 p.m., Henderson Multigenerational Center (Rooms A/B, 250 S. Green Valley Pkwy). Comments until 5 p.m. Fri Jan 15, 2027. Design phase; construction summer 2027 to winter 2028 (official schedule graphic, \"subject to change\"). PRIMARY SOURCE READ AND VERIFIED (215stephanietoi11.com, all virtual-meeting pages plus the schedule and sound-wall graphics). Promoted to tomorrow's READY primary (new URL).",
+      "importantDate": "2026-12-10",
+      "sources": [
+        "https://215stephanietoi11.com/",
+        "https://215stephanietoi11.com/vpm1-project-history/",
+        "https://215stephanietoi11.com/vpm1-project-schedule/",
+        "https://215stephanietoi11.com/vpm1-i-215-mainline-widening/",
+        "https://215stephanietoi11.com/vpm1-ramp-modifications/",
+        "https://215stephanietoi11.com/vpm1-off-ramp-improvements/",
+        "https://215stephanietoi11.com/vpm1-sound-walls/",
+        "https://215stephanietoi11.com/vpm1-how-to-comment/",
+        "https://215stephanietoi11.com/vpm1-purpose-and-need/",
+        "https://fox5vegas.com/2026/12/07/public-invited-weigh-proposed-i-215-improvements-henderson/"
+      ],
+      "classification_history": [
+        {
+          "date": "2026-12-08",
+          "classification": "WRITE",
+          "note": "run 46"
+        }
+      ],
+      "notes": [
+        "2026-12-08: New. PRIMARY SOURCE READ AND VERIFIED."
+      ]
+    },
+    "LR-CHARLESTON-STORM-DRAIN-COMMERCE-MARYLAND": {
+      "name": "Charleston Storm Drain - Commerce St to Maryland Pkwy (CharMar), City of Las Vegas",
+      "first_discovered": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "classification": "BOTH",
+      "status": "[2026-12-08] NEW TO RADAR (project under way since Aug 11, 2025). Fox5 (Dec 7, read) reports the project has reached its halfway point; Commerce St near Charleston closed; Arts District flooded during construction in late Oct and early Dec. City Public Works Ongoing Projects page READ: $49M, Harber Company, start Aug 11, 2025, expected completion Fall 2027. READY fallback #1 (new URL).",
+      "importantDate": "2027 (Fall, per city)",
+      "sources": [
+        "https://www.lasvegasnevada.gov/Government/Departments/Public-Works/Ongoing-Projects",
+        "https://files.lasvegasnevada.gov/public-works/Charleston_Blvd_Projects/Charleston_StormDrain_Factsheet_June%202025.pdf",
+        "https://fox5vegas.com/2026/12/07/las-vegas-flood-control-project-reaches-halfway-point/",
+        "https://fox5vegas.com/2026/11/06/las-vegas-arts-district-business-owners-say-storm-drain-construction-is-cutting-into-sales/"
+      ],
+      "classification_history": [
+        {
+          "date": "2026-12-08",
+          "classification": "BOTH",
+          "note": "run 46"
+        }
+      ],
+      "notes": [
+        "2026-12-08: New. PRIMARY SOURCE READ AND VERIFIED (city project page and fact sheet); halfway milestone is secondary only.."
       ]
     }
   }
