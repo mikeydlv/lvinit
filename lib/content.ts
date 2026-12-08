@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "i-215-westbound-widening-stephanie-to-i-11-henderson",
+    title: "I-215 Through Henderson Could Get Another Westbound Lane From Stephanie to I-11. Here's the Plan",
+    dek: "Henderson and NDOT propose a new westbound lane, two-lane ramps at Gibson, Stephanie and Lake Mead Parkway, and new sound walls near Gibson. What's planned, the 2027-2028 timeline, and how to comment by Jan. 15.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-08",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-I215-WB-WIDENING-STEPHANIE-I11-HENDERSON (215stephanietoi11.com read
+    // 2026-12-08). Image is Mikey's own Aug 2026 drone still of I-215 in
+    // Henderson (same as the article hero); exact interchange not confirmed,
+    // so it is presented as the corridor, not the project segment.
+    image: "/images/editorial/henderson-freeway-interchange-retail-center-aerial.jpg",
+    imageAlt:
+      "Drone view of I-215 in Henderson with an overpass, fresh grading along the freeway shoulders, a retail center and neighborhoods, and mountains on the horizon.",
+    href: "/guides/i-215-westbound-widening-stephanie-to-i-11-henderson",
+  },
+  {
     slug: "ko-knudson-middle-school-new-campus-st-louis-avenue-las-vegas",
     title: "K.O. Knudson Middle School Could Get a New Campus on St. Louis Avenue. Here's What CCSD Is Proposing",
     dek: "CCSD wants to clear the East St. Louis Avenue swing campus and build a new 195,900-square-foot middle school to replace the 1961 Knudson campus on Atlantic Street. What's planned, the traffic changes, and the Dec. 8 hearing.",
