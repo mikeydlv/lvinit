@@ -245,6 +245,26 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates",
+    title: "Federal Land for $100 an Acre: The BLM Deals Behind Two Future Affordable Housing Sites in Las Vegas",
+    dek: "The BLM proposes selling 10 acres at Flamingo and Riley and 15 acres near Hickam Avenue to the county and city for $100 an acre, for housing for households at or below 80% of area median income. Where they are, what's unknown, and how to comment by Dec. 28 and Jan. 19.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-09",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-BLM-AFFORDABLE-LAND-SALES-FLAMINGO-RILEY-SILVER-DESERT (BLM release,
+    // both Federal Register notices and the county project guide read). No
+    // first-party photo of either parcel exists, so it carries a generated
+    // LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates \
+    //     --category "Local Feature" --subject "Affordable Housing Land" \
+    //     --out blm-affordable-housing-land-editorial-cover.webp
+    image: "/images/covers/blm-affordable-housing-land-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates",
+  },
+  {
     slug: "i-215-westbound-widening-stephanie-to-i-11-henderson",
     title: "I-215 Through Henderson Could Get Another Westbound Lane From Stephanie to I-11. Here's the Plan",
     dek: "Henderson and NDOT propose a new westbound lane, two-lane ramps at Gibson, Stephanie and Lake Mead Parkway, and new sound walls near Gibson. What's planned, the 2027-2028 timeline, and how to comment by Jan. 15.",
