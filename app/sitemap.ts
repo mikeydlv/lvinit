@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates`,
+      lastModified: new Date("2026-12-09"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/i-215-westbound-widening-stephanie-to-i-11-henderson`,
       lastModified: new Date("2026-12-08"),
       changeFrequency: "monthly",
