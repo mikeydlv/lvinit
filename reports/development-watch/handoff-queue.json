@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "fixture": false,
   "mode": "dry-run",
   "modeReason": "Publisher handoff is disabled in v1. Nothing reads this file; it shows what WOULD be handed over.",
@@ -9,45 +9,5 @@
     "id": "LVINIT-DevWatch",
     "fingerprint": "LVINIT-DevWatch-Fingerprint"
   },
-  "queue": [
-    {
-      "order": 1,
-      "id": "DEV-2026-12-07-001",
-      "fingerprint": "7933bc149853",
-      "entityId": "DEV-PEAKS",
-      "entityName": "Peaks",
-      "action": "UPDATE_EXISTING_ARTICLE",
-      "targetRoute": "/guides/summerlin-vs-henderson-vs-southwest-las-vegas",
-      "changeClass": "MATERIAL_UPDATE",
-      "change": [
-        "proposed → partially open"
-      ],
-      "status": {
-        "prior": "proposed",
-        "current": "partially open"
-      },
-      "score": 71,
-      "confidence": "High",
-      "primarySources": [
-        {
-          "name": "Summerlin news",
-          "url": "https://summerlin.com/agave-ridge-by-tri-pointe-homes-opens-in-summerlins-newest-village-la-madre-peaks",
-          "published": "2026-12-07T15:04:11.000Z"
-        }
-      ],
-      "otherSources": [],
-      "detected": "partial opening: proposed → partially open — “Agave Ridge by Tri Pointe Homes, offering four ultra contemporary […] Agave Ridge by Tri Pointe Homes, offering four ultra contemporary single-story floorplans from 2,779 to 3,842 square feet, is now open in La Madre Peaks, the newest village in the Summerlin® master planned community.”",
-      "verified": "Summerlin news (authority 5): “Agave Ridge by Tri Pointe Homes, offering four ultra contemporary […] Agave Ridge by Tri Pointe Homes, offering four ultra contemporary single-story floorplans from 2,779 to 3,842 square feet, is now open in La Madre Peaks, the newest village in the Summerlin® master planned community.” https://summerlin.com/agave-ridge-by-tri-pointe-homes-opens-in-summerlins-newest-village-la-madre-peaks",
-      "interpretation": "Peaks is moving from plans to something people can buy or rent, which changes housing supply in Summerlin now rather than later.",
-      "recommendation": "Update /guides/summerlin-vs-henderson-vs-southwest-las-vegas: Peaks is now \"partially open\". Re-verify against the primary source before changing any published status.",
-      "publisherInstructions": [
-        "Development Watch is a lead, not a source. Research every fact independently against current primary sources before writing.",
-        "Separate what the sources state from interpretation. Never infer 'under construction' from marketing language.",
-        "Follow LVINIT's Fair Housing rules: objective facts about housing, roads, amenities, location and unit types only.",
-        "When the work is committed, add these trailers:\nLVINIT-DevWatch: DEV-2026-12-07-001\nLVINIT-DevWatch-Fingerprint: 7933bc149853",
-        "Before starting, run `git log --grep` for that fingerprint; if a commit already carries it, stop.",
-        "If it cannot be done safely, stop and say why. Do not retry in a loop."
-      ]
-    }
-  ]
+  "queue": []
 }

@@ -1,0 +1,2252 @@
+{
+  "schema_version": 1,
+  "agent": "local-trends",
+  "date": "2026-12-08",
+  "fixture": false,
+  "mode": "rules",
+  "modeReason": "no ANTHROPIC_API_KEY is configured",
+  "model": null,
+  "counts": {
+    "read": 931,
+    "sourcesOk": 11,
+    "fresh": 151,
+    "judged": 17,
+    "alreadyReviewed": 448,
+    "deferred": 0
+  },
+  "usage": null,
+  "health": [
+    {
+      "id": "henderson-news",
+      "name": "City of Henderson newsroom",
+      "tier": "official",
+      "ok": false,
+      "status": 403,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "city-lv-news",
+      "name": "City of Las Vegas newsroom",
+      "tier": "official",
+      "ok": true,
+      "status": 200,
+      "items": 25,
+      "error": null
+    },
+    {
+      "id": "rj-business",
+      "name": "Las Vegas Review-Journal — Business",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "error": null
+    },
+    {
+      "id": "rj-local",
+      "name": "Las Vegas Review-Journal — Local",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "error": null
+    },
+    {
+      "id": "sun-business",
+      "name": "Las Vegas Sun — Business",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "error": null
+    },
+    {
+      "id": "sun-news",
+      "name": "Las Vegas Sun — News",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "error": null
+    },
+    {
+      "id": "vegas-inc",
+      "name": "Vegas Inc",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "error": null
+    },
+    {
+      "id": "ktnv",
+      "name": "KTNV 13 Action News",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 30,
+      "error": null
+    },
+    {
+      "id": "8newsnow",
+      "name": "8 News Now",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 18,
+      "error": null
+    },
+    {
+      "id": "news3lv",
+      "name": "News 3 Las Vegas",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 41,
+      "error": null
+    },
+    {
+      "id": "nevada-current",
+      "name": "Nevada Current",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 100,
+      "error": null
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit (r/vegas, r/LasVegas, r/henderson, r/summerlin)",
+      "tier": "social",
+      "ok": false,
+      "status": 404,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "google-news",
+      "name": "Google News search (41 targeted queries)",
+      "tier": "news",
+      "ok": true,
+      "status": 200,
+      "items": 597,
+      "error": null
+    }
+  ],
+  "topics": [
+    {
+      "key": "las-vegas-valley-wide-apartment-construction-cut-in-half-in-",
+      "isExisting": false,
+      "name": "Apartment construction cut in half in Las Vegas, report says",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "A. Real estate development",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 5,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: A new report from Rent Cafe shows that apartment construction in the valley has slowed considerably as economic pressures limit new development.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/buying-new-construction-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/buying-new-construction-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/casara-west-henderson-affordable-apartments",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-new-home-sales-july-2026",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-afa89747f9",
+          "title": "Apartment construction cut in half in Las Vegas, report says",
+          "sourceName": "Las Vegas Review-Journal — Business",
+          "url": "https://reviewjournal.com/business/housing/apartment-construction-cut-in-half-in-las-vegas-report-says-3924201",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "rj-business"
+        }
+      ],
+      "signals": [],
+      "total": 26,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-blm-proposes-land-sales-for-affordable",
+      "isExisting": false,
+      "name": "BLM proposes land sales for affordable housing in Las Vegas Valley",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "F. Relocation / cost of living",
+      "status": "PROPOSED",
+      "statusEvidence": "BLM proposes land sales for affordable housing in Las Vegas Valley.",
+      "statusEvidenceId": "c-551bc44f4e",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 5,
+        "conversation_potential": 2,
+        "visual_potential": 2,
+        "evergreen_value": 4,
+        "real_estate_connection": 4,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: BLM proposes land sales for affordable housing in Las Vegas Valley",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "talking-head Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": false,
+        "locationType": "",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "no shoot needed"
+      },
+      "articleOpportunity": "Possible update to /guides/gholson-landing-affordable-housing-east-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/gholson-landing-affordable-housing-east-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-housing-market",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/monument-hills-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-551bc44f4e",
+          "title": "BLM proposes land sales for affordable housing in Las Vegas Valley",
+          "sourceName": "FOX5 Vegas",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcklwZmNJc0VsaGZMOTUwUFdKT0hBdEhMd3dSSVhBaG9GMHpmUTIwaTVFeVhxeUFzeVVIcGdIX0FmV3l3RVBaNHIwbUt5N19OVEU3eFhaeWVoYnIxR0llNFBKWV9SeEFjZTZSekZYbXZvdElWYW8tOUo5T2g0ZjNDWkl5eGl0YllMOTJabVVQUjJVdXkxaWVhNmUyclRldw",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "google-news"
+        }
+      ],
+      "signals": [],
+      "total": 25,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcklwZmNJc0VsaGZMOTUwUFdKT0hBdEhMd3dSSVhBaG9GMHpmUTIwaTVFeVhxeUFzeVVIcGdIX0FmV3l3RVBaNHIwbUt5N19OVEU3eFhaeWVoYnIxR0llNFBKWV9SeEFjZTZSekZYbXZvdElWYW8tOUo5T2g0ZjNDWkl5eGl0YllMOTJabVVQUjJVdXkxaWVhNmUyclRldw",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-las-vegas-home-prices-down-2-7-year-ov",
+      "isExisting": false,
+      "name": "Las Vegas home prices down 2.7% year over year; condos fall 13%",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "A. Real estate development",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 3,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 5,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: The median price of an existing single-family home sold in Southern Nevada last month was $476,000, according to a report released this morning by Las Vegas Realtors.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/las-vegas-starter-home-prices-2026",
+      "existingContent": [
+        {
+          "route": "/guides/las-vegas-starter-home-prices-2026",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-home-prices-august-2026",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-home-prices-july-2026",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-44915415f8",
+          "title": "Las Vegas home prices down 2.7% year over year; condos fall 13%",
+          "sourceName": "Las Vegas Sun — News",
+          "url": "https://vegasinc.lasvegassun.com/news/2026/dec/08/las-vegas-home-prices-down-27-year-over-year-condo",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "sun-news"
+        },
+        {
+          "id": "c-b98859abac",
+          "title": "Las Vegas home prices lower than last year as November 2025 spike skews comparisons",
+          "sourceName": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/las-vegas-home-prices-lower-than-last-year-as-november-2025-spike-skews-comparisons",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "8newsnow"
+        }
+      ],
+      "signals": [],
+      "total": 27,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-las-vegas-city-planners-recommend-deny",
+      "isExisting": false,
+      "name": "Las Vegas city planners recommend denying 830 homes at former Citibank campus",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Efforts to redevelop two large pieces of land along West Sahara are facing opposition from Las Vegas planning officials.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/third-street-arts-campus-downtown-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/third-street-arts-campus-downtown-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-86987a9cb0",
+          "title": "Las Vegas city planners recommend denying 830 homes at former Citibank campus",
+          "sourceName": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/las-vegas-city-planners-recommend-denying-830-homes-at-former-citibank-campus",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "8newsnow"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-nba-commissioner-silver-league-officia",
+      "isExisting": false,
+      "name": "NBA commissioner Silver, league officials toured potential Las Vegas arena sites as expansion process nears end",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "APPROVED",
+      "statusEvidence": "The people, who were not authorized to speak publicly about the expansion process, spoke on the condition of anonymity.",
+      "statusEvidenceId": "c-dad6d9acac",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: NBA Commissioner Adam Silver and other league officials were in Las Vegas on Monday touring potential arena sites as the expansion process heads toward completion, multiple people with knowledge of the situation told the Review-Journal on Tuesday.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/nevada-dmv-silverado-office-henderson-closed-south-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/nevada-dmv-silverado-office-henderson-closed-south-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/casara-west-henderson-affordable-apartments",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-dad6d9acac",
+          "title": "NBA commissioner Silver, league officials toured potential Las Vegas arena sites as expansion process nears end",
+          "sourceName": "Las Vegas Review-Journal — Local",
+          "url": "https://reviewjournal.com/sports/nba/nba-commissioner-silver-league-officials-toured-potential-las-vegas-arena-sites-as-expansion-process-nears-end-3924239",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "rj-local"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://reviewjournal.com/sports/nba/nba-commissioner-silver-league-officials-toured-potential-las-vegas-arena-sites-as-expansion-process-nears-end-3924239",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-jade-promenade-groundbreaking-marks-ne",
+      "isExisting": false,
+      "name": "Jade Promenade groundbreaking marks new development planned for Las Vegas Chinatown",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "UNDER CONSTRUCTION",
+      "statusEvidence": "Jade Promenade groundbreaking marks new development planned for Las Vegas Chinatown.",
+      "statusEvidenceId": "c-14f8fcc92f",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: A long-vacant lot in Las Vegas’ Chinatown is getting a new purpose. Jade Promenade will bring restaurants, shops and specialty food businesses to the Spring Mountain corridor.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-14f8fcc92f",
+          "title": "Jade Promenade groundbreaking marks new development planned for Las Vegas Chinatown",
+          "sourceName": "KTNV 13 Action News",
+          "url": "https://ktnv.com/news/jade-promenade-groundbreaking-marks-new-development-planned-for-las-vegas-chinatown",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "ktnv"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://ktnv.com/news/jade-promenade-groundbreaking-marks-new-development-planned-for-las-vegas-chinatown",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-strip-las-vegas-chinatown-to-get-new-shopping-cent",
+      "isExisting": false,
+      "name": "Las Vegas’ Chinatown to get new shopping center",
+      "kind": "project",
+      "area": "Las Vegas Strip",
+      "category": "B. Neighborhood changes",
+      "status": "UNDER CONSTRUCTION",
+      "statusEvidence": "A local developer broke ground on a retail plaza in the popular commercial district west of the Strip.",
+      "statusEvidenceId": "c-28df7cdf0b",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 4,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: A local developer broke ground on a retail plaza in the popular commercial district west of the Strip.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Reel / TikTok / Short",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas Strip — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/las-vegas-convention-center-lot-outdoor-events-siegel",
+      "existingContent": [
+        {
+          "route": "/guides/las-vegas-convention-center-lot-outdoor-events-siegel",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/neighborhoods/downtown-arts-district",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-28df7cdf0b",
+          "title": "Las Vegas’ Chinatown to get new shopping center",
+          "sourceName": "Las Vegas Review-Journal — Business",
+          "url": "https://reviewjournal.com/business/vegas-business/building-las-vegas/las-vegas-chinatown-to-get-new-shopping-center-3924251",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "rj-business"
+        }
+      ],
+      "signals": [],
+      "total": 25,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://reviewjournal.com/business/vegas-business/building-las-vegas/las-vegas-chinatown-to-get-new-shopping-center-3924251",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "clark-county-charges-upgraded-for-las-vegas-civil-rights-lea",
+      "isExisting": false,
+      "name": "Charges upgraded for Las Vegas civil rights leader after victim's death",
+      "kind": "project",
+      "area": "Clark County",
+      "category": "D. Transportation / infrastructure",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 4,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 3,
+        "evergreen_value": 4,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: The Clark County District Attorney has upgraded the charges against a Las Vegas civil rights leader after a pedestrian died three days after a Nov. 7 crash.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Instagram carousel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": false,
+        "locationType": "",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "no shoot needed"
+      },
+      "articleOpportunity": "Possible update to /guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/blue-diamond-wash-trail-southwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/closing-costs-las-vegas-buyers",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-57c7b96f78",
+          "title": "Charges upgraded for Las Vegas civil rights leader after victim's death",
+          "sourceName": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/charges-upgraded-for-las-vegas-civil-rights-leader-after-victims-death",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "8newsnow"
+        }
+      ],
+      "signals": [],
+      "total": 25,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-las-vegas-tourism-stadium-boards-to-li",
+      "isExisting": false,
+      "name": "Las Vegas tourism, stadium boards to livestream meetings in 2027",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Las Vegas tourism, stadium boards to livestream meetings in 2027",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/hualapai-grand-teton-police-substation-park-northwest-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/hualapai-grand-teton-police-substation-park-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-nonfunctional-grass-ban-2027-fines-2028",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/summerlin-parkway-trail-summerlin-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-d0fc5cc001",
+          "title": "Las Vegas tourism, stadium boards to livestream meetings in 2027",
+          "sourceName": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/las-vegas-tourism-stadium-boards-to-livestream-meetings-in-2027",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "news3lv"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-report-date-set-for-owners-meeting-as-",
+      "isExisting": false,
+      "name": "Report: Date set for owners meeting as NBA commissioner tours Las Vegas arena sites",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "PROPOSED",
+      "statusEvidence": "ESPN says the expansion announcement could come soon, as the NBA board of governors will meet virtually on Wednesday, Dec.",
+      "statusEvidenceId": "c-d6286a5636",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Report: Date set for owners meeting as NBA commissioner tours Las Vegas arena sites",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/las-vegas-home-prices-july-2026",
+      "existingContent": [
+        {
+          "route": "/guides/las-vegas-home-prices-july-2026",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/casara-west-henderson-affordable-apartments",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-d6286a5636",
+          "title": "Report: Date set for owners meeting as NBA commissioner tours Las Vegas arena sites",
+          "sourceName": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/report-date-set-for-owners-meeting-as-nba-commissioner-tours-las-vegas-arena-sites",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "news3lv"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://news3lv.com/news/local/report-date-set-for-owners-meeting-as-nba-commissioner-tours-las-vegas-arena-sites",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-tom-holland-talks-las-vegas-golf-and-r",
+      "isExisting": false,
+      "name": "Tom Holland talks Las Vegas, golf and Raiders at Shadow Creek event",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "G. Local lifestyle",
+      "status": "PROPOSED",
+      "statusEvidence": "Tom Holland shares his love of Las Vegas, golf at Shadow Creek and plans for a possible Raiders game with Zendaya’s family during an exclusive interview.",
+      "statusEvidenceId": "c-a19eb4c5e7",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 4,
+        "real_estate_connection": 2,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Tom Holland talks about his love of Las Vegas, playing golf at Shadow Creek, a possible Raiders game with Zendaya’s family and his non-alcoholic beer brand.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Reel / TikTok / Short",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-convention-center-lot-outdoor-events-siegel",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/las-vegas-mortgage-rates",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-a19eb4c5e7",
+          "title": "Tom Holland talks Las Vegas, golf and Raiders at Shadow Creek event",
+          "sourceName": "Las Vegas Review-Journal — Local",
+          "url": "https://reviewjournal.com/sports/golf/tom-holland-talks-las-vegas-golf-and-raiders-at-shadow-creek-event-3924197",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "rj-local"
+        }
+      ],
+      "signals": [],
+      "total": 24,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://reviewjournal.com/sports/golf/tom-holland-talks-las-vegas-golf-and-raiders-at-shadow-creek-event-3924197",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-thunderbirds-to-perform-flyover-for-cf",
+      "isExisting": false,
+      "name": "Thunderbirds to perform flyover for CFP championship game in Las Vegas",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "D. Transportation / infrastructure",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 3,
+        "evergreen_value": 4,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Thunderbirds to perform flyover for CFP championship game in Las Vegas",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Instagram carousel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": false,
+        "locationType": "",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "no shoot needed"
+      },
+      "articleOpportunity": "Possible update to /guides/third-street-arts-campus-downtown-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/third-street-arts-campus-downtown-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-6d114c7552",
+          "title": "Thunderbirds to perform flyover for CFP championship game in Las Vegas",
+          "sourceName": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/thunderbirds-flyover-cfp-championship-game-las-vegas-college-football-playoff-allegiant-stadium-nevada-usaf-sports",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "news3lv"
+        }
+      ],
+      "signals": [],
+      "total": 24,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-sophie-cunningham-and-brock-bowers-vis",
+      "isExisting": false,
+      "name": "Sophie Cunningham and Brock Bowers Visit Las Vegas Restaurant",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "B. Neighborhood changes",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Sophie Cunningham and Brock Bowers Visit Las Vegas Restaurant",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Reel / TikTok / Short",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/binions-horseshoe-sign-neon-museum-relighting-downtown-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-7460aaedff",
+          "title": "Sophie Cunningham and Brock Bowers Visit Las Vegas Restaurant",
+          "sourceName": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0dCQWh2aTAxcHhLLUlzLTJpZnhYU2hKWTlNZDludGxzckNTYklBcDVrN2pXbk00U0tCMnhnSVZhM2tKWWoyZW9fWFJ2V2VZZjZ4LVZvRFgxTTFyMS1yQktYamxXcGFfYjEzOUxkaUpuM3BJaHhxb1Y0VDYzU0RGcFNCMDNzc195OWUxd2VES2tZMUVDSEZwcVV1TEdjUzFlZ3NtTWwwaHhMMkU",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "google-news"
+        }
+      ],
+      "signals": [],
+      "total": 24,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-las-vegas-children-deserve-the-best-we",
+      "isExisting": false,
+      "name": "Las Vegas' children deserve the best we can offer",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "G. Local lifestyle",
+      "status": "RUMORED / UNCONFIRMED",
+      "statusEvidence": null,
+      "statusEvidenceId": null,
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 4,
+        "real_estate_connection": 2,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: All parents prioritize our children's future, and it is so important that first-class assistance is there for every family in our community, or any community.",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Reel / TikTok / Short",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/hoa-fees-las-vegas-what-to-check",
+      "existingContent": [
+        {
+          "route": "/guides/hoa-fees-las-vegas-what-to-check",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/driverless-uber-las-vegas-motional-robotaxi",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "No source text states the project's status.",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-1a5a9e32bb",
+          "title": "Las Vegas' children deserve the best we can offer",
+          "sourceName": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/08/las-vegas-children-deserve-the-best-we-can-offer",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "sun-news"
+        }
+      ],
+      "signals": [],
+      "total": 24,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": null,
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-planned-tram-outage-at-las-vegas-airpo",
+      "isExisting": false,
+      "name": "Planned tram outage at Las Vegas airport",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "D. Transportation / infrastructure",
+      "status": "PROPOSED",
+      "statusEvidence": "Planned tram outage at Las Vegas airport.",
+      "statusEvidenceId": "c-1c980fe66d",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 4,
+        "conversation_potential": 2,
+        "visual_potential": 3,
+        "evergreen_value": 4,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Planned tram outage at Las Vegas airport",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "Instagram carousel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": false,
+        "locationType": "",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "no shoot needed"
+      },
+      "articleOpportunity": "Possible update to /guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/desert-pines-golf-course-redevelopment-east-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-1c980fe66d",
+          "title": "Planned tram outage at Las Vegas airport",
+          "sourceName": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1dmT2tXRmNDLXBPT1duQ1BSaVZxM2gxVkNhMnVNVDRlbjI4SkhLUm5EY1dNRlZIZ19UTW9mYVd2aTNOYUUtZE5vODBLLWdjYTV3a3ZpUUVNcVpuQ2E0a1dKRjlVY3lJNGpaTENQSjF6blpDclR1RFA1Y3JBSTFxeDJNN2tRem94SHfSAY8BQVVfeXFMTXVjS2tmdW1leFNNNlNYblZaMTNFOUtoMk4tNExyVnJHRDE2MlRIY2lSNW5yYTUyYXpielFLaFpaNGNITzlLUGlwZXc4Rlc4c21kNTlwSzFnUnQ3Ry1UNFpLQ2ZiS3hTOVJCTlJTVFM2QmhiRkJkc2FSWG81eG1zanpRVGVsU0N3bF96UkhoOVE",
+          "published": "2026-12-08",
+          "tier": "news",
+          "via": "google-news"
+        }
+      ],
+      "signals": [],
+      "total": 24,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1dmT2tXRmNDLXBPT1duQ1BSaVZxM2gxVkNhMnVNVDRlbjI4SkhLUm5EY1dNRlZIZ19UTW9mYVd2aTNOYUUtZE5vODBLLWdjYTV3a3ZpUUVNcVpuQ2E0a1dKRjlVY3lJNGpaTENQSjF6blpDclR1RFA1Y3JBSTFxeDJNN2tRem94SHfSAY8BQVVfeXFMTXVjS2tmdW1leFNNNlNYblZaMTNFOUtoMk4tNExyVnJHRDE2MlRIY2lSNW5yYTUyYXpielFLaFpaNGNITzlLUGlwZXc4Rlc4c21kNTlwSzFnUnQ3Ry1UNFpLQ2ZiS3hTOVJCTlJTVFM2QmhiRkJkc2FSWG81eG1zanpRVGVsU0N3bF96UkhoOVE",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    },
+    {
+      "key": "las-vegas-valley-wide-las-vegas-baseball-stadium-entrance-pl",
+      "isExisting": false,
+      "name": "Las Vegas Baseball Stadium Entrance Plan Collapses After Funding Fight",
+      "kind": "project",
+      "area": "Las Vegas (valley-wide)",
+      "category": "C. Major development / redevelopment",
+      "status": "PROPOSED",
+      "statusEvidence": "Las Vegas Baseball Stadium Entrance Plan Collapses After Funding Fight.",
+      "statusEvidenceId": "c-cf8fcc48b7",
+      "materialNewInfo": false,
+      "whatChanged": "",
+      "scores": {
+        "local_relevance": 3,
+        "relocation_value": 3,
+        "conversation_potential": 2,
+        "visual_potential": 4,
+        "evergreen_value": 3,
+        "real_estate_connection": 3,
+        "novelty": 2,
+        "lvinit_fit": 3
+      },
+      "whyItMatters": "Rules-only mode — source summary: Las Vegas Baseball Stadium Entrance Plan Collapses After Funding Fight",
+      "whyPeopleCare": "Needs Mikey's angle (rules-only mode cannot judge audience).",
+      "hook": "Needs Mikey's angle (rules-only mode does not write hooks).",
+      "bestFormat": "field-report Reel",
+      "secondaryFormats": [
+        "LVINIT article"
+      ],
+      "flywheel": [],
+      "fieldShoot": {
+        "recommended": true,
+        "locationType": "The site itself in Las Vegas (valley-wide) — confirm the location from the source before driving out.",
+        "shots": [],
+        "drone": "",
+        "aRoll": "",
+        "urgency": "shoot this month"
+      },
+      "articleOpportunity": "Possible update to /guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+      "existingContent": [
+        {
+          "route": "/guides/arts-district-robotaxi-charging-yard-main-street-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        },
+        {
+          "route": "/guides/costco-skye-canyon-park-drive-i-11-northwest-las-vegas",
+          "action": "internal link",
+          "note": "Related by area/topic (rules match)."
+        }
+      ],
+      "missingConfirmation": "",
+      "promotionTrigger": "",
+      "sources": [
+        {
+          "id": "c-cf8fcc48b7",
+          "title": "Las Vegas Baseball Stadium Entrance Plan Collapses After Funding Fight",
+          "sourceName": "Yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb29QVllMVTE5b0pia1hFSjktdk4zMFBJeTB0YlRLX2tJUmlVTk4wbU9UbmdGeWliWFhPcjgtYzRhTnpNRUNKdWRzdnNxTGZsUWpwX0NFVGRiWm44MENKdXFxcGIyWFE4alFUNmxIWHlDTE9sdXpyaHNCanotNkRMZXNKQmZFZ05hWVRrSWJ1aGp5ejBMR2ZZRE1HSDFKY2tXMkQzUDNqZGRvYWNrNmV3VXFXd1BYeW5idThXU3g4ZHFOZERxM1hz",
+          "published": "2026-12-07",
+          "tier": "news",
+          "via": "google-news"
+        }
+      ],
+      "signals": [],
+      "total": 23,
+      "band": "P3",
+      "priority": "P3",
+      "capped": null,
+      "statusEvidenceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb29QVllMVTE5b0pia1hFSjktdk4zMFBJeTB0YlRLX2tJUmlVTk4wbU9UbmdGeWliWFhPcjgtYzRhTnpNRUNKdWRzdnNxTGZsUWpwX0NFVGRiWm44MENKdXFxcGIyWFE4alFUNmxIWHlDTE9sdXpyaHNCanotNkRMZXNKQmZFZ05hWVRrSWJ1aGp5ejBMR2ZZRE1HSDFKY2tXMkQzUDNqZGRvYWNrNmV3VXFXd1BYeW5idThXU3g4ZHFOZERxM1hz",
+      "surface": true,
+      "surfaceReasons": [
+        "new"
+      ],
+      "statusNote": null
+    }
+  ],
+  "rejected": [],
+  "filtered": [
+    {
+      "title": "NOFO: FY27 BUILD Grant Program",
+      "url": "https://content.govdelivery.com/accounts/NVLASVEGAS/bulletins/43598ba",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "City of Las Vegas newsroom"
+    },
+    {
+      "title": "Medicaid work rules could push more unhoused Nevadans into ERs, strain local clinics",
+      "url": "https://nevadacurrent.com/2026/12/08/medicaid-work-rules-could-push-more-unhoused-nevadans-into-ers-strain-local-clinics",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Nevada Current"
+    },
+    {
+      "title": "Immigration orders to leave the country hit a record spike at 95%",
+      "url": "https://nevadacurrent.com/2026/12/08/repub/immigration-orders-to-leave-the-country-hit-a-record-spike-at-95",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Nevada Current"
+    },
+    {
+      "title": "Feds move toward listing rare Nevada wetland plant as endangered",
+      "url": "https://nevadacurrent.com/2026/12/08/feds-move-toward-listing-rare-nevada-wetland-plant-as-endangered",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Nevada Current"
+    },
+    {
+      "title": "States seek new momentum for businesses to pay ‘fair share’ of Medicaid",
+      "url": "https://nevadacurrent.com/2026/12/08/states-seek-new-momentum-for-businesses-to-pay-fair-share-of-medicaid",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Nevada Current"
+    },
+    {
+      "title": "La financiación encabeza la lista de retos para las pequeñas empresas de Nevada, según una encuesta anual",
+      "url": "https://lasvegassun.com/news/2026/dec/08/la-financiacin-encabeza-la-lista-de-retos-para-las",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — Business"
+    },
+    {
+      "title": "Las Vegas rescue cares for dog abandoned in desert with massive tumor",
+      "url": "https://8newsnow.com/news/local-news/las-vegas-rescue-cares-for-dog-abandoned-in-desert-with-massive-tumor",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Las Vegas police investigate armored truck robbery near the Strip",
+      "url": "https://8newsnow.com/news/local-news/las-vegas-police-investigate-armored-truck-robbery-near-the-strip",
+      "reason": "crime / public safety",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Republicans pursue different paths to avoid a government shutdown, complicating prospects",
+      "url": "https://lasvegassun.com/news/2026/dec/08/republicans-pursue-different-paths-to-avoid-a-gove",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Commentary: Nevada asked me to serve. Now I have to prove I did — again.",
+      "url": "https://nevadacurrent.com/2026/12/08/nevada-asked-me-to-serve-now-i-have-to-prove-i-did-again",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Nevada Current"
+    },
+    {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+      "url": "https://lasvegassun.com/news/2026/dec/08/chinese-ceo-working-on-behalf-of-megaspeed-diverte",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "US civil rights agency drops 60-year-old requirement for companies to report demographic data",
+      "url": "https://lasvegassun.com/news/2026/dec/08/us-civil-rights-agency-drops-60-year-old-requireme",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Fed expected to raise interest rates again as inflation stays above target",
+      "url": "https://news3lv.com/news/local/fed-expected-to-raise-interest-rates-again-as-inflation-stays-above-target",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Cortez Masto, Luján, Padilla and Gallego press Congress for paths to citizenship",
+      "url": "https://news3lv.com/news/local/cortez-masto-lujan-padilla-and-gallego-press-congress-for-paths-to-citizenship",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Las Vegas police arrest 17-year-old in deadly east valley shooting",
+      "url": "https://news3lv.com/news/local/las-vegas-police-arrest-17-year-old-in-deadly-east-valley-shooting",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Suspect extradited to Las Vegas to face murder and robbery charges in deadly shooting case",
+      "url": "https://news3lv.com/news/local/suspect-extradited-to-las-vegas-to-face-murder-and-robbery-charges-in-deadly-shooting-case",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "MAGNET, Kingman police seize THC vapes and drugs; two booked on felony charges",
+      "url": "https://news3lv.com/news/local/magnet-kingman-police-seize-thc-vapes-and-drugs-two-booked-on-felony-charges",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Terry Fator stacks the season with a new novel, new song and Vegas holiday shows",
+      "url": "https://news3lv.com/news/local/terry-fator-brings-a-very-terry-christmas-to-south-point-with-winston-in-tow",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Hawaii Pacific University's Las Vegas campus lands physical therapy doctorate",
+      "url": "https://lasvegassun.com/news/2026/dec/08/las-vegas-campus-of-hawaii-pacific-university-land",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Teenager arrested, charged with open murder in east Las Vegas Valley homicide, police say",
+      "url": "https://reviewjournal.com/crime/homicides/teenager-arrested-charged-with-open-murder-in-east-las-vegas-valley-homicide-police-say-3924273",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Review-Journal — Local"
+    },
+    {
+      "title": "Metro police: Woman sold car, changed cellphone after deadly hit-and-run",
+      "url": "https://8newsnow.com/crime/metro-police-woman-sold-car-changed-cellphone-after-deadly-hit-and-run",
+      "reason": "crime / public safety",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "CCSD announces facility plan listening sessions at affected schools",
+      "url": "https://reviewjournal.com/local/education/ccsd-announces-facility-plan-listening-sessions-at-affected-schools-3924231",
+      "reason": "school operations / district news",
+      "sourceName": "Las Vegas Review-Journal — Local"
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+      "url": "https://lasvegassun.com/news/2026/dec/08/ocasio-cortez-announces-2028-senate-campaign-to-re",
+      "reason": "no identifiable Las Vegas-area location",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "UNLV legend reflects on full-circle moment as 2028 Final Four logo is revealed",
+      "url": "https://ktnv.com/news/unlv-legend-reflects-on-full-circle-moment-as-2028-final-four-logo-is-revealed",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "KTNV 13 Action News"
+    },
+    {
+      "title": "Thunderbirds to fly over Allegiant Stadium for College Football National Championship",
+      "url": "https://8newsnow.com/news/local-news/thunderbirds-to-fly-over-allegiant-stadium-for-college-football-national-championship",
+      "reason": "sports results",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Ruby Franke's kids urge parole board to keep her in prison after child abuse conviction",
+      "url": "https://lasvegassun.com/news/2026/dec/08/ruby-frankes-kids-urge-parole-board-to-keep-her-in",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Son charged with murder in mother’s death after eviction filing, police say",
+      "url": "https://reviewjournal.com/crime/homicides/son-charged-with-murder-in-mothers-death-after-eviction-filing-police-say-3924221",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Review-Journal — Local"
+    },
+    {
+      "title": "Las Vegas one of the best places in America to spend New Year's Eve",
+      "url": "https://8newsnow.com/news/local-news/las-vegas-one-of-the-best-places-in-america-to-spend-new-years-eve",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Las Vegas tourism agency boosts advertising by $21M after slow 1st quarter",
+      "url": "https://lasvegassun.com/news/2026/dec/08/las-vegas-tourism-agency-boosts-advertising-by-21m",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Shamed for slow election results, California sped up vote counting this year",
+      "url": "https://lasvegassun.com/news/2026/dec/08/shamed-for-slow-election-results-california-sped-u",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Funding tops list of challenges for Nevada small businesses, annual survey finds",
+      "url": "https://lasvegassun.com/news/2026/dec/08/funding-tops-list-of-challenges-for-nevada-small-b",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — Business"
+    },
+    {
+      "title": "3 different ways to celebrate New Year's Eve in Las Vegas",
+      "url": "https://8newsnow.com/nyecoasttocoast/heres-what-theyre-saying-about-new-years-eve-in-las-vegas",
+      "reason": "one-off event notice",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Video: Attorney in Tupac murder trial discovered after he didn’t show for meeting",
+      "url": "https://reviewjournal.com/local/local-las-vegas/video-attorney-in-tupac-murder-trial-discovered-after-he-didnt-show-for-meeting-3924260",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Review-Journal — Local"
+    },
+    {
+      "title": "Trump spent almost his entire campaign war chest on midterms but could not stave off historic losses",
+      "url": "https://lasvegassun.com/news/2026/dec/08/trump-spent-almost-his-entire-campaign-war-chest-o",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+      "url": "https://lasvegassun.com/news/2026/dec/08/supreme-court-hears-rnc-appeal-over-arizona-citize",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Motorcyclist dies of complications from injuries of collision nearly 9 months ago",
+      "url": "https://8newsnow.com/news/local-news/motorcyclist-dies-of-complications-from-injuries-of-collision-nearly-9-months-ago",
+      "reason": "crime / public safety",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "The Las Vegas Farm seeks help after expansion efforts",
+      "url": "https://8newsnow.com/news/local-news/the-las-vegas-farm-seeks-help-after-expansion-efforts",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Nevada Office of Traffic Safety releases November 2026 Statewide Fatal Report",
+      "url": "https://8newsnow.com/news/local-news/nevada-office-of-traffic-safety-releases-november-2026-statewide-fatal-report",
+      "reason": "no identifiable Las Vegas-area location",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Beware of these 12 Christmas scams: Better Business Bureau",
+      "url": "https://8newsnow.com/news/local-news/bbb-releases-christmas-scam-list",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "'Mission: Impossible -- Fallout' parachutes into The Smith Center",
+      "url": "https://8newsnow.com/entertainment-news/mission-impossible-fallout-parachutes-into-the-smith-center",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Pahrump man gets 10 years in prison after pleading guilty to deadly shooting at city park",
+      "url": "https://8newsnow.com/news/local-news/pahrump-man-gets-10-years-in-prison-after-pleading-guilty-to-deadly-shooting-at-city-park",
+      "reason": "crime / public safety",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Motorcyclist has died from injuries after March crash, Las Vegas police say",
+      "url": "https://lasvegassun.com/news/2026/dec/08/motorcyclist-has-died-from-injuries-after-march-cr",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "After years sitting empty, Las Vegas Chinatown lot set for major transformation",
+      "url": "https://ktnv.com/news/after-years-sitting-empty-las-vegas-chinatown-lot-set-for-major-transformation",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "KTNV 13 Action News"
+    },
+    {
+      "title": "LVCVA to begin livestreaming monthly board meetings in January",
+      "url": "https://reviewjournal.com/business/tourism/lvcva-to-begin-livestreaming-monthly-board-meetings-in-january-3924207",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Review-Journal — Business"
+    },
+    {
+      "title": "Allegiant execs tell investors acquisition of Sun Country on track",
+      "url": "https://reviewjournal.com/business/tourism/allegiant-execs-tell-investors-acquisition-of-sun-country-on-track-3924126",
+      "reason": "no identifiable Las Vegas-area location",
+      "sourceName": "Las Vegas Review-Journal — Business"
+    },
+    {
+      "title": "Las Vegas teen arrested, charged with murder in Oct. 17 shooting death",
+      "url": "https://8newsnow.com/news/local-news/las-vegas-teen-arrested-charged-with-murder-in-oct-17-shooting-death",
+      "reason": "crime / public safety",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Arrest report: Las Vegas woman tried to evict son before deadly shooting",
+      "url": "https://news3lv.com/news/local/arrest-report-las-vegas-woman-tried-to-evict-son-before-deadly-shooting",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Driver jailed for June 2025 hit-and-run crash that left 81-year-old woman dead",
+      "url": "https://ktnv.com/news/crime/driver-jailed-for-june-2025-hit-and-run-crash-that-left-81-year-old-woman-dead",
+      "reason": "crime / public safety",
+      "sourceName": "KTNV 13 Action News"
+    },
+    {
+      "title": "UNLV football chasing unfinished bowl business in Hawaii",
+      "url": "https://lasvegassun.com/news/2026/dec/08/unlv-football-chasing-unfinished-bowl-business-in",
+      "reason": "sports results",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "El equipo de fútbol americano de la UNLV busca cerrar una cuenta pendiente en un partido de bowl en Hawái",
+      "url": "https://lasvegassun.com/news/2026/dec/08/el-equipo-de-ftbol-americano-de-la-unlv-busca-cerr",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Man who set massive fire in Northern California sentenced to 34 years to life in prison",
+      "url": "https://lasvegassun.com/news/2026/dec/08/man-who-set-massive-fire-in-northern-california-se",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Pink files for divorce from Carey Hart after nearly 21 years of marriage",
+      "url": "https://8newsnow.com/entertainment-news/pink-files-for-divorce-from-carey-hart-after-nearly-21-years-of-marriage",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Southern Nevada housing market continues cooling streak, report says",
+      "url": "https://reviewjournal.com/business/housing/southern-nevada-housing-market-continues-cooling-streak-report-says-3924228",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Review-Journal — Business"
+    },
+    {
+      "title": "Inclusion first: How CCSD says pre-K classrooms are for every child",
+      "url": "https://8newsnow.com/news/local-news/inclusion-first-how-ccsd-says-pre-k-classrooms-are-for-every-child",
+      "reason": "school operations / district news",
+      "sourceName": "8 News Now"
+    },
+    {
+      "title": "Teenager charged in October shootout that left 1 person dead, Las Vegas police say",
+      "url": "https://lasvegassun.com/news/2026/dec/08/teenager-charged-in-october-shootout-that-left-1-p",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "2 taken to hospital after hit-and-run crash in southwest Las Vegas Valley",
+      "url": "https://reviewjournal.com/crime/2-taken-to-hospital-after-hit-and-run-crash-in-southwest-las-vegas-valley-3924186",
+      "reason": "crime / public safety",
+      "sourceName": "Las Vegas Review-Journal — Local"
+    },
+    {
+      "title": "COVID surging across US: What to know about new ‘perijove’ variant",
+      "url": "https://lasvegassun.com/news/2026/dec/08/covid-surging-across-us-what-to-know-about-new-per",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Sun — News"
+    },
+    {
+      "title": "Noah Hanifin poised to return, Vanguards win inaugural game in OT, & LV Bowl teams are set",
+      "url": "https://news3lv.com/news/local/noah-hanifin-poised-to-return-vanguards-win-inaugural-game-in-ot-lv-bowl-teams-are-set",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Beck bringing new tour to Las Vegas Strip",
+      "url": "https://news3lv.com/news/local/beck-bringing-new-tour-to-las-vegas-strip",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Body camera shows fatal dog shooting by HPD but not how dogs escaped a car minutes before",
+      "url": "https://news3lv.com/news/local/body-camera-shows-fatal-dog-shooting-by-hpd-but-not-how-dogs-escaped-a-car-minutes-before",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Video, phone pings and grille evidence led police to driver in deadly hit-and-run crash",
+      "url": "https://news3lv.com/news/local/video-phone-pings-and-grille-evidence-led-police-to-driver-in-deadly-hit-and-run-crash",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Red Cross urges blood donations after Thanksgiving week shortfall of 10,000 donations",
+      "url": "https://news3lv.com/news/local/red-cross-urges-blood-donations-after-thanksgiving-week-shortfall-of-10000-donations",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "LVMPD officer was drinking before backyard gunfire near 2 children, police say",
+      "url": "https://news3lv.com/news/local/lvmpd-officer-was-drinking-before-backyard-gunfire-near-2-children-police-say",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Norman’s Diner closure highlights challenges for Nevada small businesses",
+      "url": "https://news3lv.com/news/local/normans-diner-closure-highlights-challenges-for-nevada-small-businesses",
+      "reason": "sports results",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "64-year-old motorcyclist dies 8 months after crash with SUV, LVMPD says",
+      "url": "https://news3lv.com/news/local/64-year-old-motorcyclist-dies-8-months-after-crash-with-suv-lvmpd-says",
+      "reason": "crime / public safety",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Las Vegas housing market cools in November heading into holidays",
+      "url": "https://news3lv.com/news/local/las-vegas-housing-market-cools-november-2026-mortgage-real-estate-realtors-southern-nevada-condos-townhomes-home-buyers-sales-interest-rates",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Five people rescued in back-to-back operations at Red Rock Canyon",
+      "url": "https://news3lv.com/news/local/five-people-rescued-in-back-to-back-operations-at-red-rock-canyon",
+      "reason": "no identifiable Las Vegas-area location",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "NCAA reveals logo for 2028 Men's Final Four in Las Vegas",
+      "url": "https://news3lv.com/news/local/ncaa-reveal-logo-2028-mens-final-four-las-vegas-unlv-sports-college-basketball-nevada",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "NORAD prepares to track Santa Claus on Christmas Eve",
+      "url": "https://news3lv.com/news/local/norad-prepares-to-track-santa-claus-on-christmas-eve",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "News 3 Las Vegas"
+    },
+    {
+      "title": "Open Sesame Garage Door Repair Las Vegas Named 'Best Of' by Top Directories, Backed by A+ BBB & Angi Awards",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmxSSGdxMmdaY0lBVW9RUjJLanFMZkdjVlJBRzFMazVfMHNfemZsckstdUxFNjVBSjZrRkNFY2RadDc2bWNmTThIdzgxREEzd0dTSHRreW5HRHVIakFlc1FheTlDZnl0VDB5WHNIZndBcjlTOVJYTEswWVI1MEw1WUszYjcyLTZSV1VvSFdBVThMVXRmR3c1Mm5qM2dNNjljSVlRWnZyc21MdlJiT0dQUVRoamM",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "The National Law Review"
+    },
+    {
+      "title": "Chase vs R-S Central - Boys Junior Varsity Basketball 01/26/2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3BqQU94Tld1NFNaU0QyVDJyckowVGtZcXJzR295cW1SV1o4RzFTQXNkVkE1M2lFWTloeVptbEtXbjVRZ0lOX2hpcVprbjBFOWpIRHZYaExBSzl4Y3QxdVlrWUdsTElnaTRVaUhUeVluMHRMM2YzSTQ4ZmlaZVRYVmJQTl9XbXNn",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NFHS Network"
+    },
+    {
+      "title": "Henderson County nixes rezoning for Shepherd Street townhouse project",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWlxRmMzUG4xWGpYQW1nWm9ma2F4d09kZV8yMGE5N21GbG5JLUxVZzZLUTZmd3IzREtJYzRTLUwxOV9rQWZDei1ObG9RNE43ZklhSUxDbGhram90YXJzX241TWdQLVZpTUlLU3YtTHFDSDNycW9GazQ2ZTNTb0xxcXNIeGpBNjNCRGtvbmtkVWZGcl95V0huQm9IVHlmVU9HTE41S0d6VFoycV9WUFZxQkhXN01vemh0TnNPTWkwOGp4QQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "BlueRidgeNow.com"
+    },
+    {
+      "title": "Developer Luis Graef, behind the Orchards at Shepherd Street development proposed in Henderson County, spoke at a Dec. 7, 2026 Board of Commissioners meeting.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcU1QTGxQd3NJY1JmbVJpMEEzT2MtYlRDdENOM201UjhnTGt0N2NaVFVDc3k5SGpyajBuQ3hrY1RLV2FmV3ZTRXZRRVFoNlZiakNlZnFYNWFDN01UazZrVkNJWXBqbkUxV0ZTU1V4Y0t2SHRLT24zempOblY4RXVxS203ME5aMTh3RU1LOVdQbHdzMEVueDZaekRfOHZOWVhlTTVyV1pxTnI",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Winston-Salem Journal"
+    },
+    {
+      "title": "Janus Henderson Raises $245 Million At First Close Of Private Mortgage Fund",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemxmbk1YSVlaUFZyaG92Yk5tTWVDV2ZCcUNPMjlMRTJHc2NnTDl1Nl9Gb2JqeG1JMnNuTFd1ZzBLQmhvLVdsUlFOVmI2Zy0yTHdUWTQwZGVYSGxZcHhFSjgwOVlTVDFQTVBsQzRQZ05udHcxRGVtNTVQalJfY1E5Qk5QZGM5VWhxMFJ1RWhDWlI1VDJUZEhscWt3",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Pulse 2.0"
+    },
+    {
+      "title": "Henderson expects drive in business from green energy and CBD projects in coming five years",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObWhyUHpYN1p0REFLVWFvMzU4VW5YVnA4TXUyZ0tfcW5XUXNUUXVGWkZzVWF6UmVQSlhSbWVuX3NQd3FLVDROcVJZYjBCQzVvMW1EOUlsUFNDNzZsaF80WGNPOVdzZ1JXS3Fqa3lyQXpLdjNjdGgzZ2dWNUVxQ3c2UUhON19HeVN3cU9iVmlkSS1ZaHZXeVFPaFl5ZDJmS0taSjdKYVBCQXZwazdmLWZ6U2kyZThmdjlvQWYwUzh4ME5fQ3duSF92VDVjdWc0dG9kb2w0Y255RzYxYjBHaWc",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "The Standard (HK)"
+    },
+    {
+      "title": "Bryce Henderson, Los Angeles Rams",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQc21kYmxZNDlONHdHRHFOUko3bzRMX2NDZkhyQVFGVnRtMDZKWWhTQmlFaktyekNxMHJRcTZXZW1XUmcwZC14NVhJOUxPMVl6SUc3Ty1FSmdBTjBVTEdtUG5CNHVGdUZDcEE",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Pro Football Network"
+    },
+    {
+      "title": "Boogie Henderson, Hawai'i Rainbow Warriors",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkN1BxalUzeDV0a2tabDR6akpFX054eXFRSjFCcFlWZ0hQVVhSeVZNcjBTSXFPX2VnX0ZaOGN2dUNtY3gwLXpud2pUN3pHWkVBZWstRDJGU2dXRGxYX0RiRU1kNFFUdHBsR2lN",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Pro Football Network"
+    },
+    {
+      "title": "Deutsche Asset Management‘s Todd Henderson: Retail’s next investment cycle will reward active asset management",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQenlfRVZEQU9OQ0pGOUdoaEsxSmFFQ0d0amItOTlibU5UeTZfa3dXTUVGaFYwcEY1Ri1WbFBGN2pBS0tBR3RiMDZSZnRKcTZmRmFwVHNJcWxVN0dGY2k2OXFWaEVwX1BRZnpGVFBmdDVuZUF1d09maUJvT1d2WXgzc3NiaE03V0FXM2F4RUF4U3V1Y0g1aUx0LUU1MGRoVHVyRDlLcGJpYmFRQWFHZHhqSzgyQzVIQ0NRVFI0bVl3c2M3WkI3Xy05TnJB",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Institutional Real Estate, Inc."
+    },
+    {
+      "title": "Former Henderson school resource officer accused of sending explicit messages to teen",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmtYblpNZFZYcG05UzJ4NFdxSEdFR3BNQWREUE9QN2U4SE44dWlqU3k4QzZuWHRkbGExVDFfenpFSTFCUkhmbjdEUEl1NnNnT292cEVTMUxDaDFLeWhtc3N1QWFTUldFNlk4QkctRlRxZ3BHWWhVM2QxSzJQT3FVazZlUVdrM1FPd0ZkQVJibVVydTF1UXFsZ1FmUlhrY3hOTGdoaXhjQ3BkanZpVUtZVERsLWlMV1NVMGEw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "cbs19.tv"
+    },
+    {
+      "title": "Scoot Henderson’s Lack of Improvement Gets National Notice",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGtudXRFaTZTX2NZSTIxcHpzcU1vTUxfSzdzT2JmUmZHSzI4Mmg0UTRmWU5fRktIQXFiQnZIQ3YyNlMtNEpUNXpOVXdlQUE0TEgtT1AxTFJLLVBzbUN6UFRMaGJ2QlIxMWpESEo3R2pNQVdnRmQxbWk4ak5iMDBKTDA0TXU4SUtTWHoySzlQVmw1RFhYSC05YmV3bjZUMDNNWlZYcmg1MXowa3ZsSGRaWEFKOTZvNThXQ0FRSUp4ZUotd0k",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Blazer's Edge"
+    },
+    {
+      "title": "Anthony Leron Henderson Obituary (1983 - 2026) - Jackson, TN - WMC",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdl9vSllya0hOVVFaY3o1RzBQWVJfSWFtWVZDenV5WU04TE9nc3RKYW1DLWJzOU1mZkgxQzZpV25PamlSd2plWHFCN1hqUm1UUVVqeDV0VklXbXJabHA5SENmWXRVOHVYaDFpQm1QZkVYMkxGNFlodmpJS3FlckpWelVPQXA3ZzRKTExiMC1xdVRfSXo3SktaUQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "SILive.com"
+    },
+    {
+      "title": "Daily Brief: Ohio Senate passes Larry Henderson Act",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWNZa1V3SUh0bFJmWllwSW9CLWRYNy10TW9pbVJsaUF0UlVQZnpTVzI1Vk1JYkpOWDEtUHhNR0RlcFlNNm94SVViZERuX0JZYkNQYVdheFU5N01SQXZ2QVJWQzJBSk5iVUJIN2dSY2s1RjZjQ1liT2JpT2JCTDdiVFdQY1dWNjlaUmp6d0ZHd1Q4eFI0",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "FOX19 | Cincinnati"
+    },
+    {
+      "title": "Liberty vs Shadow Ridge - Girls Freshman Flag Football 01/07/2027",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ2x1Xy1fbWdsc01CMlhzLTJCaHo3ZU9LN1R5Zl9ldDdCdXFCMWZsOUhHa283bWRrSjdWcExGa0tnUU5ZRkZFTlhVdVpNZ1hFMkduRzhNcHY3cEVfU0VWSl85cW9JemZ1blJfX0RLVjBBSXFCTnROQVRaWm5FRUkyOUZEampSdTFm",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NFHS Network"
+    },
+    {
+      "title": "Henderson Clears Two Cannabis Dispensaries for Around-the-Clock Sales",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2RBOTZqNXhTSDZnYzZTSWh0Wl9jb1g2SFdkLXJtWU5KWTZLXzZ4TFctV2VFb0tLUTNjUV80b2NGNGJfWVRyLUdJLURiWUJyY3IyTWpxaGoyWlBTZHl6aEpWMWxRSk80dG5Fb1Y0ZDlCLUZJb1RIN2tvYnlqWG9wS0NkZ0dTbk1fLVNKeTlYZXA4VnlMZEN1c2FyQTBYVkVBM0RB",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "96.3 KKLZ"
+    },
+    {
+      "title": "SE Tech vs GV Christian - Boys Freshman Basketball 12/08/2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSFJjMFBsdWZINEV3MmJoZDBkX0pHMHlCVTBOUElmQnZiaEI5bS1wWXpTNF8xUGhEc3RLSjl5S1Z4QWxNdzgzX0NsRjNVR2Vod2F6dU5Jd3piQVRKdml2TEhFSTdWR2ZXQ3FndVlPZnRfTXlwOGdWbVEtTUhtZlQxV21vMFBpdmdZU0R2Y0d0UTFXNEpuX1NneFdPdnU",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NFHS Network"
+    },
+    {
+      "title": "Virgin Valley vs Desert Oasis - Girls Varsity Flag Football 12/09/2026",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQTRSZ21Md0dyYVlzekVKc3dYMV9EYkhzTmdIRERiUDBXRW9XSE5PajdGS0JId2lndGJEaEY5Wk96bk95Y0Y0UWJTZDZPeHpJZmQ1M2pMbDhQSlJ1QUFGWXdMNVZlaE5lWlg2MTg2dUxOT0d2MWQ1SU1YdTBHckhENGFEb0RQYS1yNUhIdkM4SFBJS3lJa3YzX1Z2eXY2YXRnak9EQ0RiM1pfSFlmR1dlTFhKd0ljU3RfNC1KQWVVd21WcVByQU1QdEljeXI5Z0hvU21RaUZuanVVWDNaeXJrOWs0VGUtRXFRWjVnQXhJd01yQWJLTk04LW91VzRENDQxUFhLY05GZlgwYXV0Q0hTV3lfUk91Zw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NFHS Network"
+    },
+    {
+      "title": "Neon Nights Holiday Lights",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON3h5R3drYkdPRWs1dHJpQ1UwRDhxYURXRUw1XzU5OWRNXzdFcFhldVJrTDA3X25aMGd4aDZvVGR1STY5UWFuRm0zbVJRY1lZcjJXY1NpX2llY3E1cnRlNUgtRFB5OUZnbFRFdGdoWWZXc05lYTJ5aUYzOEF5bThNengyYVg5SXZSOTdncTExaldkSmJqREF6WFBOQWQ4V3E2eE5LM2VBZ1BoSEY2T2M2ZA",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Las Vegas Review-Journal"
+    },
+    {
+      "title": "Nevada Preps scoreboard: Monday’s basketball, flag football results",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOck5CdGtsWGMwUERxLWtycGt1a21kYXo3YVZuWlJfX3RzN1BwZXJ6dWdvOXdGeFJ4UGh4NkZJS2s5Qk13eXIyUVRlYkNpbVJobnR2a2VlNDNIMEVxUXQ1V0lVR0hfX05Va3JWQlllbnBUTXk3dkJPcndvdlk5YkhYSnFfc1ZBSWZRRlVzLXZ6bmFFSjI1WnotM2RhSDJqcFJfNUhudDlFTVJEOGYxVzgzdVF4eFJleDBkVTZvUzZOR05sbXdycmc",
+      "reason": "sports results",
+      "sourceName": "Las Vegas Review-Journal"
+    },
+    {
+      "title": "Find the U.S. News Best Maternity Care Hospitals in each state",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejlWaEU0S0lVY2xUaEF1MXp1TE1pdHEyWE1McmgtSHBvWUd6ZkNBXzhMLTNWZ3VOXy1wdUx0SWFhSzJMRjhYSWN0ZVZ6WExCeGFxTmdwbWQ5OWxUT1pRd3d3Ty1PWk5GbzFKT2Vmc2lyRldjV3lCYnNDZWNKSGdtdzNNS1Y4ZXkxX25tdUV2dHZvSW9NeXo3a0RraFBLNTh0MW13TWNlM1pDQm8",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Chief Healthcare Executive"
+    },
+    {
+      "title": "Hotel Interior Design That Keeps Pace with Fast-Track Construction",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEZ2U1JHLXh1YTM3eUswcHFmU1dCX1dkeXBpNGh1b1BsLTQwb1RrUUJsV2JUT2lydXNTYk1FaXgyX25RS1FVSFZYbjNxaWQ5Wml3OHIwY2FWTkN5Y1paZjZ0dlVEeVUyZjRTY1RGcTFHLWluM1lfZkUwckgxM3BmOGV5Rk5zTm1PS0lsQw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "The Urban Developer"
+    },
+    {
+      "title": "Builders bring 460 lots to market in October",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOYnpaYkRZMXJhRWF4OGVQRTJuNENLdkZDdkV1dXFNRnhPVTV4RTNkeUtvajJEeXh1T18xT3pxbGdfWTRpelNqd1UwdjdNUHlCSEhFMzlSd2JwZlpCUmJPSGJBaS0tT05UOE5lUkhibncxbGNDdEVDRnpqSUl5bkN6cURMUXNmd0tGaFM3eE9XVU1FUFJCeFpmQWJCeWJiUmtFTWxpRkQ3UTFOdXhRbFFMZ2JLckxkZlFWQ3VjSF9yRzh5ZUV0UHhYT3dHcUJKaEhwTzNvRVJoSFR4TF9aSXJwcWJfZUZWci1zSkRFTXJ2bFc5NUdSZTJSSEk3dkEzUUJrWlFwd1dUM1hSMElZY2toV2o4OTRvWHpOSlJZNHZCaU5teVlTZTlDTElsNDFrUmZTb280UnR3dnZCU3pRRWJsT005b0RrWXh6",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Las Vegas Review-Journal"
+    },
+    {
+      "title": "Flyleaf with Lacey Sturm to play House of Blues Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGx3OTRUYnBSbVRRampjTmNRdmtwNV8tYnpvd1pBMlZnbjc0ZnpJdE1ZdHY1dk1wSHlUUkJ2Nko3enI0aFZzb0plRGEwWjZYdlg3Q1R4T1dSMENCTnN2SFkxZDlZM2xvTnZoRE91SkIzZ0l5VkNENXRYQmZaZk5WVFk1WXFWQ1U3Qjl6VTRRMzBrdEk",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "FOX5 Vegas"
+    },
+    {
+      "title": "📅 Coffee, crafts & conversation at Ice Age Fossils State Park",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHBoTU9Cb3luZmh3RFF2a01NZ2k3SVlUZV9XWGx0VlZCZmtqdUVCU3gzc0NyU0FSWFU0TTBGVGlEdHhJV1ViMVVCM0tCdWFWYVctNHJqNVRvNHJoQ3R1RGZkUVpIb0RTbEo3NjJHN1VZeWwwS29wSmpyUEhTUmhhRlFXZlRmMUltWkxmMmtvRjVYUEtKRVpxdzF5b0V6dlpmVHM3NWh4c3cxOHNKU3I4MkwzVmZOa0lIYmw2WjNYR1ZaaU0",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "Carrie Underwood Ends 18-Year Vegetarian Run, Adds Meat Back to Her Diet",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzV1OEN0QmtVWWZVbUxQU0NkNHNIZkVXdjlCcHpud29HMkZIQkZVWGlKZjFQSUl5YkFYS3l3ZE5Tek93Ri1XMU44TDZIeHF2cGJWTDNjZm1ORy1PUUtHLURWQncxTmtVN3RLT3ZnWDdZVFlzOEhlUHE4SEY2R3A2c2l5ZWsycFdnNDc4SXV0akw0aERvTjZ6bi1BeXlZdXg2VHd4WUw5X2JQMFJ4amdFUQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "102.7 Coyote Country"
+    },
+    {
+      "title": "Top Luxury Homebuilder in US Sees Slowdown From Rich Buyers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEFsdXdvYUNucVp6UUxwam1MTnk4djBFejB4LVZ1UzBibnRJNWhaWXVxbjFubm1jX0lQa09HMzdnUm5tcDNUTmpKTXlJcUFkRDY4MFVpMVpGQS1uUzRPOXFhbkJnNjhwSUR4MUpwNGhEajlIYndMRENtTzVrd3NrOVljWlhTUjVNdV96dGlhRVN1eTRtcmlsZElnM1lkZFY5QnNBblk4LTFxXy1tcXNr",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Bloomberg.com"
+    },
+    {
+      "title": "Las Vegas Staff Recommend Denying Two Proposals for Former Citibank Campus Ahead of Dec. 8 Hearing",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTdpSzBWNFdHekRmai1Hc3pLX3dueVdjQ043Mnd6UURfRXZLWDM2dUJFb3NCcms0dWh0VWU2MzE5M1Exd1dPNFlYTUJhWXc1VWhVN1d5b1d6UktTdVF5bHExalc2bmpTU3AwY1JxV2I3b0dRWUE1TU9EN3VHQ1FFLUxSaTFESXRTb0NUVGxJQXVCaFpfb1B2UGJBV0pIc3AyUDduMQ",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Wisevoter"
+    },
+    {
+      "title": "Apogean Telluride secures $17.5M loan for acquisition of development site",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzdaZW5rQUQ1cDc5YWNqaEpSZzkzMHZrbkZ6VlFGUkhGOXNvZ1BMRzFyVzNKdXdWRUtHdnVXRUEzTVJJTGlVTmxwVE1sSWZCOGRfU21EZW1Zb2lMT21kTGlta3RLMlFBZmx0dGFPNkdQSEx5SENaMjJqTTJmQS1VRVZIaVdTcUdIZHo5RnI2R1ZhWk1xeGNzSUJXVWJFQ0xjOGM2Yi1pNUJfdw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Hotel Management"
+    },
+    {
+      "title": "Here's the Latest on the Major Redevelopment Near the Delta Center",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEpYcWlseFpXeGFUNEc0aFdUVTZ1TVI1R0NEeHpJcGRzRVlUNndjNjJUUHhnUU9hc3RYNzk4bUp6bzJBanB4c1ZfSE5udi1xQlVyQTU3akNLOFctN09VRWZuWW1zSWRDaUwwWWlNZlFWQkhGOUJPMk5hUXJfcXh0LTA3SV9TUXFac1dtbnJBQ1dtU3EweU9pY1RHUEhQRDAwb1NGdkE4QUEyaUZITGUwRy04MA",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Building Salt Lake"
+    },
+    {
+      "title": "Las Vegas Downs wants Hong Kong model, Breeders' Cup",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTlZWHhtS3lEaWtXcnBZdzd4dUZ0UHlyX3JjNkJxYUdpeFZzWnhRS0JNMExkbmFpZDROLWxDZnFHcG80emxIRnZBMEk1LTZfX3BocmVkMk00TFUxS29IUG5JeGZRSlg3Znp0bldwNkVsbW0zNzBJTlRTYk1zRk9BNzBCSmtmQVEweVBvRUswMWs3ZVF0Q3E4ctIBmAFBVV95cUxNMjYtRnB6NzFyT05JRjVnbHdZMWx1OTk2Q1NjRlVWZmo1Qi1OZlVoZHFBNU1hY3pQVVplTkI0WFlHcG10enR4RmNDVGc5dDY2Y3EwQWswMklVYVlRTGJudXJWM1FmTEd1cTIyUXYzbDRRX0R0RkJ0S3MxcU5mY1VBTEU3TGtEMEloeHdVSTFpSU5YcWR3aW5NUQ",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Horse Racing Nation"
+    },
+    {
+      "title": "Tao Group Hospitality to Open Nightclub on Miami River",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTENiSHdUelFCcEJ5NE5xSDJrYURSajZ4N25uMExFSURDeTV2N3BtUjc5dVpLb1ktUmZlbkwxbEJxMldpdW4yVWJPRV8zWTFLNExudWlxZlI4MnlCWFFlWUxtM2tJUkFodjlQTnIwZFpvU2JuNWc5ckh5TXhPeTV3bDE5V0RjUG1nUW9Gc0lfZDV1QnE2SGp1SF9BSmY",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "The Real Deal"
+    },
+    {
+      "title": "Ikebukuro is getting Japan’s first frameless movie theatre next summer",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkRRQjhzbXhXWFdjRTd6T3N2bDRZVmNXUjRSMDFmRFRxZllSdVhBSXJTbFhhRkRoNlZPNE5sX3dVNlA5TXpCRTRYYjVPdlV5c0hpT0FyY3JkRkptUW9vUXdTRURmcHE5d0pMWHRrVmxycnZvc3QwS05EOVVJem1STmNacVFDaWNtRjM3M0JvMEFscmxjNW81SXZRRG1jWFlkLVVOTWh5VzFWRmZpdGM0NQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Time Out Worldwide"
+    },
+    {
+      "title": "MEAC to Name 2026 Football Players of the Year on National Stage in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOTNvanV6RHFMdm4ta0d2ZlpfRl9pOTE0ckx0NWVjaFdEOUNhbkFpQUVGa3ZRaFlIcllmb2RqZV9hNTZkUUZWX0ZteU5aNlFIMV9kdTNfV2Rpbm5yaldQVFAxX0hLZ2E4ZUhpQmE3MkYtTklTTm1BOWstVVMycy1FR0xJWmN5UE1NWVNkNkQtbkl2NGxrMVM2LUlkX0U5a1dhMDVkZmY0QVhmQWwwYTBOUGk5LU11Z3ZwMUJWRHM2c3RPTXRCaU8yWTd2amQ0ZkxH",
+      "reason": "sports results",
+      "sourceName": "Mid-Eastern Athletic Conference"
+    },
+    {
+      "title": "Norfolk casino development topped off, opening slated for late 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRy1NVGdDV0lsOTlXX0d2OFg5TG1zbXg5TlFpc1djcllyV0NnZng5aXF4RHNpejdkLUR3VHBvNHBoWEU4ZXJxem5YemNIelJ0SFppMkNZcmtMNWs2V3NKOW1rYXpZSWprYklHT3AwajZTUzZaN29nZm9pbHhTei1XUWtFQkVhNDlsbDZ6bzZIWTZoeEZqMExFMDR6U0xyX1VrbGdiWGh3R1JIS3F2ZEJzcVR6SVVyZkF1",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "WTKR"
+    },
+    {
+      "title": "Taylor Sheridan’s Four Sixes Ranch steakhouse in Las Vegas sets opening date",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaEpMX2lvdnhYdFBLYS1ldmhUSThybkl3blpHNkR4dUlpRlNSX1J0dDhEMF9DaHNWWTRFSGEzQ2Yya1lHZkFVRDJiMGtCV2g5RlFnLVJhWGp1Y0Z0YnNPQ3Y4cU9TQjJYQ05kNHhvTGRPcDlKbUVNM2NETDhDS0d5enpR",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Fort Worth Star-Telegram"
+    },
+    {
+      "title": "FriendlySky Partners With The STRAT Hotel, Casino & Tower to Launch New Ticketing and Packaging Platform",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY09WdDFkb3dLX2h0cktKbjA3eWJ6ZWJERGpkb1VXdG1JbFNUaUJ5NlljQmlkX1I3NWl1RG5PTWh5YlZ0OVlzMXNldnlCSndwNV9OODZNV2ZJLXlzakhNV0cxUGRDY2prVjh0VmxKN3MyZ21GcmlaZlVnT0ZGZnE4QXA2M0l0T3ROUTllTGtwM2lMWnNqSkYxeXlvMU9xT0NaYmFkTld5TWRpbXVkSHFzNThkd2JqekZuaUlJUHhFMWpUT19ZdUNTMmN4RGNZUmFISWswWDc5VG5SWi1vTmdxWk5Fbi05dw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "The Journal News | lohud.com"
+    },
+    {
+      "title": "Tory Burch to Open its Fifth Nevada Store",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlNjTDZGT3B2REhXYlVsbVF5cWkwdWJqbVRYODBPLU52UTBrZFdYa19kSERsUy1mWExZVjNQejI3N3lvcWp2T1V2ajJLejhoY21tR01YTnR4ZmpWeUNjbGJTOHFJTDBCQTB5aEtSNlU3OGtyTzl4QTJ2dzRCdnJ6dFdDcHplUQ",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "WhatNow"
+    },
+    {
+      "title": "Downtown Las Vegas casino Circa introduces crypto deposits for slots and table games",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFZjSG4tQVBuTXdzUWZNRldVR0dVZlFJNU5nMWRycWZjTlcyWGVTbHliWUZJaVp5ZUVtb0RoWWVxVENMeGhwdjhlNTJMOWxwNktqeGxYdTZJV3ZLWEJIWTI3UEFjS3c5WHVtcE5nckV2bXdVd0tTb1hZdFQxUno5NGpNdTFQbVhUSnBNT21fei1CZ0NqbDNva013Y2w4WDdjcjA2NnMtSGNTbHh6eFo2cWg0YWo",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "IAG – Inside Asian Gaming"
+    },
+    {
+      "title": "A Beer Lover’s Weekend in Las Vegas: Where to Drink and How to Unwind",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRV2lhVlVma1kxa0tSOEQ2U1V5NFpVTGtuUEVveDUtY0J0ZjJwZURwaHA1VC11dWVrNmkzZ3FNSkFZSHUyMTZiRy1aRk1GRHZPYjNUVHY5MFpTc2VQdTZKOG0xRkR6NWZzU1BDOHRJVEs0MWxQ",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "The Washington Beer Blog"
+    },
+    {
+      "title": "Quiet Riot Adds Dozens of New Dates to 2027 Tour Plans",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GWTNyVF9ZZm5SN09rR0VRYUxYeXJyek1hemhBbWh2bDF5N1ZxS2ZObHRuLUJpVDQ3MU1pV3FUQWZ6VW5nSlJ6M0VVZWVEdnIwMUxFZGlVSXhsRnhBNldpbUFB",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Kool 107.9"
+    },
+    {
+      "title": "Zayn Las Vegas tickets on sale Dec. 4 for three March 2027 shows",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmphVkpZN3BUNDA0Z2s1NjYtYlo4SnVQblV4X0o2bEJnM2hEeUo1Q0tSd0xyMFVBYXZmbjIxYTJTbzB6TG5nT2thRlFScU5Ua2FOcjhMcTVOQVpmYkw0X2staERpNWhEanZVM1o5MXZIdUN6WnVYYnZiYkpnRmhvUU9TbGhMUXZuS3JLQ3cyV19Memc",
+      "reason": "casino entertainment / shows",
+      "sourceName": "TicketNews"
+    },
+    {
+      "title": "Aichi casino opponents call for public referendum, greater transparency over proposed IR bid",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa29pMWl6eTNmazAzamlicjVUQldVMTNYdWxGa3RrdzB0NjNEWVcxdG5EMzhvRklNSUdDTjJ5U0doUXBfZnRMdldHRmNWT1NKZkpOd0NIb1dqbDNyWmtMZFY1Z3lBenN6UmcweHYta3ZURVBLY3BNMHdJVXJtazFoNklPT2xzZFZPN0dnRU9GQWZlSUhsd3NfYk4xeEsyVmRhdDdBS2YzZnhlekNCeC1ORXpORFlZeUdKNWZzUDVn",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "IAG – Inside Asian Gaming"
+    },
+    {
+      "title": "State tight end Luke Hutchinson plans to take transfer route",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWVjSkNMM1pIblU2UXo4OEVWVjVMQlpfeHFKMlhrS04tTEpGLTB6VnFZZ1o1TVlKRjQ5ekdubzU2bTBGcnpERkdWQWFjNXFoQVhTLXlhcUpoUjZicl9wN1gwazNBX0ZReWdOdmt2cG02dlNXT3MxQ2F3XzZHcjRiLWgtN0tDd3hleTFOWFlldUJWaE5qd3E0dkFIRXprR1RTNjdWUGZNbXRITmdkcnJHUENzSmxqQzll",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "Netflix’s New Vegas Strip Attraction has Features Other Venues Lack",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0JnbXpkaWpzSHVZb1U5SUJ5ZFU4aFEwVUdrTWpYTHVVZ2lfanRhVUFVQ2Y0dVlaY3E2cFM5VmMwbjROSnhQWExMME9kdnVtNDZyb0lwcG5DNUstWkhDOEFBNjZMN1QxSi1YaURnWU1qZ0FhWlJac3pjRjE2a25VUmZwOG1qT2t4aGRONmVlakVRT0JxWlpmekNBN1E",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "https://travelhost.com/"
+    },
+    {
+      "title": "Delirious Comedy Club Wins 2026 Best of Las Vegas Award and Eyes Expansion in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc29VaEhJOFllNExrQ25PSnVkWl92Q28wRE8wdGlhTlM4VnpyV0xJdVlhVnk4LW5NZGRVb1E5NEMtdmgwdzVMa3hIOXpTNlJiT0M5Y0hENjNENlFSTkhPVDdNY01GS2RYQ2FFTlE0dXIxeGFDUkt0Uk1QN3NSN2Z2MVo0SE9tcWlOUU1YMGZ3VTJWREk4cXZVMklrNDVrYXNvM24wN2xqNVhWbGdQYmYxUjVWSkdoV09yaFE",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "PRLog"
+    },
+    {
+      "title": "Nevada Plans to Enroll 305 Casinos in Anti Money Laundering Information Sharing Program",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnpWUk9mNW5EVTctbnFQT1ZSTkJ4bWR1RjQxNktNVlNSLWZEb1ZJem5PbE5EelltTng2Z1Zfb2pCMDUxNWVrNm55dFlKMHRzM3FONFFEWWxYWGY3dTZ0bGY4d1Rqa2lOZnByTGI0TWZENUVhal8xeElJM3JCeGlLY1QzUFNSMi1GYWRFemdaMzNUaW05U1lLY1A1b0tNblpiWDlmeHpNZk8xaDhjM25IcHlubnpiTk9ZNF9acNIBvAFBVV95cUxPcnpWUk9mNW5EVTctbnFQT1ZSTkJ4bWR1RjQxNktNVlNSLWZEb1ZJem5PbE5EelltTng2Z1Zfb2pCMDUxNWVrNm55dFlKMHRzM3FONFFEWWxYWGY3dTZ0bGY4d1Rqa2lOZnByTGI0TWZENUVhal8xeElJM3JCeGlLY1QzUFNSMi1GYWRFemdaMzNUaW05U1lLY1A1b0tNblpiWDlmeHpNZk8xaDhjM25IcHlubnpiTk9ZNF9acA",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "iGaming.org"
+    },
+    {
+      "title": "Thunderbirds to Conduct Six-Ship Flyover Before College Football Championship in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkRKLUttZzJnMmpxRGJvVGdNbjBENGg0dzRoTl9QZEc3UmV1bnhubUllbmJ4WFVKU1ppUlNCNHBRejk0dlIzdGtvcm5jQmZiZ0dvQzF6UlhrSkl5RGo2ald1UF9TTEdUbE5ZTFRaNzVrUGlScWJQdnAwZ0dheDNmelphWWlvNERVTUgtUlVOVGpaMFdLNm9vQ2dHc20wZU41Vnc4WXNjUWtLZ204R21SYWt1R2E",
+      "reason": "sports results",
+      "sourceName": "Wisevoter"
+    },
+    {
+      "title": "Date set for Duane 'Keffe D' Davis to get new attorney before appeal",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzE5N3hUSnQtRGp2QkxUdWVmNUNqUjZHYV92TG1KdmV2NnY1VnpwdzdyWHZnLTVVblVQeWFuMzRBS3BFa1RXeFZOeFozVGt4UGF1U05CMHV3cGFvM1J0UU14TXVscWlRN3BCWG5jR1BQSDFoa0VNLXpnSkZXTVhQaWRjMXktWkRhWTlXOWMtcG1WVlRzbzZZZ2pFX2lGWEQ4U3NYYVVmRGtWZVl6UHl5QWRSUF9OdDF0Z3c",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "FOX5 Vegas"
+    },
+    {
+      "title": "San Jose (SJC) to Las Vegas (LAS) November 2027 Flight Schedule",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNW9YNVhZZmliSWZFMUZmNjN2N3lkaDlwWW1SdGsydzFaRlVwWHZydWNPTVRDSmNjbEZJdXFsdlhQSjY3SFBYYkRwT1JUOVRmTGFpZlU1SWlSU0tDaEZQdnRJMkI2S1B1Tm5TbXZtWENTYnI5NUE",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "FlyTeam"
+    },
+    {
+      "title": "Police release body-cam video of discovery of missing New York grandmother’s body",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ21ZaWZTR2szV2MzQzBSX1pZTFY1WHduQWM5QU4tS3ZRdWZxTXpFbnd3b2Z6bmFESjhZVVJZMkhWS2ZZX2VGcUYzV05yZ0VwSVRfUGZZaGRvMmdmLV82X1F3czBqRjFxdzhuVUFUclB1ZTFRNFotV1JSTWxycGJ3MW1KUXRSdC0wZURwNGxjajZHSWQ3Y0ZLdXhGT2FMYi1IQlFFeUtVMGpCakVRY0VtbkR2cFo4UXNHd2JSdjRTMEE4UksydFHSAcYBQVVfeXFMTUNtWWlmU0drM1djM0MwUl9aWUxWNVh3bkFjOUFOLUt2UXVmcU16RW53d29mem5hREo4WVVSWTJIVktmWV9lRnFGM1dOcmdFcElUX1BmWWhkbzJnZi1fNl9Rd3MwakYxcXc4blVBVHJQdWUxUTRaLVdSUk1scnBidzFtSlF0UnQtMGVEcDRsY2o2R0lkN2NGS3V4Rk9hTGItSEJRRXlLVTBqQmpFUWNFbW5EdnBaOFFzR3diUnY0UzBBOFJLMnRR",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "FOX5 Vegas"
+    },
+    {
+      "title": "Midland (MAF) to Las Vegas (LAS) April 2027 Flight Schedule",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEaEl0X1hyVmdxOE5jRHZBTEdzaU05Nzducmp0dGxBOWhoajVVQkJmbU1MaUsxYV9tV0JER3hGaERQc3cwcmNtMGtVUWpUV0pHYjNBMDB6MFhicUFxcnRiQVNpTk5QVU55R2ZQOG1ZWDgxaWlpZkE",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "FlyTeam"
+    },
+    {
+      "title": "Las Vegas NBA Bid Unites Colangelo and Laurie Groups",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51dE5DQ0VhQkxFN3BNVUVMQ1FPZmNRT0JNWl9paWxtdlFOb0lveUFNLUVHRjlLeXFJSF82UktNUnNreWFVLTFSQ1pWWlVnekpuWk51cHM0dXRLaTRxdnc",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "bsinews.id"
+    },
+    {
+      "title": "6 predictions for the housing market as it wraps up the worst year for sales since 2011",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFRVbU9wN0hIVlZmX0pONF9USnVOM2l6dHV6OGdWcVBxQ1lXOHViRm5VSjluQ3E2d3hyT2xhN3dFdGttVTBPdnhRVTNBWkh5RGtHVEVwQXZ3X0ZrQzNDWm0yZFljakhxR05uNjRScHdyRkZLLW5PTHBjd0t4VFJ6QTFEQnluazhCVGJqT01BZURHOHRPMHczYi1tTktNemlJS3JIRFdxQQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Business Insider"
+    },
+    {
+      "title": "Senate passes bill with provision to expand federal public land sales",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDdHTzJoVTRqNEdkdE12dHExUUVSeTg5Zmk5U21PeHVQZUlXU0tnRDJNZXBDa0I2Q1NOX0RvOEZ6NjVZTTAtT084VlU0NWRMd0JxaXVFLU83RzAtSDczNkwxR1ExLVUyemp0Yy1sd2NmeUFtUE56SkVDYVlWbG04ZzlpNUNXS1F5UEI5ZGVHak9nRnZkU1FDdXRVVVFWaWJZaWl3NTMwRWl3QmZkdzVBUFJ1d0xwUQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "KUNC"
+    },
+    {
+      "title": "Bureau of Land Management Plans Corral Expansion",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjk4NlpvekNHdDg5T252U2l5YlgwTW0wMjZTbXREOWtNRmpZQ2RfMk9WdEhDOFhROUZPSkcxMzFEdFdhaG9mWDhCcVBsalRXbFdYcXRCSUVSZzA2YnhFZnhuWTlFNHVFQm9YOHBORGFIZWhEM3ZpaHlnUUZjZDItUDgwNVFUWGNBdUZGaA",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "Wisevoter"
+    },
+    {
+      "title": "Las Vegas audience to hear first complete reading of ‘Disney Adults’ musical",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjIxQmVxeG1MS2pSdnlUY2NRTEtlLXJXU1VheF9WamdENWx1bnY4bjMybXRyNmgwUzFNaEV3REFzOWRNRG00N0N3aGRtWHRTRXdKV2JEem5UVWxjSUotSzY2RVdiSHd0V0hPTld4U1NuMXRFVHVKNzlXRy0tSkVoQXZfZGNQOFJSc3pDTHBrOVdBX21GN0p3enh2Q29xUGxZZFRiR2wtbXpvZw",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "FOX5 Vegas"
+    },
+    {
+      "title": "Emergency Management Foundation puts new mobile support center into service",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUGVCaHlZckRlY0lLZXEwemZNcFBLWGNFRmpGYnZ2TEwtaHdGd0o0LTg4YzVxcV9wT21JdlRIcGhVbm1PX1M5UVhGTTdZSUNjV2dMbWRkMFdjNEVnRmlITjhWMTUyem5vNFBPSk1TbkYybmdLTWFpUTZoNmlPdHFpbWRmSVlhZkdkY2pia0xKT0RkT1dPblhZeFA4a1JBMDllOWw4a1hCN05CZENfNTRhVVBQZw",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "FOX5 Vegas"
+    },
+    {
+      "title": "Parking, resort fees going up at MGM Resorts Las Vegas Strip properties",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVWdOaENPWFEtd0NuX2VJLVZjVDdGRmY0WUpmUW0xc0o3eHM4ZUtWVXN6cHFHaWxsZ0JMTVJKbUNxYXpIZmVFRU80bEQzemNnSVpDYkxoTWQ0VXItXy1hRHJrSFNzNTRTX21USmp0aU5OWUdMTnNEVHNIMld5SFotX2ltanlqNjk1bDZFT29yNC1GZU9lTnRObW4tcUJmdG9vc0JTWDlZaGtLM3RkX1ZpRkJlNlF6eHl1V2JkaldMSjI4ckROZG1VUDNuMjZhQQ",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Las Vegas Review-Journal"
+    },
+    {
+      "title": "Overland Park considers $500 million plan for 1,200 new homes",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjN1RUw4U2tiV2NVblYtTnJmZzZXZ2tMTEhGRGt0c2I1NWxVNWx3N2hpOW1sdU0wZVRuNmpaLVFJM0hxU3VOWERRa0hscFBUTmV3NGxFX1JHQ1ViN3k4U0gwUk1idEhUVktCWEQzLTA4dmh4cl9hWjA5RUU5dEV2c1ppSkhvOG9wRjdQWNIBkgFBVV95cUxQd1lIV0E2VTJ1Slp2TTVTVWZCYlk4STlxNURCUVR6a0JreE9NdHd4ZFNldU1IQ2RBRzFlQjRMdlZjeTBoblZVRTJ0RGJzUVFISXB1OGp3dzJVNmVBWmRyOElUTEJOT0l6WEVrWDFOU2ViMGh6eWRGR3psb05Tbm8wbTE4Sy1CY3FCdjVYNVZwcW5LUQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "FOX4KC.com"
+    },
+    {
+      "title": "Lake Powell's decline spans a 1963 filling and a 2026 record low",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PSmNLM2I1TzBncnVxUFRBT2RVYl9yOXY1Z2FqRDdMY1ZpOFRNZFhOUVFfT0lSbEp4MGc0UDFURDU0UnJTemJDVWNrRDVLaUVNMlotNmQ4bU8xTnNL",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "qz.com"
+    },
+    {
+      "title": "Breeze Starts Tampa to Las Vegas Nonstops Jan. 5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTldqUlRXSjVBTDY0ZTBObXFzRGUwMnd5c0lqZHZsbW9LNVpVT212UzBDVG1ZR1RRM3FnbmZQT0VMWGt6Tnh3NDY2NmR5TTlBc21scFRlVEExTUcxRDJ6UTY0M2pYZkpHTGdNbThNb0NyLUpZZGFqQzJXWGFiR1JMUWcySGp4aUE",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "deeparrival.com"
+    },
+    {
+      "title": "Dead Driver Unidentifiable After Fiery Crash At New Haven Park: Police",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnlrN3N3V2JKQVA2Q3NRZW1jQjJ1RnF5eFl4MkdhNWFpOE1vdGVnRUl1TmU0YXdMcXBpMFVjajFENG12NUdLWlZ3SVdsSy1ybFBYX21VQXpCMFkyZkI3M0Y2N0VRNHdrRGpmY1RDOG9KcEhsWlpkVzFpMVpuZk1CczFDT3Z4cjRZMjc3bEdGVVZ3bS1rWnVJbGtaaVJ1Y0NPNklNb1lCUm92bFFybGswWlNuZEdQU1ZmOWdlODhnc3h6UzlxaGxr",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "After Canceling His 2026 U.S. Tour, ZAYN Returns for Only Five Shows",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOakFxUXdaQ3JaeHBMVWZwMlY1Y2NoNFRkZTdrc1BjQ3dUT0R3OWw3a2JWWUtCY3pENGl5R1VYenFDTF81N05uMHBMR0NMTGRyVGFlMWZEdFhhbElaOHJGaW5zU1BEbnUzcndDOW41R205T2YwMTMzb1pXcmhwdldCYUcxWDE0aGRWY3ppRnQwczNjSXJHV09wbnZNMElIUQ",
+      "reason": "outside the Las Vegas valley",
+      "sourceName": "https://travelhost.com/"
+    },
+    {
+      "title": "Meet Rudy, the Las Vegas City Jail’s new drug-detecting K9",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVlXYy1UbGZmZlB2c29ERDVLbkhMVXJzOUtBcXdPNkdqRHkxZFVCU2xOTXBHd2dsZmFxMHhITzFwSUxDaVM4WklxWXpvM1hndTBUVXc0X295ZGtDY2k4bXhCdXM2UlRoU1hkVVlQQUE0Mk9uMDlydTNLZXU0QkJvOFBlVEhrUm9aLU9EZnZGZmxCNVJoamY3ZnJPUDJRQ0pYcXdtZms1THZlOTdIRTFIeGQyYUZqVTQt",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "Doral Academy Breaks Ground on $10.5 Million Performing Arts Center in Las Vegas",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVBINzdSODlCckYtbnVtVE5wc2hZS3FuTDlYWEZKdWJIM2FMWllpMGhOUDk5R0N2ZUtwN3l0b3hISDZkTnI1dHNlc3FoMnpaNjJHUFR0M29pbEc5R3FVdG9aVVlfQ0R1c0dZX2o5Q0pJeVFkWVpPd0gxdlVMMXR3WFNoQmxNM19yOVZzS0xfdFN5MExHZzhEeTFLVU1NcXdlbzNOdTB4NHhIZw",
+      "reason": "no housing, neighborhood, development or lifestyle angle",
+      "sourceName": "Wisevoter"
+    }
+  ],
+  "warnings": []
+}
