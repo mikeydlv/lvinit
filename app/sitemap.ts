@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/charleston-boulevard-storm-drain-arts-district-las-vegas`,
+      lastModified: new Date("2026-12-10"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates`,
       lastModified: new Date("2026-12-09"),
       changeFrequency: "monthly",
