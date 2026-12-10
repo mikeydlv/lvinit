@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -448,13 +448,17 @@
       "status": "approved",
       "prior_status": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "times_seen": 1,
-      "lifecycle": "NEW",
+      "last_seen": "2026-12-09",
+      "times_seen": 2,
+      "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
           "date": "2026-12-07",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-09",
+          "lifecycle": "PERSISTING"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -467,6 +471,12 @@
           "url": "https://8newsnow.com/news/local-news/137-million-in-tax-breaks-approved-for-4-nevada-data-centers",
           "authority": 8,
           "published": "2026-12-07T21:44:16.000Z"
+        },
+        {
+          "name": "Nevada Current",
+          "url": "https://nevadacurrent.com/2026/12/09/goed-approves-137m-in-tax-breaks-for-4-data-centers-in-nevada",
+          "authority": 8,
+          "published": "2026-12-09T17:35:09.000Z"
         }
       ],
       "superseded_by": null,
@@ -477,6 +487,7 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -840,6 +851,53 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "FAIR_HOUSING_SUBJECT"
+        ],
+        "queued": []
+      }
+    },
+    "11ea7c52139c": {
+      "id": "DEV-2026-12-09-004",
+      "fingerprint": "11ea7c52139c",
+      "entity_id": "DEV-P-08EC8DAE",
+      "entity_name": "Unnamed mixed use (Clark County) — \"Clark County Zoning Commission Approves 53.3KSF Multi-Building Shopping Center\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "approval",
+      "status": "approved",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 44,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "NVBEX",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUy1KX05iTnI2aUpPRVhUaFp4WlBQaHpKR3pNbUJidFAyWlQ5RUtDQUxUTk1WSHpjak1WMTQ2Mk5vSVBEdi1weGRqR0ZVSWMzOXBiQTdTQkY0bjJLX01rZlJzdWVtNVd6c0hiTklUV2lHQlgxMjJxUTlmQTNfSktWSldIYnF5UFU",
+          "authority": 9,
+          "published": "2026-12-08T19:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
         ],
         "queued": []
       }
@@ -1747,6 +1805,54 @@
           "NO_PRIMARY_SOURCE",
           "NOT_MATERIAL",
           "NOT_NEW"
+        ],
+        "queued": []
+      }
+    },
+    "2194d548b9c9": {
+      "id": "DEV-2026-12-09-008",
+      "fingerprint": "2194d548b9c9",
+      "entity_id": "DEV-P-76EAB04D",
+      "entity_name": "Unnamed land (Clark County) — \"Greater Clark County Schools approves new zoning plan, reshaping middle school assignments\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "approval",
+      "status": "approved",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 31,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "WDRB",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWFTUGJSZzMwY3AzQ01OQkQ1UnllWGNaa3B6ZEN0Wnd2aUxYNGNWMWtVU0ZGMGlDcENhd3NWWUpDZlZKVk5PTHRYMTJmRmJkN3Q5czdfZ3diUTE3Y2hvc1lZdnpnQWlBYWJpczEyUVFYT0tHZm9XSXdnZ1JUTV9WNWZNOEpnN0UyREJ2eXA5M3l5SFc0QjhqQWtDWmx2NVBZVUswX05VbXRGcjdURTZucGI2bGo3U0pabzFjT1E3UTBDTG530gHYAUFVX3lxTE5JSXJ4M28yRVU5aDZZNTFUbTN2cmJvVEJ2QXVTVVFVelFzTkJzNkhVRUFod0dhRkk2MXJ3bDB5SDc1OGxkNXdPRUxEdlpCMVJJMnlWUnFjVGZ3aTQxaWxhbmpKNWMyZU9YRGpjZTJGQVJCY2FTcUY4emFtVklQaGcwOGxuc09HYU9DQUpPZjJ5ZE8xb204VWRsQlFnSVNwaVgyRVgtRlBMWVdJY1NWQVN3RTh5Mmd0ZnB1RUR2TmpzV1Q4S2JoREJ2YTAyVmw0X3h6ek9jdk81NA",
+          "authority": 9,
+          "published": "2026-12-09T23:50:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
         ],
         "queued": []
       }
@@ -2680,22 +2786,26 @@
       "changes": [
         "first time this project has been seen"
       ],
-      "event_type": "construction",
+      "event_type": "announcement",
       "status": "under construction",
-      "prior_status": null,
+      "prior_status": "under construction",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "times_seen": 1,
-      "lifecycle": "NEW",
+      "last_seen": "2026-12-09",
+      "times_seen": 2,
+      "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
           "date": "2026-12-03",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-09",
+          "lifecycle": "PERSISTING"
         }
       ],
-      "action": "MONITOR_ONLY",
+      "action": "DUPLICATE",
       "target": null,
-      "score": 42,
+      "score": 30,
       "confidence": "Medium",
       "sources": [
         {
@@ -2703,6 +2813,18 @@
           "url": "https://8newsnow.com/news/death-valley-national-park-begins-clean-up-following-rain-flooding",
           "authority": 8,
           "published": "2026-12-03T01:41:15.000Z"
+        },
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/death-valley-national-park-reopens-first-17-miles-of-badwater-road",
+          "authority": 8,
+          "published": "2026-12-10T03:10:53.000Z"
+        },
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/09/death-valley-national-park-reopens-road-to-badwate",
+          "authority": 8,
+          "published": "2026-12-09T17:20:00.000Z"
         }
       ],
       "superseded_by": null,
@@ -2712,7 +2834,9 @@
           "NOT_A_PUBLISHER_ACTION",
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
-          "NO_PRIMARY_SOURCE"
+          "NO_PRIMARY_SOURCE",
+          "NOT_MATERIAL",
+          "NOT_NEW"
         ],
         "queued": []
       }
@@ -3644,6 +3768,105 @@
           "NO_PRIMARY_SOURCE",
           "NOT_NEW",
           "FAIR_HOUSING_SUBJECT",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "47f82bf68697": {
+      "id": "DEV-2026-12-09-002",
+      "fingerprint": "47f82bf68697",
+      "entity_id": "DEV-SOUTHERN-BELTWAY",
+      "entity_name": "Southern Beltway",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "access change",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 48,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/traffic/driving-you-crazy/henderson-eyes-another-215-southern-beltway-widening-project-to-relieve-congestion-at-major-interchange",
+          "authority": 8,
+          "published": "2026-12-09T21:51:13.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
+    "48542bef5b2b": {
+      "id": "DEV-2026-12-09-001",
+      "fingerprint": "48542bef5b2b",
+      "entity_id": "DEV-P-CD39A4A9",
+      "entity_name": "Unnamed residential (Las Vegas (valley-wide)) — \"Las Vegas Planning Commission, advised by staff to nix 830 new homes, postpones vote\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 49,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmNjcHNhSi1DMWYxVE1BU1VyRlZxY0gzVGx1OXlyVnRqbXNWNUQtVXRCUThJT0RWb1QxV2Y3NnpCX3N2dHYtbG1yc2tmSFc4MTdBZm9vMnR6eFB3SlJOVnRWTlNRLU9FWXRNMGdZVjJGYVZkbW1OaHV0SmsySFlqQl9mWWZZV005UC1xTzhQR0ZEQXR4OUpadkFzTmp2dDhFaW5maXJoQ3VWNkpsRFh1dlNibnRIOUFBWHgxWi1uU0FsQdIBxwFBVV95cUxPa3JuOXBjSlBYdldNeUdYbm5MUks4OHRDNGFLMUtJZFdJWFlGRFJobmp6cU96WmN6X2E2SXVJejQ0ODdyckIyT1ZxN3ROSXJlSjJPYV9PWnlVOXRyQXRwTFd6Y2tvSEFqblRPTHdubExjYl9YcDAtYXp5ZU5UeFNpbVFfODFMcHVNbGZmZG0ydUtYRl9VcVEtc04xbjN6UEFWSDQ5MkRyb0VON1FuZGdaREpRd1hLMnNDRktqTEJUSlFWODRHdHVN",
+          "authority": 8,
+          "published": "2026-12-09T04:33:27.000Z"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLTJ6VlJ3VVRJNS00aFhlVThjMlJIVElSVHZtaUN3Y1M3YmZyNG1ySkNibnA4bXBwMVp1b180SnUwRkZBZFN2elRFcHJnWDBBblZzMHRyU1dIZ29LM25CemNNYTl5X3pHYTE2V3lWcTE5a0IxZGxlVXpncUk0ejFFZnd2UFZfUFUwZVFjZnVhMGVwdw",
+          "authority": 9,
+          "published": "2026-12-09T04:33:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -5870,6 +6093,53 @@
         "queued": []
       }
     },
+    "6f03b71ee3dc": {
+      "id": "DEV-2026-12-09-006",
+      "fingerprint": "6f03b71ee3dc",
+      "entity_id": "DEV-P-20D5228E",
+      "entity_name": "Unnamed road (Las Vegas (valley-wide)) — \"Santa Rosa County announces temporary Las Vegas Trail road closure in Navarre\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "access change",
+      "status": "announced",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 42,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "WKRG",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZVFwMjZpQ25vZGtJTGtGY3FVNzBOaUM0Qm11WV9VVlR2dzF3Zi1veDYwQjZOUFByQ25jazNTR29qS0lUZTZndFB2S1p3RXo1MDdndnJpenBPWkFWRDlHSHpvX2dFYkwxZjVETUxFN2VLdDgwUXpaeC1qa0t1WnRwb2d2MDF3dGNEZHFuLU5JcGxWOW9yTmZqemhZWHNuQVdYSzNEVU1BbFhCMFhXRVBZT1NDR094c1lmTnIxbjJpcGF0cXB1ckFka2dVOGxhWHlx0gHWAUFVX3lxTE1oTzY2dUxfU3ZadWtBM3c0RWNoR2g4d2N0UGw2dTNoR3hNMTlZVHhMZ3FWM1VFakM5SDNXVmlKUFRkOTJpMjczSld0enBnYWJKNVl1dHN4SzU2VEtWUWxvTV9HS0hCRE1sbWRycC1OV0dwcGhacXU2cS1YSXNQX2d0d2NpTXNhU0tCcGw0cXdQQlpaQVpCbWlqT1NyNkRNWDVrMm52SHRGLU1MMUxpYmJURXdIb1I1alhyc05zcXZqRFk3NHZveHdROTg1bWp0c0wtZjBrclE",
+          "authority": 9,
+          "published": "2026-12-09T14:47:19.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "6f19e5ec5016": {
       "id": "DEV-2026-10-08-005",
       "fingerprint": "6f19e5ec5016",
@@ -6871,6 +7141,53 @@
         "queued": []
       }
     },
+    "7e3e584b14d1": {
+      "id": "DEV-2026-12-09-003",
+      "fingerprint": "7e3e584b14d1",
+      "entity_id": "DEV-P-64706D58",
+      "entity_name": "Unnamed road (Clark County) — \"Construction begins on Spring Mountain Road project\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "construction",
+      "status": "under construction",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 45,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/construction-begins-on-spring-mountain-road-project",
+          "authority": 8,
+          "published": "2026-12-10T00:44:51.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "7fc2d232678a": {
       "id": "DEV-2026-10-06-004",
       "fingerprint": "7fc2d232678a",
@@ -7764,6 +8081,52 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "95ec9825ac8d": {
+      "id": "DEV-2026-12-09-005",
+      "fingerprint": "95ec9825ac8d",
+      "entity_id": "DEV-CASHMAN-CENTER",
+      "entity_name": "Cashman Center",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 43,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal — Business",
+          "url": "https://reviewjournal.com/business/housing/cashman-center-now-penciled-for-big-housing-project-sells-for-36m-3924771",
+          "authority": 8,
+          "published": "2026-12-09T22:05:22.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
         ],
         "queued": []
       }
@@ -8697,7 +9060,7 @@
       "first_seen": "2026-10-22",
       "last_seen": "2026-10-24",
       "times_seen": 3,
-      "lifecycle": "PERSISTING",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-22",
@@ -8706,6 +9069,10 @@
         {
           "date": "2026-10-23",
           "lifecycle": "PERSISTING"
+        },
+        {
+          "date": "2026-12-09",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "DUPLICATE",
@@ -9129,11 +9496,15 @@
       "first_seen": "2026-10-24",
       "last_seen": "2026-10-24",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-24",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-09",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -10925,6 +11296,54 @@
         "queued": []
       }
     },
+    "caa10f33bcca": {
+      "id": "DEV-2026-12-09-009",
+      "fingerprint": "caa10f33bcca",
+      "entity_id": "DEV-P-947B9B27",
+      "entity_name": "Unnamed park (Las Vegas (valley-wide)) — \"Tech exec reveals plans for lavish $680M Las Vegas racetrack with giant pool, exclusive pr\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 31,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS3F5LTg5bk5qQlR2MGpFN1ZNU2gwM2s0OEJIbXhwYmczaUlBVXRSNjhadGNtWHd4VUJDR0hyR3FiU1lmXzYySkJRTWJ6Mkd6dF9BRlpMcExCd3VSWGNGRm5lWlY2Y24yT0FCLVRLa1BsM3ZEbnFpYWxQQkdiSnJ0SXZVaEowaVR6dFRCbFFUTFlNS0tJZEJfZjhsTUVmT3FQUFM4OQ",
+          "authority": 9,
+          "published": "2026-12-09T22:07:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "caeeacc179e1": {
       "id": "DEV-2026-11-14-002",
       "fingerprint": "caeeacc179e1",
@@ -12246,6 +12665,54 @@
         "queued": []
       }
     },
+    "e8a62f46e217": {
+      "id": "DEV-2026-12-09-007",
+      "fingerprint": "e8a62f46e217",
+      "entity_id": "DEV-P-49DE9027",
+      "entity_name": "Unnamed employment (Clark County) — \"Clark County Teachers' Group Proposes Data Center Tax to Fund Nevada Schools\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-09",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 33,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTU5JVWRJQ1J5NXk5T1h1X0h2WndSQjJPNTJjSFYzbTV3ajFweHpwWVZiZlQ1VzBGSW5mN19RX2tQZjBiNWN5MEswdTFhX1lUSl94c3N3YUtheDlCTVJYYi1Od1V1ZFJIMGt3MmxrVDhPdUhPOXU0dDVzc3JPSDZqRkRnTGpuZVVNQjJqY2lR",
+          "authority": 9,
+          "published": "2026-12-09T01:45:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "eaa7bd6062c8": {
       "id": "DEV-2026-10-01-004",
       "fingerprint": "eaa7bd6062c8",
@@ -13265,12 +13732,12 @@
       "changes": [
         "approved → partially open"
       ],
-      "event_type": "construction",
+      "event_type": "announcement",
       "status": "partially open",
       "prior_status": "partially open",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-08",
-      "times_seen": 23,
+      "last_seen": "2026-12-09",
+      "times_seen": 24,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -13292,15 +13759,9 @@
       ],
       "action": "DUPLICATE",
       "target": "/guides/aries-henderson",
-      "score": 46,
+      "score": 47,
       "confidence": "Medium",
       "sources": [
-        {
-          "name": "Nevada Business Magazine",
-          "url": "https://nevadabusiness.com/2026/10/olive-crests-las-vegas-gala-raises-1-million-to-expand-services-and-facilities-to-serve-more-children-and-families",
-          "authority": 8,
-          "published": "2026-10-15T16:30:26.000Z"
-        },
         {
           "name": "News 3 Las Vegas",
           "url": "https://news3lv.com/news/local/two-nevada-state-parks-temporarily-closing-maintenance-nvsp-outdoors-recreation-las-vegas",
@@ -13414,6 +13875,12 @@
           "url": "https://ktnv.com/news/jade-promenade-groundbreaking-marks-new-development-planned-for-las-vegas-chinatown",
           "authority": 8,
           "published": "2026-12-08T19:47:42.000Z"
+        },
+        {
+          "name": "KTNV 13 Action News",
+          "url": "https://ktnv.com/neighborhoods/east-las-vegas/peace-of-mind-25m-expansion-brings-specialized-childrens-heart-care-closer-to-home-in-las-vegas",
+          "authority": 8,
+          "published": "2026-12-10T00:58:31.000Z"
         }
       ],
       "superseded_by": "aa389dac718a",
@@ -13425,7 +13892,8 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_MATERIAL",
-          "NOT_NEW"
+          "NOT_NEW",
+          "FAIR_HOUSING_SUBJECT"
         ],
         "queued": []
       }
