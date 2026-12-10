@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildStoryMetadata, type StoryMeta } from "@/lib/story";
+import Container from "@/components/ui/Container";
 import {
   StoryPage,
   StoryLede,
   StorySection,
   StoryGallery,
+  StoryVideo,
 } from "@/components/story";
 
 // ---------------------------------------------------------------------------
@@ -45,6 +47,9 @@ import {
 // Inline photo (added 2026-12-03, right after the lede): Mikey's closer drone
 // shot of the front entrance and outdoor pools, so readers get a clear look
 // at the building the hero text overlays.
+// VIDEO (added 2026-12-10): Mikey's own YouTube video EcC5jK2Kufk, an exterior
+// aerial look at the club, embedded right after the lede (which carries the
+// Dec. 14 date) so readers get the answer first, then the footage.
 // ---------------------------------------------------------------------------
 
 const PATH = "/guides/life-time-durango-opening-southwest-las-vegas";
@@ -129,6 +134,20 @@ export default function LifeTimeDurangoPage() {
         kicker="New & Noteworthy"
         lead="If you've driven past Durango and Sunset lately, you've seen it: the huge new building on the southeast corner, across Sunset from IKEA. It's Life Time Durango, and Life Time's own location page now says it's arriving December 14. The company describes it as a 128,000-square-foot athletic country club on 15 acres, with indoor and outdoor pools, indoor pickleball, kids space and coworking under one roof."
       />
+
+      <StoryVideo
+        youtubeId="EcC5jK2Kufk"
+        title="Life Time Durango opening date and aerial view in Southwest Las Vegas"
+        eyebrow="Watch"
+        heading="Life Time Durango from the air"
+        watchUrl="https://www.youtube.com/watch?v=EcC5jK2Kufk"
+      />
+      <Container className="pb-4">
+        <p className="mx-auto max-w-[900px] text-caption text-lvinit-warmgray">
+          LVINIT drone footage shows the new Life Time club and outdoor pool
+          deck at Durango and Sunset.
+        </p>
+      </Container>
 
       <StoryGallery
         columns={1}
