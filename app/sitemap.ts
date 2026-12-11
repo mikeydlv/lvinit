@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/summerlin-parkway-215-interchange-ramp-shift-las-vegas`,
+      lastModified: new Date("2026-12-11"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/charleston-boulevard-storm-drain-arts-district-las-vegas`,
       lastModified: new Date("2026-12-10"),
       changeFrequency: "monthly",
