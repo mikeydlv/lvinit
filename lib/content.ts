@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "summerlin-parkway-215-interchange-ramp-shift-las-vegas",
+    title: "The Summerlin Parkway Ramp to the Northbound 215 Moves Dec. 17: What's Changing at the Interchange",
+    dek: "Clark County closes the old westbound Summerlin Parkway on-ramp to the northbound 215 on Dec. 17 and opens a new one just east of it. What changes, what the $130 million interchange rebuild is building, and how to track closures.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-11",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-CC215-SUMMERLIN-PKWY-INTERCHANGE-RAMP-SHIFT (county project page, ramp
+    // exhibit, project sheet and look-aheads read). No first-party photo of
+    // the interchange exists, so it carries a generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug summerlin-parkway-215-interchange-ramp-shift-las-vegas \
+    //     --category "Local Feature" --subject "215 / Summerlin Pkwy Ramp" \
+    //     --out summerlin-parkway-215-ramp-shift-editorial-cover.webp
+    image: "/images/covers/summerlin-parkway-215-ramp-shift-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/summerlin-parkway-215-interchange-ramp-shift-las-vegas",
+  },
+  {
     slug: "charleston-boulevard-storm-drain-arts-district-las-vegas",
     title: "Why Charleston Boulevard Through the Arts District Is Torn Up, and When It Ends",
     dek: "The cone zone on Charleston between Commerce Street and Maryland Parkway is a $49 million City of Las Vegas storm drain project meant to cut downtown flooding. What's going in, where, how long the city expects it to last, and how to get updates.",
