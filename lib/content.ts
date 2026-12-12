@@ -245,6 +245,26 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas",
+    title: "Why Spring Mountain Road Is Torn Up Between Rainbow and Decatur, and How Long It Lasts",
+    dek: "Clark County started a $5.7 million rebuild of Spring Mountain Road between Rainbow and Decatur on Nov. 30: new pavement, raised medians, driveways, ADA ramps, lighting and signals along the Chinatown corridor. What it means for getting around, and when the county expects it to finish.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-12",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-SPRING-MOUNTAIN-RD-PH2-RAINBOW-DECATUR-CHINATOWN (county project page,
+    // notice of construction, 72-hour notice and news releases read). No
+    // first-party photo of Spring Mountain Rd exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas \
+    //     --category "Local Feature" --subject "Spring Mountain Rd" \
+    //     --out spring-mountain-road-chinatown-construction-editorial-cover.webp
+    image: "/images/covers/spring-mountain-road-chinatown-construction-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas",
+  },
+  {
     slug: "summerlin-parkway-215-interchange-ramp-shift-las-vegas",
     title: "The Summerlin Parkway Ramp to the Northbound 215 Moves Dec. 17: What's Changing at the Interchange",
     dek: "Clark County closes the old westbound Summerlin Parkway on-ramp to the northbound 215 on Dec. 17 and opens a new one just east of it. What changes, what the $130 million interchange rebuild is building, and how to track closures.",

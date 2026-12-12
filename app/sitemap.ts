@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas`,
+      lastModified: new Date("2026-12-12"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/summerlin-parkway-215-interchange-ramp-shift-las-vegas`,
       lastModified: new Date("2026-12-11"),
       changeFrequency: "monthly",
