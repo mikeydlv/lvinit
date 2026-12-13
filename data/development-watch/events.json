@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -263,6 +263,53 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "0531713bbc4c": {
+      "id": "DEV-2026-12-12-001",
+      "fingerprint": "0531713bbc4c",
+      "entity_id": "DEV-P-BBA5947C",
+      "entity_name": "Unnamed road (Las Vegas (valley-wide)) — \"$5.7M Spring Mountain Road project brings traffic delays to Chinatown\"",
+      "change_class": "MATERIAL_UPDATE",
+      "changes": [
+        "unclear → under construction"
+      ],
+      "event_type": "construction",
+      "status": "under construction",
+      "prior_status": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-12",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 41,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "FOX5 Vegas",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckE1cHZMZXd6ak9XbG1mdTRsN1doempydjVINUFLeTNJV05RSW53R3RnbjBOWVQxcmJsNXYwX2ZZa25mV3kxRzVkWl93REppQmp1RWxyS0VSNzVRNy1OMHBaS0VRQlBJOVBOcncyVWVuMExzQXpyTEN3OEVaRnVqcGwydnlTMlY2bnVWWkdUclhMUQ",
+          "authority": 8,
+          "published": "2026-12-10T19:04:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -2139,8 +2186,8 @@
       "status": "unclear",
       "prior_status": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "times_seen": 1,
+      "last_seen": "2026-12-12",
+      "times_seen": 2,
       "lifecycle": "DUPLICATE",
       "lifecycle_history": [
         {
@@ -2158,6 +2205,12 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdE9samhFeVNBZ0dDZHd5YmNXamhRbm9OaTVseWIxWlBiTldaVWpaVVBNbThWd3k0TWVvVzMwa19DendqWkphZXJ0bW8wc3pIMndsY0hhVjN1YUxDOWNSWUZkLU5BMEdxa1BkUlM5anpBZzVGczZEejFxV2VxcUZiVWl5bU5DTFNHdEhJQ1BjY29ON0k",
           "authority": 9,
           "published": "2026-12-11T00:13:00.000Z"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp3bW84LWtuV19NR0x0dDEtY3IwS0txY1BmbzlRM1JnZjVyU3NtbEU1OXRWWEROXzBtdHFfN3l5NENnV2JNWFBUek9fYTBtUG9WUFFvcTVqd2pSR0tqb3RkbFdfdVU4Rk1ta3JxcnpYb1p6ZGUyUm5Gek9vTTcyOGRHSTQyMG44cWJZdVlWRnc3MlV3RmMzMkRTV2p1WUFL",
+          "authority": 9,
+          "published": "2026-12-11T00:13:46.000Z"
         }
       ],
       "superseded_by": null,
@@ -3246,12 +3299,12 @@
       "changes": [
         "filed → approved"
       ],
-      "event_type": "land deal",
+      "event_type": "announcement",
       "status": "approved",
       "prior_status": "approved",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-25",
-      "times_seen": 2,
+      "last_seen": "2026-12-12",
+      "times_seen": 3,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -3264,9 +3317,9 @@
         }
       ],
       "action": "DUPLICATE",
-      "target": null,
-      "score": 42,
-      "confidence": "Low",
+      "target": "/guides/binions-horseshoe-sign-neon-museum-relighting-downtown-las-vegas",
+      "score": 46,
+      "confidence": "Medium",
       "sources": [
         {
           "name": "Nevada Current",
@@ -3279,6 +3332,12 @@
           "url": "https://reviewjournal.com/business/vegas-business/innovation/data-center-giants-land-buying-binge-in-las-vegas-comes-to-500m-3919168",
           "authority": 8,
           "published": "2026-11-25T13:00:19.000Z"
+        },
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/12/data-center-tax-breaks-face-repeal-as-lawmakers-ci",
+          "authority": 8,
+          "published": "2026-12-12T10:00:00.000Z"
         }
       ],
       "superseded_by": null,
@@ -4154,11 +4213,15 @@
       "first_seen": "2026-10-27",
       "last_seen": "2026-10-27",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-27",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-12",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -4683,11 +4746,15 @@
       "first_seen": "2026-10-27",
       "last_seen": "2026-10-27",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-27",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-12",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -11227,11 +11294,15 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-12-10",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-12",
+          "lifecycle": "RESOLVED"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -11246,7 +11317,7 @@
           "published": "2026-12-10T21:19:42.000Z"
         }
       ],
-      "superseded_by": null,
+      "superseded_by": "0531713bbc4c",
       "handoff": {
         "eligible": false,
         "blockers": [
@@ -11355,6 +11426,54 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "c16b9875a7e4": {
+      "id": "DEV-2026-12-12-002",
+      "fingerprint": "c16b9875a7e4",
+      "entity_id": "DEV-P-E7BAB728",
+      "entity_name": "Unnamed residential (Las Vegas (valley-wide)) — \"Above the law, at home and abroad\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-12",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 35,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/12/above-the-law-at-home-and-abroad",
+          "authority": 8,
+          "published": "2026-12-12T10:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -14303,13 +14422,17 @@
       "status": "proposed",
       "prior_status": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "times_seen": 1,
-      "lifecycle": "NEW",
+      "last_seen": "2026-12-12",
+      "times_seen": 2,
+      "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
           "date": "2026-12-11",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-12",
+          "lifecycle": "PERSISTING"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -14328,6 +14451,12 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEpLTXE1dHVYTl9MYUcySWlWNDVRZGRYV0NMWVQ5dk5faFRsZjZmcjBYaU5FeGRlNmtSMTRnN0VIdjN6dmpiSUh1dnNtQlVaeGFmblVBRHRuVV9GNEJVM3ZLQTJzQWxBU2hpMElwTGpfRS1ReVNGWllxQ1k3dU0wQUYxSWFLc0RpdFg2SlE4NnBRamhIUS1tSHpVVjhMWmlocnRRbzJNVS1zRWlXdkgwQzdYOA",
           "authority": 9,
           "published": "2026-12-11T07:17:00.000Z"
+        },
+        {
+          "name": "FOX5 Vegas",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzZBTDZHLVVQdnRGeExhaXkwOGM4RFp3MEY0Nk15U0hPVDE4M0ZwcEt0WkJpendNVmMxSmEzMWM5dV81NTl6SFF3Zm44c1h6Q3pISzRPaFE4YXVpR0Y2N2hmZUx3V1o4OHcwYXVyb1pGY3o0Y1FvNzQxS3dOeGhtYTNpTWRYYXc2RDRYLUhSVTZIajNrZFNGQU5JTEh4aEpQOTBuenhB",
+          "authority": 8,
+          "published": "2026-12-11T07:17:00.000Z"
         }
       ],
       "superseded_by": null,
@@ -14338,6 +14467,7 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
