@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas",
+    title: "Shaq's New Boys & Girls Club at Lake Mead and Lamb Opens to Kids Jan. 4: What's Inside, What It Costs, How to Sign Up",
+    dek: "The $24 million Shaquille O'Neal Clubhouse at 4400 Kell Lane cut its ribbon Dec. 11 and opens to kids Jan. 4, 2027: pre-K, after-school, a Lakers gym, Raiders field and UFC boxing gym. The published prices and how to get on the interest list.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-13",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary
+    // LR-SHAQ-CLUBHOUSE-YOUTH-COMPLEX-KELL-LN (bgcsnv.org page, News 3 and
+    // Las Vegas Focal read). No first-party photo of the clubhouse exists,
+    // so it carries a generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas \
+    //     --category "Local Feature" --subject "Shaq Clubhouse" \
+    //     --out shaquille-oneal-clubhouse-northeast-las-vegas-editorial-cover.webp
+    image: "/images/covers/shaquille-oneal-clubhouse-northeast-las-vegas-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas",
+  },
+  {
     slug: "spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas",
     title: "Why Spring Mountain Road Is Torn Up Between Rainbow and Decatur, and How Long It Lasts",
     dek: "Clark County started a $5.7 million rebuild of Spring Mountain Road between Rainbow and Decatur on Nov. 30: new pavement, raised medians, driveways, ADA ramps, lighting and signals along the Chinatown corridor. What it means for getting around, and when the county expects it to finish.",
