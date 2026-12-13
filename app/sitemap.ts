@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas`,
+      lastModified: new Date("2026-12-13"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/spring-mountain-road-rainbow-decatur-construction-chinatown-las-vegas`,
       lastModified: new Date("2026-12-12"),
       changeFrequency: "monthly",
