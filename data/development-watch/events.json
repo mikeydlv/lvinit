@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -918,11 +918,15 @@
       "first_seen": "2026-10-28",
       "last_seen": "2026-10-28",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-28",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-13",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -1917,8 +1921,8 @@
       "status": "approved",
       "prior_status": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "times_seen": 1,
+      "last_seen": "2026-12-13",
+      "times_seen": 2,
       "lifecycle": "REJECTED",
       "lifecycle_history": [
         {
@@ -1934,6 +1938,12 @@
         {
           "name": "WDRB",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWFTUGJSZzMwY3AzQ01OQkQ1UnllWGNaa3B6ZEN0Wnd2aUxYNGNWMWtVU0ZGMGlDcENhd3NWWUpDZlZKVk5PTHRYMTJmRmJkN3Q5czdfZ3diUTE3Y2hvc1lZdnpnQWlBYWJpczEyUVFYT0tHZm9XSXdnZ1JUTV9WNWZNOEpnN0UyREJ2eXA5M3l5SFc0QjhqQWtDWmx2NVBZVUswX05VbXRGcjdURTZucGI2bGo3U0pabzFjT1E3UTBDTG530gHYAUFVX3lxTE5JSXJ4M28yRVU5aDZZNTFUbTN2cmJvVEJ2QXVTVVFVelFzTkJzNkhVRUFod0dhRkk2MXJ3bDB5SDc1OGxkNXdPRUxEdlpCMVJJMnlWUnFjVGZ3aTQxaWxhbmpKNWMyZU9YRGpjZTJGQVJCY2FTcUY4emFtVklQaGcwOGxuc09HYU9DQUpPZjJ5ZE8xb204VWRsQlFnSVNwaVgyRVgtRlBMWVdJY1NWQVN3RTh5Mmd0ZnB1RUR2TmpzV1Q4S2JoREJ2YTAyVmw0X3h6ek9jdk81NA",
+          "authority": 9,
+          "published": "2026-12-09T23:50:00.000Z"
+        },
+        {
+          "name": "WDRB",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUlyeDNvMkVVOWg2WTUxVG0zdnJib1RCdkF1U1VRVXpRc05CczZIVUVBaHdHYUZJNjFyd2wweUg3NThsZDV3T0VMRHZaQjFSSTJ5VlJxY1Rmd2k0MWlsYW5qSjVjMmVPWERqY2UyRkFSQmNhU3FGOHphbVZJUGhnMDhsbnNPR2FPQ0FKT2YyeWRPMW9tOFVkbEJRZ0lTcGlYMkVYLUZQTFlXSWNTVkFTd0U4eTJndGZwdUVEdk5qc1dUOEtiaERCdmEwMlZsNF94enpPY3ZPNTTSAdgBQVVfeXFMTklJcngzbzJFVTloNlk1MVRtM3ZyYm9UQnZBdVNVUVV6UXNOQnM2SFVFQWh3R2FGSTYxcndsMHlINzU4bGQ1d09FTER2WkIxUkkyeVZScWNUZndpNDFpbGFuako1YzJlT1hEamNlMkZBUkJjYVNxRjh6YW1WSVBoZzA4bG5zT0dhT0NBSk9mMnlkTzFvbThVZGxCUWdJU3BpWDJFWC1GUExZV0ljU1ZBU3dFOHkyZ3RmcHVFRHZOanNXVDhLYmhEQnZhMDJWbDRfeHp6T2N2TzU0",
           "authority": 9,
           "published": "2026-12-09T23:50:00.000Z"
         }
@@ -2469,6 +2479,54 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
+    "30f4699eeeae": {
+      "id": "DEV-2026-12-13-003",
+      "fingerprint": "30f4699eeeae",
+      "entity_id": "DEV-VEGAS",
+      "entity_name": "VEGAS",
+      "change_class": "DUPLICATE",
+      "changes": [
+        "same as tracked record"
+      ],
+      "event_type": "announcement",
+      "status": "partially open",
+      "prior_status": "partially open",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "times_seen": 1,
+      "lifecycle": "DUPLICATE",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-13",
+          "lifecycle": "DUPLICATE"
+        }
+      ],
+      "action": "DUPLICATE",
+      "target": "/guides/aries-henderson",
+      "score": 53,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/las-vegas-realtors-struggle-to-buy-homes-as-rates-and-lending-rules-tighten",
+          "authority": 8,
+          "published": "2026-12-11T04:20:42.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_MATERIAL",
+          "NOT_NEW"
         ],
         "queued": []
       }
@@ -6879,11 +6937,15 @@
       "first_seen": "2026-10-28",
       "last_seen": "2026-10-28",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-28",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-13",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -10478,11 +10540,15 @@
       "first_seen": "2026-10-28",
       "last_seen": "2026-10-28",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-28",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-13",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -10553,6 +10619,52 @@
           "NO_PRIMARY_SOURCE",
           "NOT_NEW",
           "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "b029293767fe": {
+      "id": "DEV-2026-12-13-002",
+      "fingerprint": "b029293767fe",
+      "entity_id": "DEV-OPERATION-LIFE",
+      "entity_name": "Operation Life",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "opening",
+      "status": "open",
+      "prior_status": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-13",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 42,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/13/west-las-vegas-library-names-storytime-room-for-ac",
+          "authority": 8,
+          "published": "2026-12-13T10:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
         ],
         "queued": []
       }
@@ -11882,6 +11994,52 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "c7c8e9e61e35": {
+      "id": "DEV-2026-12-13-001",
+      "fingerprint": "c7c8e9e61e35",
+      "entity_id": "DEV-SHANGHAI-PLAZA-ON-SPRING",
+      "entity_name": "Shanghai Plaza on Spring",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "construction",
+      "status": "under construction",
+      "prior_status": null,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-13",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 54,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/13/construction-begins-on-2nd-phase-of-spring-mountai",
+          "authority": 8,
+          "published": "2026-12-13T10:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
         ],
         "queued": []
       }
