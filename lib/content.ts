@@ -245,6 +245,26 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils",
+    title: "First Day Hikes Near Las Vegas: New Year's Eve and Jan. 1 Walks at Valley of Fire, Ice Age Fossils, the Old Fort and Spring Mountain Ranch",
+    dek: "Nevada State Parks posted its 2027 First Day Hikes. Near Las Vegas: a midnight hike at Ice Age Fossils, six guided Valley of Fire hikes on Jan. 1, a Lake Harriet loop and two Old Fort programs. Times, fees and which need sign-up.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-14",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar item
+    // LR-NV-STATE-PARKS-FIRST-DAY-HIKES-2027 (condition resolved 2026-12-14:
+    // official parks.nv.gov listing now includes Valley of Fire). No
+    // first-party photo of these parks exists, so it carries a generated
+    // LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils \
+    //     --category "Local Feature" --subject "First Day Hikes" \
+    //     --out first-day-hikes-2027-las-vegas-editorial-cover.webp
+    image: "/images/covers/first-day-hikes-2027-las-vegas-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils",
+  },
+  {
     slug: "shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas",
     title: "Shaq's New Boys & Girls Club at Lake Mead and Lamb Opens to Kids Jan. 4: What's Inside, What It Costs, How to Sign Up",
     dek: "The $24 million Shaquille O'Neal Clubhouse at 4400 Kell Lane cut its ribbon Dec. 11 and opens to kids Jan. 4, 2027: pre-K, after-school, a Lakers gym, Raiders field and UFC boxing gym. The published prices and how to get on the interest list.",

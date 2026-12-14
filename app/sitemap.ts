@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils`,
+      lastModified: new Date("2026-12-14"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/shaquille-oneal-clubhouse-boys-girls-club-lake-mead-lamb-northeast-las-vegas`,
       lastModified: new Date("2026-12-13"),
       changeFrequency: "monthly",
