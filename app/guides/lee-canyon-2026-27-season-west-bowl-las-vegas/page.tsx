@@ -30,6 +30,10 @@ import { StoryPage, StoryLede, StorySection } from "@/components/story";
 //   Bluebird chair, set to begin operations Sat Dec 12; GM Josh Bean quote
 //   (skiable vertical to 1,000 ft); lift tickets from $9 with prices rising
 //   after Nov 10; revamped Bighorn Grill and Bristlecone Bar menus.
+// UPDATE 2026-12-14 (Daily Publisher, Local Radar LR-LEE-CANYON-WEST-BOWL-2026):
+//   leecanyonlv.com re-read: "Wild West Bowl! Now open." No date on the site;
+//   Dec 8 first rides attributed to News 3 (Dec 8) and Fox5 (Dec 9) as read
+//   by Local Radar. Dec 12 "target" lines updated.
 // CONFLICTS HANDLED: trail count (5 official vs 6 KSNV) and terrain name
 //   (West Bowl vs Wild West Bowl) are both attributed. Dec 12 is attributed
 //   to KSNV and framed as snow-dependent. The $17M/5-yr figure on the same
@@ -77,7 +81,7 @@ const meta: StoryMeta = {
   imageHeight: 941,
   imageAlt: HERO_ALT,
   datePublished: "2026-11-16",
-  dateModified: "2026-11-16",
+  dateModified: "2026-12-14",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -182,14 +186,15 @@ export default function LeeCanyonSeasonPage() {
             brings five new trails.
           </li>
           <li>
-            <span className="text-lvinit-black">When the new terrain opens:</span>{" "}
-            not on opening day.{" "}
+            <span className="text-lvinit-black">The new terrain is open:</span>{" "}
+            update, Dec. 14. Lee Canyon&rsquo;s site now says its brand-new
+            Wild West Bowl chairlift is &ldquo;now open.&rdquo; Local TV
+            (News 3 and Fox5) reported it started running Tuesday, Dec. 8,
+            a few days ahead of the Dec. 12 target{" "}
             <a href={KSNV} className={extCls} target="_blank" rel="noopener noreferrer">
               KSNV
             </a>{" "}
-            reported the terrain, which it calls the Wild West Bowl, is set to
-            begin operations Saturday, Dec. 12. Treat that as the target, not
-            a guarantee.
+            had reported earlier.
           </li>
           <li>
             <span className="text-lvinit-black">More lifts:</span> a new
@@ -243,12 +248,13 @@ export default function LeeCanyonSeasonPage() {
       <StorySection heading="Opening day vs. the new terrain">
         <p className="text-body-lg text-lvinit-warmgray">
           This is the part people will mix up. The season opens Nov. 20, but
-          the West Bowl isn&rsquo;t expected to run that day. KSNV reported a
-          Dec. 12 start for the new terrain. I couldn&rsquo;t find that date on
-          Lee Canyon&rsquo;s own pages, and new terrain on a Southern Nevada
-          mountain depends on snow, natural or made. If you&rsquo;re driving
-          up specifically to ride the new chair, check the resort&rsquo;s
-          lift and trail status that morning.
+          the West Bowl didn&rsquo;t run that day. Update, Dec. 14: the new
+          chair, which Lee Canyon now calls the Wild West Bowl, is open, per
+          the resort&rsquo;s site. News 3 and Fox5 reported first rides on
+          Tuesday, Dec. 8. Terrain on a Southern Nevada mountain still depends
+          on snow, natural or made, so if you&rsquo;re driving up
+          specifically to ride the new chair, check the resort&rsquo;s lift
+          and trail status that morning.
         </p>
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
           Lee Canyon hasn&rsquo;t posted opening-day hours or which lifts and
@@ -389,9 +395,10 @@ export default function LeeCanyonSeasonPage() {
       <StorySection muted heading="What I haven't confirmed">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">The West Bowl opening date.</span>{" "}
-            Dec. 12 comes from KSNV. It isn&rsquo;t on the resort pages I read,
-            and it depends on snow.
+            <span className="text-lvinit-black">The exact first day.</span>{" "}
+            Lee Canyon&rsquo;s site says the Wild West Bowl is now open but
+            doesn&rsquo;t give a date. The Dec. 8 date comes from News 3 and
+            Fox5 reports.
           </li>
           <li>
             <span className="text-lvinit-black">The trail count and name.</span>{" "}
