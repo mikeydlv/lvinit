@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/neon-museum-moving-main-street-stewart-downtown-las-vegas`,
+      lastModified: new Date("2026-12-15"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils`,
       lastModified: new Date("2026-12-14"),
       changeFrequency: "monthly",
