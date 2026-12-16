@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "harry-reid-airport-next-era-las-modernization-terminal-1-terminal-3",
+    title: "Harry Reid Airport's Next Era LAS Plan: A Rebuilt Terminal 1, Flyovers Between Terminals, and a Survey Locals Can Take",
+    dek: "The airport showed its first Next Era LAS concepts to the County Commission on Dec. 15: pier-style concourses at Terminal 1 with up to 14 new gates, Terminal 3 ticketing and baggage changes, and roadway flyovers. What's planned, what's underway, and how to weigh in.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-16",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-NEXT-ERA-LAS-AIRPORT-MODERNIZATION (presented 2026-12-15). No
+    // first-party photo of the airport terminals exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug harry-reid-airport-next-era-las-modernization-terminal-1-terminal-3 \
+    //     --category "Local Feature" --subject "Next Era LAS" \
+    //     --out next-era-las-airport-modernization-editorial-cover.webp
+    image: "/images/covers/next-era-las-airport-modernization-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/harry-reid-airport-next-era-las-modernization-terminal-1-terminal-3",
+  },
+  {
     slug: "neon-museum-moving-main-street-stewart-downtown-las-vegas",
     title: "The Neon Museum Is Moving Next to Fremont Street. Here's What We Know So Far",
     dek: "The city, Boyd Gaming and the Neon Museum signed a letter of intent to move the museum to Main Street and Stewart Avenue, half a block from Fremont. Where it's going, why, what stays open, and what still needs council approval.",
