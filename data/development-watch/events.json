@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -5346,6 +5346,52 @@
         "queued": []
       }
     },
+    "59bae2cbfafc": {
+      "id": "DEV-2026-12-16-001",
+      "fingerprint": "59bae2cbfafc",
+      "entity_id": "DEV-ZION-NATIONAL-PARK",
+      "entity_name": "Zion National Park",
+      "change_class": "MATERIAL_UPDATE",
+      "changes": [
+        "under construction → open"
+      ],
+      "event_type": "opening",
+      "status": "open",
+      "prior_status": "under construction",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-16",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 52,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/zion-national-park-lottery-dates-angels-landing-popular-hiking-trail-springdale-utah-nps-outdoors-recreation",
+          "authority": 8,
+          "published": "2026-12-16T22:10:31.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
     "5b5608b9e477": {
       "id": "DEV-2026-09-24-003",
       "fingerprint": "5b5608b9e477",
@@ -10619,7 +10665,7 @@
       "first_seen": "2026-10-28",
       "last_seen": "2026-10-31",
       "times_seen": 3,
-      "lifecycle": "PERSISTING",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-10-28",
@@ -10636,6 +10682,10 @@
         {
           "date": "2026-10-31",
           "lifecycle": "PERSISTING"
+        },
+        {
+          "date": "2026-12-16",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "DUPLICATE",
@@ -10878,6 +10928,52 @@
           "url": "https://lasvegassun.com/news/2026/dec/13/west-las-vegas-library-names-storytime-room-for-ac",
           "authority": 8,
           "published": "2026-12-13T10:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
+    "b0c3417953e3": {
+      "id": "DEV-2026-12-16-002",
+      "fingerprint": "b0c3417953e3",
+      "entity_id": "DEV-DRIVING-YOU-CRAZY",
+      "entity_name": "Driving You Crazy",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "opening",
+      "status": "open",
+      "prior_status": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-16",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 53,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/traffic/driving-you-crazy/new-215-summerlin-parkway-interchange-ramp-opens-thursday-morning",
+          "authority": 8,
+          "published": "2026-12-16T19:03:32.000Z"
         }
       ],
       "superseded_by": null,
@@ -12889,6 +12985,59 @@
         "queued": []
       }
     },
+    "d80398d8cd82": {
+      "id": "DEV-2026-12-16-004",
+      "fingerprint": "d80398d8cd82",
+      "entity_id": "DEV-P-572C8975",
+      "entity_name": "Unnamed park (Las Vegas (valley-wide)) — \"Shuttered hotel outside Las Vegas to be demolished soon\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "construction",
+      "status": "under construction",
+      "prior_status": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-16",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 42,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal — Local",
+          "url": "https://reviewjournal.com/business/casinos-gaming/shuttered-hotel-outside-las-vegas-to-be-demolished-soon-3927854",
+          "authority": 8,
+          "published": "2026-12-16T21:58:47.000Z"
+        },
+        {
+          "name": "Las Vegas Review-Journal",
+          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPc2VrcTlXWFR0QmNFNUNpTm1teHNuYWtWb1FSMVpSemFncGk0VGFkNkFoenN6VHUtOHFhVm5LTDRjNmVwRGlXV3B3MmtIUnpqQVVVaXg5WExBSm5YWEJxNWZrQWIzTFh5VTc3V3BBdm81VFpKTUNVeTN6ZmlpRXdCbVZqVHNRTDFzSUdLNHRLU1ZSWmtxSkx1MGQ0YWRuUG9BOUR2NnRUalNHZnNZRFlWU0duMWZhc3hia0FiYTBETWpwMm9pcWcxQzJBVlJndGhRQTJna0licUVsSk9KVElvOU1OeVE4LUdNdFlWemRRbzRLV2E3d1Uzd0ZOZ0lySy1pS2JUX09lWDBGazdhcDRiUTJkcEM4d0lNVTUxQjF3MUVXaDY0X2NZdHcxemQzak5CcFQ0TmwyWXk4N3hwbDg1elFMZHUzQ3dnMVlEYWRtQ2xNNzdfdnp2QnN4eUJfZnlwdDFFaFM0Nkk2b2QyU1lpNWlSZFM",
+          "authority": 8,
+          "published": "2026-12-16T21:58:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "d8bc60a93af7": {
       "id": "DEV-2026-10-17-006",
       "fingerprint": "d8bc60a93af7",
@@ -13685,6 +13834,53 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_NEW"
+        ],
+        "queued": []
+      }
+    },
+    "e6a22571bf84": {
+      "id": "DEV-2026-12-16-003",
+      "fingerprint": "e6a22571bf84",
+      "entity_id": "DEV-P-CB9FB86D",
+      "entity_name": "Unnamed road (Summerlin) — \"New 215-Summerlin Parkway Interchange ramp opens Thursday morning\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "opening",
+      "status": "open",
+      "prior_status": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-16",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 53,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONmRMVDUtN1pQY2prQmNVY1cxMDFkc25tMHo0WFFXVjlDdXBzM0V4cnFUT2ZfNUE1bnRrdGtNdG92TXRzRzRjczhtSTlvSWwtMXJlczVQZU9fQnZsNWQtR0s1aFZyV3RmQ3B1TUx0NmltemxBaTY5N2dNMGV2eTYxZkJleGowT3hwZEt6cktMbUp0T2lEak9zcDh4UkZFd0R4T1UzaVRxUTdVZ0dyZXdSN3o0Snp5dmtJ0gG-AUFVX3lxTFBfeE5Dd0JNWWpEeHQ3S0gzdDFrd1dBZ0MyMXpoc3UydE5LU0tmYVFZdVlzbVJMRm5ydU0tRC0zS1BBeDZRSmtnZjZhb1NTa0QwWlRMU0p3bk5SdTBFMDV3eWFmVGhRaEREQWNrS3FMbldENEwxdklSRkhNVzhrMFNXQllMQTZ6N2lpd0x4Z0h2LURtaG53ZzlnUkRla1BCVGh2bWVqc2stWWpWTlBmU0RlVUFqZExYVXBERXdzN1E",
+          "authority": 8,
+          "published": "2026-12-16T19:03:32.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
         ],
         "queued": []
       }
