@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "new-orleans-square-commercial-center-vacate-redevelopment-las-vegas",
+    title: "Clark County Will Empty New Orleans Square at Commercial Center and Hold It. Here's What That Means",
+    dek: "On Dec. 16 the county's Redevelopment Agency chose to move the remaining tenants out of New Orleans Square at 900 Liberace Ave and hold the property, rather than spend about $25 million to rehab it or tear it down. What it means for the businesses inside and what happens next.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-17",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-CC-RDA-NEW-ORLEANS-SQUARE-900-LIBERACE (RDA vote 2026-12-16). No
+    // first-party photo of Commercial Center exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug new-orleans-square-commercial-center-vacate-redevelopment-las-vegas \
+    //     --category "Local Feature" --subject "New Orleans Square" \
+    //     --out new-orleans-square-commercial-center-editorial-cover.webp
+    image: "/images/covers/new-orleans-square-commercial-center-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/new-orleans-square-commercial-center-vacate-redevelopment-las-vegas",
+  },
+  {
     slug: "harry-reid-airport-next-era-las-modernization-terminal-1-terminal-3",
     title: "Harry Reid Airport's Next Era LAS Plan: A Rebuilt Terminal 1, Flyovers Between Terminals, and a Survey Locals Can Take",
     dek: "The airport showed its first Next Era LAS concepts to the County Commission on Dec. 15: pier-style concourses at Terminal 1 with up to 14 new gates, Terminal 3 ticketing and baggage changes, and roadway flyovers. What's planned, what's underway, and how to weigh in.",
