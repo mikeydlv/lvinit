@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/new-orleans-square-commercial-center-vacate-redevelopment-las-vegas`,
+      lastModified: new Date("2026-12-17"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/harry-reid-airport-next-era-las-modernization-terminal-1-terminal-3`,
       lastModified: new Date("2026-12-16"),
       changeFrequency: "monthly",
