@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "rebecca-place-clark-county-community-land-trust-homes-las-vegas",
+    title: "Rebecca Place: What Clark County's New Land-Trust Homes Cost and Who Qualifies",
+    dek: "Foundations are being poured for 30 Welcome Home Community Land Trust homes near Tropical Pkwy and Rebecca Rd in northwest Las Vegas, priced from about $267,400. The prices, the income rules, how owning the house but not the land works, and how to start.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-18",
+    category: "Buyer Guide",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-REBECCA-PLACE-CLT-HOMES-NW (foundations reported 2026-12-17). No
+    // first-party Rebecca Place photo exists, so it carries a generated
+    // LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug rebecca-place-clark-county-community-land-trust-homes-las-vegas \
+    //     --category "Buyer Guide" --subject "Rebecca Place" \
+    //     --out rebecca-place-community-land-trust-editorial-cover.webp
+    image: "/images/covers/rebecca-place-community-land-trust-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/rebecca-place-clark-county-community-land-trust-homes-las-vegas",
+  },
+  {
     slug: "new-orleans-square-commercial-center-vacate-redevelopment-las-vegas",
     title: "Clark County Will Empty New Orleans Square at Commercial Center and Hold It. Here's What That Means",
     dek: "On Dec. 16 the county's Redevelopment Agency chose to move the remaining tenants out of New Orleans Square at 900 Liberace Ave and hold the property, rather than spend about $25 million to rehab it or tear it down. What it means for the businesses inside and what happens next.",
