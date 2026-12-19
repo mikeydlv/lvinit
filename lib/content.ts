@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "bonnie-springs-ranch-reserve-at-red-rock-canyon-hotel-plan",
+    title: "What's Being Built at the Old Bonnie Springs Ranch: A 64-Room Red Rock Hotel",
+    dek: "Clark County's Zoning Commission approved The Reserve at Red Rock Canyon on Dec. 16, KLAS reports: a 64-room boutique hotel with cottages, a spa, an events center and a wine pavilion on the former Bonnie Springs Ranch off SR-159. County staff had recommended denial. What's planned and why staff objected.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-19",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-RESERVE-AT-RED-ROCK-CANYON-BONNIE-SPRINGS-HOTEL (approved 2026-12-16
+    // per KLAS). No first-party Bonnie Springs photo exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug bonnie-springs-ranch-reserve-at-red-rock-canyon-hotel-plan \
+    //     --category "Local Feature" --subject "Bonnie Springs" \
+    //     --out bonnie-springs-reserve-red-rock-hotel-editorial-cover.webp
+    image: "/images/covers/bonnie-springs-reserve-red-rock-hotel-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/bonnie-springs-ranch-reserve-at-red-rock-canyon-hotel-plan",
+  },
+  {
     slug: "rebecca-place-clark-county-community-land-trust-homes-las-vegas",
     title: "Rebecca Place: What Clark County's New Land-Trust Homes Cost and Who Qualifies",
     dek: "Foundations are being poured for 30 Welcome Home Community Land Trust homes near Tropical Pkwy and Rebecca Rd in northwest Las Vegas, priced from about $267,400. The prices, the income rules, how owning the house but not the land works, and how to start.",
