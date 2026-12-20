@@ -245,6 +245,22 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "summit-house-downtown-summerlin-condo-towers",
+    title: "Summit House: The Two 21-Story Condo Towers Approved for Downtown Summerlin",
+    dek: "Clark County commissioners approved Howard Hughes' Summit House 5-2 on Dec. 16, News 3 reports: two 21-story towers, 260 condos and a 290-foot height where 240 is the norm. What the plans show and what's still unknown.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-20",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-SUMMIT-HOUSE-SUMMERLIN (approved 2026-12-16 per News 3). Card image is
+    // the hero: a contextual Downtown Summerlin drone still, not the site.
+    image: "/images/editorial/downtown-summerlin-retail-lawn-hotel-tower-aerial.jpg",
+    imageAlt:
+      "Aerial view of Downtown Summerlin's lawns, retail buildings and parking, with the Red Rock Resort hotel tower and desert mountains behind.",
+    href: "/guides/summit-house-downtown-summerlin-condo-towers",
+  },
+  {
     slug: "bonnie-springs-ranch-reserve-at-red-rock-canyon-hotel-plan",
     title: "What's Being Built at the Old Bonnie Springs Ranch: A 64-Room Red Rock Hotel",
     dek: "Clark County's Zoning Commission approved The Reserve at Red Rock Canyon on Dec. 16, KLAS reports: a 64-room boutique hotel with cottages, a spa, an events center and a wine pavilion on the former Bonnie Springs Ranch off SR-159. County staff had recommended denial. What's planned and why staff objected.",
