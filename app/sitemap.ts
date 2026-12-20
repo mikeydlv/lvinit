@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/summit-house-downtown-summerlin-condo-towers`,
+      lastModified: new Date("2026-12-20"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/bonnie-springs-ranch-reserve-at-red-rock-canyon-hotel-plan`,
       lastModified: new Date("2026-12-19"),
       changeFrequency: "monthly",
