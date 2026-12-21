@@ -1,33 +1,34 @@
 # LVINIT Weekly Trend Summary
-WEEK ENDING: 2026-12-07
+WEEK ENDING: 2026-12-21
 
-_Built from 6 daily reports: 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07. Discovery only — nothing has been published._
+_Built from 7 daily reports: 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21. Discovery only — nothing has been published._
 
 # BEST CONTENT OPPORTUNITIES THIS WEEK
 
-1. **Major homebuilder launches luxury gated community in Summerlin West** — 30/40, P2 — STRONG OPPORTUNITY, RUMORED / UNCONFIRMED  
-Full write-up: 2026-12-03-local-trends.md
+1. **Luxury high-rise complex in Summerlin lands approvals** — 29/40, P2 — STRONG OPPORTUNITY, APPROVED  
+Full write-up: 2026-12-18-local-trends.md
 
-2. **CAVA opens first Las Vegas restaurant in northwest valley** — 28/40, P2 — STRONG OPPORTUNITY, OPEN  
-Full write-up: 2026-12-03-local-trends.md
+2. **Clark County Approves 260-Unit Summit House Condo Towers in Summerlin** — 29/40, P2 — STRONG OPPORTUNITY, APPROVED  
+Full write-up: 2026-12-18-local-trends.md
 
-3. **Studs Coffee Shop brings cheeky twist to coffee in southwest Las Vegas** — 28/40, P2 — STRONG OPPORTUNITY, PROPOSED  
-Full write-up: 2026-12-03-local-trends.md
+3. **Commission approves luxury condos, while Clark County pursues affordable housing options** — 28/40, P2 — STRONG OPPORTUNITY, APPROVED  
+Full write-up: 2026-12-17-local-trends.md
 
 # BEST FIELD SHOOT
 
-**Major homebuilder launches luxury gated community in Summerlin West** — 30/40, P2 — STRONG OPPORTUNITY, RUMORED / UNCONFIRMED  
+**Luxury high-rise complex in Summerlin lands approvals** — 29/40, P2 — STRONG OPPORTUNITY, APPROVED  
 Where: The site itself in Summerlin — confirm the location from the source before driving out.  
-Full write-up: 2026-12-03-local-trends.md
+Full write-up: 2026-12-18-local-trends.md
 
 # BEST CAROUSEL
 
-Nothing this week earned this slot.
+**Henderson drivers face another year of construction along 215 Beltway** — 28/40, P2 — STRONG OPPORTUNITY, UNDER CONSTRUCTION  
+Full write-up: 2026-12-18-local-trends.md
 
 # BEST SHORT-FORM VIDEO
 
-**CAVA opens first Las Vegas restaurant in northwest valley** — 28/40, P2 — STRONG OPPORTUNITY, OPEN  
-Full write-up: 2026-12-03-local-trends.md
+**Clark County Approves 260-Unit Summit House Condo Towers in Summerlin** — 29/40, P2 — STRONG OPPORTUNITY, APPROVED  
+Full write-up: 2026-12-18-local-trends.md
 
 # BEST LONG-FORM VIDEO
 
@@ -35,13 +36,13 @@ Nothing this week earned this slot.
 
 # BEST LVINIT ARTICLE
 
-**Studs Coffee Shop brings cheeky twist to coffee in southwest Las Vegas** — 28/40, P2 — STRONG OPPORTUNITY, PROPOSED  
-Angle: Possible update to /guides/blue-diamond-wash-trail-southwest-las-vegas  
-Full write-up: 2026-12-03-local-trends.md
+**Commission approves luxury condos, while Clark County pursues affordable housing options** — 28/40, P2 — STRONG OPPORTUNITY, APPROVED  
+Angle: Possible update to /guides/blm-affordable-housing-land-sales-flamingo-riley-silver-desert-estates  
+Full write-up: 2026-12-17-local-trends.md
 
 # TOP EMERGING NEIGHBORHOOD
 
-**North Las Vegas** — 5 topics this week: 'It sucks': Families react to possible closure of longtime North Las Vegas school; Gunman at large after 21-year-old found shot in North Las Vegas industrial area; North Las Vegas Rents Plunge 23 Percent as Valley Landlords Chase Fewer Tenants; North Las Vegas swears in mayor, 2 councilwomen and judge as hundreds watch
+**Clark County** — 10 topics this week: Harry Reid airport seeks public input on modernization plan; Clark County could vote on future of New Orleans Square as business owners face uncertainty; Elon Musk’s The Boring Company Vegas Loop updates map with more stops; Commission approves luxury condos, while Clark County pursues affordable housing options
 
 # TOP AUDIENCE QUESTION
 
@@ -49,8 +50,8 @@ No clear, recurring audience question surfaced this week.
 
 # TOP DEVELOPMENT TO WATCH
 
-**Major homebuilder launches luxury gated community in Summerlin West** — RUMORED / UNCONFIRMED, 30/40, Summerlin. First seen 2026-12-03; last change 2026-12-03.  
-Rules-only mode — source summary: Tri Pointe Homes has begun sales on the 99 houses in Agave Ridge within Summerlin’s La Madre Peaks.
+**Clark County Approves 260-Unit Summit House Condo Towers in Summerlin** — APPROVED, 29/40, Summerlin. First seen 2026-12-18; last change 2026-12-18.  
+Rules-only mode — source summary: Clark County Approves 260-Unit Summit House Condo Towers in Summerlin
 
 # ONE THING MIKEY SHOULD NOT WASTE TIME ON
 
