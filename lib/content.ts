@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "las-vegas-bus-fares-august-2027-rtc-deuce-prices",
+    title: "Las Vegas Bus Fares Go Up in August 2027: What Every RTC and Deuce Pass Will Cost",
+    dek: "The RTC approved its first fare increase since 2010: $2.50 a ride, $7 for 24 hours, $80 for 31 days and $5 a ride on the Strip. Every new price, the passes going away, and who still pays half.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-21",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar item
+    // LR-RTC-FARE-INCREASE-2027 (board vote 2026-12-10). No first-party RTC
+    // bus photo exists, so it carries a generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug las-vegas-bus-fares-august-2027-rtc-deuce-prices \
+    //     --category "Local Feature" --subject "Las Vegas Bus Fares" \
+    //     --out las-vegas-bus-fares-editorial-cover.webp
+    image: "/images/covers/las-vegas-bus-fares-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/las-vegas-bus-fares-august-2027-rtc-deuce-prices",
+  },
+  {
     slug: "summit-house-downtown-summerlin-condo-towers",
     title: "Summit House: The Two 21-Story Condo Towers Approved for Downtown Summerlin",
     dek: "Clark County commissioners approved Howard Hughes' Summit House 5-2 on Dec. 16, News 3 reports: two 21-story towers, 260 condos and a 290-foot height where 240 is the norm. What the plans show and what's still unknown.",
@@ -600,8 +618,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "northwest-regional-park-log-cabin-el-capitan-las-vegas",
-    title: "A 147-Acre Regional Park Is Planned for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan",
-    dek: "Planning Commission approved the city's Northwest Regional Park 7-0; City Council votes Dec. 16. What Phase 1 includes, from a dog park to an amphitheater, and what isn't settled yet.",
+    title: "City Council Approves a 147-Acre Regional Park for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan",
+    dek: "City Council approved the Northwest Regional Park's land-use changes and Phase 1 site plan 7-0 on Dec. 16. What Phase 1 includes, from a dog park to an amphitheater, and what isn't settled yet.",
     byline: "LVINIT Editorial",
     date: "December 2026",
     publishedAt: "2026-12-01",
@@ -753,8 +771,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "life-time-durango-opening-southwest-las-vegas",
-    title: "Life Time Durango Is Set to Open Dec. 14. Here's What's Going Into the Big Club Across From IKEA",
-    dek: "Life Time says its 128,000-square-foot club at Durango and Sunset is arriving Dec. 14, with indoor and outdoor pools, six indoor pickleball courts, kids space and coworking.",
+    title: "Life Time Durango Is Now Open. Here's What's Inside the Big Club Across From IKEA",
+    dek: "Life Time's 128,000-square-foot club at Durango and Sunset is open, with indoor and outdoor pools, six indoor pickleball courts, kids space and coworking.",
     byline: "LVINIT Editorial",
     date: "November 2026",
     publishedAt: "2026-11-20",

@@ -50,11 +50,14 @@ import {
 // VIDEO (added 2026-12-10): Mikey's own YouTube video EcC5jK2Kufk, an exterior
 // aerial look at the club, embedded right after the lede (which carries the
 // Dec. 14 date) so readers get the answer first, then the footage.
+// UPDATE 2026-12-21: Life Time's location page (read) now says "Now Open",
+// lists 4 a.m. to midnight daily, and starts adult memberships at $349/month.
+// The page doesn't state the day it opened, so the article doesn't either.
 // ---------------------------------------------------------------------------
 
 const PATH = "/guides/life-time-durango-opening-southwest-las-vegas";
 const TITLE =
-  "Life Time Durango Is Set to Open Dec. 14. Here's What's Going Into the Big Club Across From IKEA";
+  "Life Time Durango Is Now Open. Here's What's Inside the Big Club Across From IKEA";
 const HERO = "/images/hero/life-time-durango-club-drone-southwest-las-vegas.webp";
 const HERO_ALT =
   "Drone view of the Life Time Durango club in southwest Las Vegas before opening: the stone-and-glass Life Time building with palm trees out front, a new parking lot, and an outdoor pool area with waterslides and shade cabanas, with a freeway, office buildings and mountains beyond under a cloudy sky.";
@@ -66,17 +69,17 @@ const linkCls =
 const extCls = "text-lvinit-blue underline underline-offset-4";
 
 const meta: StoryMeta = {
-  title: "Life Time Durango Opening Dec. 14: What's Inside | LVINIT",
+  title: "Life Time Durango Is Open: Hours, Price and What's Inside | LVINIT",
   headline: TITLE,
   description:
-    "Life Time says its 128,000-square-foot Durango club at Durango and Sunset, across from IKEA, is arriving Dec. 14. Pools, pickleball, kids space and coworking: what's planned and what isn't public yet.",
+    "Life Time's 128,000-square-foot club at Durango and Sunset, across from IKEA, is open. Hours, the starting membership price, pools, pickleball, kids space and coworking.",
   path: PATH,
   image: HERO,
   imageWidth: 1872,
   imageHeight: 907,
   imageAlt: HERO_ALT,
   datePublished: "2026-11-20",
-  dateModified: "2026-12-03",
+  dateModified: "2026-12-21",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -95,7 +98,7 @@ export default function LifeTimeDurangoPage() {
         category: "New & Noteworthy",
         headline: TITLE,
         subheadline:
-          "The building at Durango and Sunset has a date. Here's what Life Time says is inside, who it's for, and what still isn't public.",
+          "The building at Durango and Sunset is open for business. Here's what Life Time says is inside, what it costs to join, and who it's for.",
         image: HERO,
         imageAlt: HERO_ALT,
         backLink: { label: "All guides", href: "/guides" },
@@ -132,7 +135,7 @@ export default function LifeTimeDurangoPage() {
     >
       <StoryLede
         kicker="New & Noteworthy"
-        lead="If you've driven past Durango and Sunset lately, you've seen it: the huge new building on the southeast corner, across Sunset from IKEA. It's Life Time Durango, and Life Time's own location page now says it's arriving December 14. The company describes it as a 128,000-square-foot athletic country club on 15 acres, with indoor and outdoor pools, indoor pickleball, kids space and coworking under one roof."
+        lead="If you've driven past Durango and Sunset lately, you've seen it: the huge new building on the southeast corner, across Sunset from IKEA. It's Life Time Durango, and Life Time's own location page now says it's open. The company describes it as a 128,000-square-foot athletic country club on 15 acres, with indoor and outdoor pools, indoor pickleball, kids space and coworking under one roof."
       />
 
       <StoryVideo
@@ -176,9 +179,10 @@ export default function LifeTimeDurangoPage() {
           growing, and we need to grow along with it.&rdquo;
         </p>
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
-          One thing to be clear on: December 14 is the date Life Time is
-          advertising. As of today the club isn&rsquo;t open, and opening
-          dates for buildings this size can move.
+          Life Time had advertised a December 14 opening. As of December 21,
+          its location page says &ldquo;Now Open&rdquo; and lists hours of 4
+          a.m. to midnight every day. Holiday hours could differ, so check
+          before you drive over.
         </p>
       </StorySection>
 
@@ -244,13 +248,12 @@ export default function LifeTimeDurangoPage() {
           the other two.
         </p>
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
-          On price, there&rsquo;s nothing to report yet. The same page says
-          membership pricing isn&rsquo;t available, and the location page
-          says dues vary by location and can change. Life Time is offering
-          pre-opening benefits to people who join before the club opens,
-          including what it calls preferred pre-opening pricing, but it
-          doesn&rsquo;t publish the number. If price is the deciding factor,
-          the only real answer is to call the club at 725-277-6200 and ask.
+          On price, Life Time&rsquo;s location page now says an adult
+          membership at Durango starts at $349 a month, billed month to month
+          with 30 days&rsquo; notice to cancel. Adding family members raises
+          the total, and Life Time notes that dues vary and can change. That
+          was the listed starting price on December 21, 2026, so confirm the
+          current number with the club at 725-277-6200.
         </p>
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
           Worth saying plainly: this is a private, paid club, and
@@ -275,7 +278,7 @@ export default function LifeTimeDurangoPage() {
             Southwest Las Vegas guide
           </Link>
           , this stretch is becoming a place people go, not just drive through.
-          Expect more traffic at Durango and Sunset once it opens, on top of
+          Expect more traffic at Durango and Sunset now that it&rsquo;s open, on top of
           the county&rsquo;s ongoing ramp work at the 215 interchanges there.
         </p>
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
@@ -328,13 +331,9 @@ export default function LifeTimeDurangoPage() {
       <StorySection heading="What isn't public yet">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">Pricing.</span> Life Time
-            hasn&rsquo;t published membership rates for Durango.
-          </li>
-          <li>
-            <span className="text-lvinit-black">Opening-day details.</span>{" "}
-            No grand-opening event or hours for December 14 are posted on the
-            pages I read.
+            <span className="text-lvinit-black">The full rate card.</span>{" "}
+            Life Time posts a starting price for one adult. The cost with a
+            partner or kids depends on who you add.
           </li>
           <li>
             <span className="text-lvinit-black">What it cost to build.</span>{" "}
@@ -354,7 +353,7 @@ export default function LifeTimeDurangoPage() {
         <ul className="space-y-3 text-body text-lvinit-warmgray">
           <li>
             <span className="text-lvinit-black">Life Time</span>, Life Time
-            Durango location page (opening date, address, size, phone).{" "}
+            Durango location page (open status, hours, starting price, address, size, phone).{" "}
             <a
               href="https://www.lifetime.life/locations/nv/durango.html"
               className={extCls}

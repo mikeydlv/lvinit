@@ -48,7 +48,13 @@ import {
 //   beyond the city's "by 2029" answer, school type/timing, a final park name,
 //   the 382-seat figure in the parking table (conflicts with the 300 the city
 //   gave neighbors; neither is presented as a firm capacity), Fox5's 18-acre
-//   Phase 1 figure (explained, not used). Council action Dec. 16 not yet held.
+//   Phase 1 figure (explained, not used).
+// UPDATE 2026-12-21 (Local Radar primary, LR run for Dec. 21): City Council
+//   approved 39a-39c (26-0422 GPA1, ZON1, SDR1) 7-0 on Dec. 16, subject to
+//   conditions, motion by Nancy Brune. PRIMARY: Council action minutes
+//   (PrimeGov 63063), read. News 3, Dec. 17 (read): about 18 months of
+//   construction, Phase 1 anticipated for 2029. The minutes don't restate the
+//   conditions, so the page doesn't say which ones Council kept.
 // IMAGERY: LVINIT drone stills from Monument Hills and Sunstone, elsewhere in
 //   the northwest valley. NONE show the park site; captions say so.
 // ---------------------------------------------------------------------------
@@ -71,20 +77,20 @@ const linkCls =
 const extCls = "text-lvinit-blue underline underline-offset-4";
 
 const TITLE =
-  "A 147-Acre Regional Park Is Planned for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan";
+  "City Council Approves a 147-Acre Regional Park for Northwest Las Vegas: What's Coming to Log Cabin and El Capitan";
 
 const meta: StoryMeta = {
   title: "Northwest Regional Park at Log Cabin and El Capitan: What's Planned | LVINIT",
   headline: TITLE,
   description:
-    "The City of Las Vegas is planning a regional park on 147 acres at Log Cabin Way and El Capitan Way. What Phase 1 includes, what Planning Commission approved, and what City Council takes up Dec. 16.",
+    "A regional park is coming to 147 acres at Log Cabin Way and El Capitan Way. City Council approved it 7-0 on Dec. 16. What Phase 1 includes and what still isn't settled.",
   path: PATH,
   image: HERO_IMG,
   imageWidth: 1920,
   imageHeight: 1080,
   imageAlt: HERO_ALT,
   datePublished: "2026-12-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-21",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -103,7 +109,7 @@ export default function NorthwestRegionalParkPage() {
         category: "Growth & Development",
         headline: TITLE,
         subheadline:
-          "A dog park, an amphitheater, water play and a playground come first. Planning Commission said yes 7-0; City Council is scheduled to vote Dec. 16.",
+          "A dog park, an amphitheater, water play and a playground come first. City Council approved the plan 7-0 on Dec. 16.",
         image: HERO_IMG,
         imageAlt: HERO_ALT,
         backLink: { label: "All guides", href: "/guides" },
@@ -140,7 +146,7 @@ export default function NorthwestRegionalParkPage() {
     >
       <StoryLede
         kicker="Growth & Development"
-        lead="If you've driven out Log Cabin Way or El Capitan Way and wondered what happens to the big stretch of open desert at their corner, the City of Las Vegas has an answer: a regional park. On Nov. 10, the city's Planning Commission voted 7-0 to approve the land-use changes and the first-phase site plan. City Council is scheduled to take it up on Dec. 16, so it isn't final yet."
+        lead="If you've driven out Log Cabin Way or El Capitan Way and wondered what happens to the big stretch of open desert at their corner, the City of Las Vegas has an answer: a regional park. On Nov. 10, the city's Planning Commission voted 7-0 to approve the land-use changes and the first-phase site plan. City Council followed on Dec. 16 with its own 7-0 vote, so the zoning and the Phase 1 plan are now approved. Construction hasn't been scheduled."
       />
 
       <StorySection heading="The short version">
@@ -169,13 +175,13 @@ export default function NorthwestRegionalParkPage() {
           </li>
           <li>
             <span className="text-lvinit-black">Status:</span> Planning
-            Commission approved it 7-0 on Nov. 10, 2026. City Council is
-            scheduled to consider it Dec. 16, 2026.
+            Commission approved it 7-0 on Nov. 10, 2026, and City Council
+            approved it 7-0 on Dec. 16, 2026, subject to conditions.
           </li>
           <li>
             <span className="text-lvinit-black">Timing:</span> no construction
-            start has been announced. At a September neighborhood meeting, the
-            city said Phase 1 would be completed by 2029.
+            start has been announced. News 3 reports construction should take
+            about 18 months, with Phase 1 anticipated for 2029.
           </li>
         </ul>
       </StorySection>
@@ -223,7 +229,7 @@ export default function NorthwestRegionalParkPage() {
 
       <StorySection heading="What Planning Commission added">
         <p className="text-body-lg text-lvinit-warmgray">
-          The commission approved all three requests, a general plan
+          On Nov. 10, the commission approved all three requests, a general plan
           amendment, a rezoning to C-V (Civic), and the site plan, and added
           two conditions that speak directly to what neighbors raised:
         </p>
@@ -238,7 +244,9 @@ export default function NorthwestRegionalParkPage() {
         <p className="mt-5 text-body-lg text-lvinit-warmgray">
           The city mailed 606 notices and received 2 protests and 1 letter of
           support, according to the staff report. The item was held once, on
-          Oct. 13, before the Nov. 10 vote.
+          Oct. 13, before the Nov. 10 vote. Council&rsquo;s minutes say it
+          approved the project subject to conditions, but they don&rsquo;t
+          list them.
         </p>
       </StorySection>
 
@@ -337,10 +345,10 @@ export default function NorthwestRegionalParkPage() {
       <StorySection heading="What happens next">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">Dec. 16, 2026:</span> City
-            Council is scheduled to consider the general plan amendment,
-            rezoning and site plan. Until Council acts, this isn&rsquo;t
-            final.
+            <span className="text-lvinit-black">Done, Dec. 16, 2026:</span>{" "}
+            City Council approved the general plan amendment, rezoning and
+            Phase 1 site plan on a motion by Councilwoman Nancy Brune, whose
+            ward includes the site.
           </li>
           <li>
             <span className="text-lvinit-black">Before construction:</span>{" "}
@@ -359,18 +367,13 @@ export default function NorthwestRegionalParkPage() {
       <StorySection muted heading="What I haven't confirmed">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">Council&rsquo;s vote.</span>{" "}
-            It hasn&rsquo;t happened yet. I&rsquo;ll update this after Dec. 16.
-          </li>
-          <li>
             <span className="text-lvinit-black">Cost and funding.</span> The
             city told neighbors the project is federally funded. I haven&rsquo;t
             seen a budget or a specific grant in the documents.
           </li>
           <li>
             <span className="text-lvinit-black">Opening date.</span> The only
-            timing on record is the city&rsquo;s &ldquo;by 2029&rdquo; answer
-            at the neighborhood meeting.
+            timing on record is the city&rsquo;s 2029 estimate for Phase 1.
           </li>
           <li>
             <span className="text-lvinit-black">The school.</span> Type and
@@ -401,6 +404,31 @@ export default function NorthwestRegionalParkPage() {
 
       <StorySection heading="Sources">
         <ul className="space-y-3 text-body text-lvinit-warmgray">
+          <li>
+            <span className="text-lvinit-black">City of Las Vegas</span>,
+            City Council action minutes, Dec. 16, 2026, item 39 (26-0422).{" "}
+            <a
+              href="https://lasvegas.primegov.com/Public/CompiledDocument/63063"
+              className={extCls}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              lasvegas.primegov.com
+            </a>
+          </li>
+          <li>
+            <span className="text-lvinit-black">News 3</span>, City Council
+            approves first step for new northwest Las Vegas park, Dec. 17,
+            2026.{" "}
+            <a
+              href="https://news3lv.com/news/local/city-council-first-step-new-northwest-las-vegas-regional-park-zoning-land-nevada-skye-canyon-tule-springs"
+              className={extCls}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              news3lv.com
+            </a>
+          </li>
           <li>
             <span className="text-lvinit-black">City of Las Vegas</span>,
             Planning Commission action minutes, Nov. 10, 2026, item 26
