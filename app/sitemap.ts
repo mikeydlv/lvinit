@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/las-vegas-bus-fares-august-2027-rtc-deuce-prices`,
+      lastModified: new Date("2026-12-21"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/summit-house-downtown-summerlin-condo-towers`,
       lastModified: new Date("2026-12-20"),
       changeFrequency: "monthly",
@@ -388,7 +394,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides/northwest-regional-park-log-cabin-el-capitan-las-vegas`,
-      lastModified: new Date("2026-12-01"),
+      lastModified: new Date("2026-12-21"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -448,7 +454,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides/life-time-durango-opening-southwest-las-vegas`,
-      lastModified: new Date("2026-12-03"),
+      lastModified: new Date("2026-12-21"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
