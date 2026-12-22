@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -471,6 +471,55 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "0b7dfc4f7a81": {
+      "id": "DEV-2026-12-22-008",
+      "fingerprint": "0b7dfc4f7a81",
+      "entity_id": "DEV-P-EBD2CCE2",
+      "entity_name": "Unnamed residential (Las Vegas (valley-wide)) — \"Trump admin proposes childcare subsidies for married stay-at-home parents\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 37,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Nevada Current",
+          "url": "https://nevadacurrent.com/2026/12/22/repub/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents",
+          "authority": 8,
+          "published": "2026-12-22T11:00:39.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "FAIR_HOUSING_SUBJECT",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -1015,11 +1064,15 @@
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-12-09",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-22",
+          "lifecycle": "RESOLVED"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -1034,7 +1087,7 @@
           "published": "2026-12-08T19:00:00.000Z"
         }
       ],
-      "superseded_by": null,
+      "superseded_by": "6df3f547972d",
       "handoff": {
         "eligible": false,
         "blockers": [
@@ -2176,8 +2229,8 @@
       "status": "unclear",
       "prior_status": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "times_seen": 1,
+      "last_seen": "2026-12-22",
+      "times_seen": 2,
       "lifecycle": "REJECTED",
       "lifecycle_history": [
         {
@@ -2185,14 +2238,20 @@
           "lifecycle": "REJECTED"
         }
       ],
-      "action": "REJECT_LOW_VALUE",
+      "action": "DUPLICATE",
       "target": null,
-      "score": 28,
+      "score": 22,
       "confidence": "Low",
       "sources": [
         {
           "name": "New York Post",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkxhb2pQUE1CTmpIVTJmMWlqalRmYjJsZmJuRVdrLWJpMl9YeVprYkFDb3VPYlFTdjhrWWFQM2h6aHdBVHpCTW5RWTJVRzFBSUp4dUtLeU03QWJtZHRGLXlDM3M0cGc1NU1jRVh6YUhXREkyeWs4allvNV91VkVnVzRGd3cwclY5TDd4N2U3YjhJWHZ1ckxlb2hHX3g0djYwbkE",
+          "authority": 9,
+          "published": "2026-12-18T19:38:00.000Z"
+        },
+        {
+          "name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHQydTJOTi1fQ2JuTDlrdi00X2RiRVh1RXVLSXBHekdTOXU1eGhwZ19kSWlPYnFLYnJ2NGJEcnEtMkVKRFdHWHFGZGxhdWxIYjY0ZHM1TnpqN1B2Wjl5MVJFZUVpenlhWjNrdjJzeVNGaW1KMFBWaHpEUlVEQkp3NThXeXVmVEpfTFRQZjVQQnF3bXRndFFZTUlWTW1xeGtJSHF1Zi1aY0xqbXVjZHFfb05MUXM3b0E2eE1yRG1wWk5wa0xQSUJDanVLVkt0SWRzc2ljSnhXNA",
           "authority": 9,
           "published": "2026-12-18T19:38:00.000Z"
         }
@@ -2205,6 +2264,7 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "NOT_MATERIAL",
           "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
@@ -2327,6 +2387,53 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "260cbb374858": {
+      "id": "DEV-2026-12-22-004",
+      "fingerprint": "260cbb374858",
+      "entity_id": "DEV-P-9C8BD265",
+      "entity_name": "Unnamed park (Tule Springs) — \"Tule Springs Fossil Beds to host 2nd National Park Service Paleontology Field Camp\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 45,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/north-las-vegas/tule-springs-fossil-beds-to-host-2nd-national-park-service-paleontology-field-camp",
+          "authority": 8,
+          "published": "2026-12-22T00:58:21.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -7189,6 +7296,54 @@
         "queued": []
       }
     },
+    "6df3f547972d": {
+      "id": "DEV-2026-12-22-001",
+      "fingerprint": "6df3f547972d",
+      "entity_id": "DEV-P-08EC8DAE",
+      "entity_name": "Unnamed mixed use (Clark County) — \"Clark County Zoning Commission Approves 53.3KSF Multi-Building Shopping Center\"",
+      "change_class": "MATERIAL_UPDATE",
+      "changes": [
+        "unclear → proposed"
+      ],
+      "event_type": "announcement",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 38,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLXpwZnphSVl5Y182VFNvVmt0VWdsUU5SVkhhNGk3MjREYUxmTUdLblkwcUxJYnNqUy1CNUNoTmgxQWNueWxmalgtLUxaeVFiQnhEZ19KSkZ3Q0E2TVl1UV9LUkJveWRVVHVDX0FraFhxVjluTEhXODJwRVhzNG5DdzZNNU1EbzdjQ1gyZFBUVzJqSWZDRkhIZWdhRjY2TXBGTnBLeXJDYlMtdzFKWU1rRTEyeldydmQ1ck1PYnlzbnhwc3pSMzJQa19TZ0V1aVdwc3hzY3hmY3NLX051ZGpvMXFkX3pfOEk",
+          "authority": 9,
+          "published": "2026-12-22T17:37:30.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "6e01bd964d68": {
       "id": "DEV-2026-12-19-002",
       "fingerprint": "6e01bd964d68",
@@ -8820,11 +8975,15 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-06",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-06",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-22",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -9072,6 +9231,55 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "FAIR_HOUSING_SUBJECT"
+        ],
+        "queued": []
+      }
+    },
+    "8adb6795ecc4": {
+      "id": "DEV-2026-12-22-002",
+      "fingerprint": "8adb6795ecc4",
+      "entity_id": "DEV-P-6AB950EF",
+      "entity_name": "Unnamed residential (Northwest Las Vegas) — \"Senior affordable housing community opens in northwest Las Vegas Valley with 276 units\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "partial opening",
+      "status": "partially open",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 63,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjUtb0l2VGNVTktfeHVnOFB0YURvRzZ4YVNRWDF1ak1tZThYcF9mMThPOGdOMl9RdVFSalRyRXAxU3VWYlVCbG5HNWItcGFwdVc5bW9sNy1iWXA0VmloNHA0aFdtTkgtdlBucmJzXzdzc1VBMDBodTNmc2FHckJES0dISmNYZE5oRGJ5bkZfczJlNW1wNEhPandGZ1NJUkQ2MmpBeFdCU3hYNGVSSm5VcElOejZGRHRzR2tCX0wxMEw3Y0o4V2RlR0lSU3k0Zw",
+          "authority": 8,
+          "published": "2026-12-21T04:01:31.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "FAIR_HOUSING_SUBJECT",
+          "FAIR_HOUSING_FRAMING",
+          "PROVISIONAL_ENTITY"
         ],
         "queued": []
       }
@@ -10702,6 +10910,83 @@
         "queued": []
       }
     },
+    "a1927a20ae25": {
+      "id": "DEV-2026-12-22-003",
+      "fingerprint": "a1927a20ae25",
+      "entity_id": "DEV-P-5F3BF6BB",
+      "entity_name": "Unnamed mixed use (Las Vegas Strip) — \"Designs approved for new resort, mixed-use project near Chinatown and Las Vegas Strip\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "approval",
+      "status": "approved",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 49,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR3dEX2Z3NG9XbXVDUTZiQXc2MmZPQnZXemhzMkZfZGwyeU0tZWpCNldUQ2Z1MU43Z2hwZXhtMmd4MldJSHhVT292QTFoUkhvNXVrVlp6bmdwX2VGZzFrcVJNNGh1QUFxX3FsZUZwMG5ONThtNlNkc0N6UWNvZkVCYlp2RGYtUUFTMktGUF9YWmE0ajhzd3VYZTRHN001YkRGV2wzU3A0NDdKV00yTlEybW9OSW9uMTNYeVBiTGcwNUVFQU0",
+          "authority": 8,
+          "published": "2026-12-22T07:08:11.000Z"
+        },
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/designs-approved-for-new-resort-mixed-use-project-near-chinatown-and-las-vegas-strip",
+          "authority": 8,
+          "published": "2026-12-22T05:37:01.000Z"
+        },
+        {
+          "name": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTFRyMUxnQVd2ZlZSMzF4Zmd5SFBoZ2h5NHN0cDgza2dPc2IxV0Z1bWRITEtkTVVrT0JIcjJMaGRiSWpUeVNTUDMwLWlSd2hLZ1QyWkZ0R19VWmZzZmVyWjZBaWFCN1VST20zeW15OWJTOG1ZQndTZjR1SFpyX21XbEloVEQxaEVkSm1tSWpMbmk4cS1GVTFFcUF3N3ppazNtY0JaQlFVUEJUTFYycTVMdEdQeXJKSTJWUDJRT1MxU3RKZlc10gHKAUFVX3lxTE1STFVRZGVZcnR0MTVmX3gwNjJzYnZ3NUZnUGdYb0JHcW93OHk1UlNqb3FfWjR1ZWE3TGllalZFSHBaRjhnQmQyTlIzUGl4d2ZVXzFYM0RZNnhvN3lCb2h3azFHUjJpZkdqdTBHN3dad1NzczhscGs3dldhYTF2U0hNVjlXbzA5eUpHdlBFb3lyc2VOdENNbXEtMDhBMlpIZjdNZF9lbW0yLTNJcElQTDVHXzFPTHhPNlNkWVF4cWI3Y1hCcUdxVW8wRnc",
+          "authority": 8,
+          "published": "2026-12-22T05:37:01.000Z"
+        },
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkIteDFld1d0SG4tSDlFVW1zM0pvbnQ0M0JHX21Tc1otYWYzT1FZaUxEeUlybzBMcnlSRVdoa3A3U3NCVTZlOVg5eGtCV20xS3pSWEVuTTVnSjlhLVl5WkxfbFp6N3BHdFRON3Bfb1ZoZGFlRVAxVFF5QXdEZHVFeVpEU1NiY3kzSlZIR0lJaFZGcmYtbDFoQkFxSm1jWl9RLUt6djBQdjU1RzNoVGVEYUhCUGhGTUZrRWFfdFdzNkZTZl92Y1RNTFBZWDdndHBKRjhfNzNLZXE3aDYta1d5VnJ3NmhtSFU",
+          "authority": 8,
+          "published": "2026-12-22T00:15:37.000Z"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUy1Zd0p0ZDVLdFRUQW5ETERTMzAyMXZrc2Q2SGp2V2E2RUVMMVZmalNIZEtjQVJ5RWxSbTIyU3FnQ0F4NFE3anFCZ1QteXFBaUFJaUtSMHBicEZmc1FkLXJQUmdHcGVZUDRhOEVXcTNCY00tNlBfZVlvS3ZScHVCQnY0SDY4YWNaZ2l0cU5CTQ",
+          "authority": 9,
+          "published": "2026-12-22T07:08:00.000Z"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM1M5ZXNVaTdpNmJ1d3ByWmlJV1pGcEthYTVFRy1wN3NGcnRFSWJBUzlfTkZxVVVVSTVXZjZNMmRCVXZDM1hYbFpxY0NwdXhNdDZpNl9wTjFFZ3U0ZW9VTmdHZm00SXIyLWNlOWhVZWt3MlJPcWdlMlcyYmxndGNNQVdjSVBRNllKSGhIeFB2XzdobHBsOHZFQ1dBN1JJS09DMkJ1ZW95VWl4UDR0Z2pQcV8xeko3NjhNVV9mNTd4V3FfOHFlc2J2Wg",
+          "authority": 9,
+          "published": "2026-12-22T00:48:38.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "a1cdbed574aa": {
       "id": "DEV-2026-10-26-002",
       "fingerprint": "a1cdbed574aa",
@@ -11768,6 +12053,59 @@
         "queued": []
       }
     },
+    "af0e0ac0367b": {
+      "id": "DEV-2026-12-22-007",
+      "fingerprint": "af0e0ac0367b",
+      "entity_id": "DEV-PARADISE-PARK",
+      "entity_name": "Paradise Park",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "announced",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 39,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0xIOTl0dW54MDJtVjFTTDBkemJmdE85YXQ5Q1ZFenhQaUdmNmp2V2lLcGY1Um8tc010RjBoSzhCRkIyUDF3SHVkMTNwOHN3d3ZERVJVdnVyWHpiVko0VW11Q1o1cFdnYU5ib2RGV2xSaXRENWlicm1XaXBSM1BNMlVOSXBUMlVZdVpsLTFKMDhQN0pjdzZMSHdocUVDbEFRa2E1V3dVNkl4eC16NWItcw",
+          "authority": 8,
+          "published": "2026-12-21T23:07:30.000Z"
+        },
+        {
+          "name": "The Stadium Business",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazQ2THktaFQ1QXlQV1k0d1A4NmhlcW1taURGNjMzQzRqYVBOSUZvV1BKamNPWGdJR3M2OUNZOUhKUUprM2gyQ3N1RDVab2hZeFZ6NXpjWW9jRmV3OUVmcS12QXVTbldGVjhaNjR1aWw0LWp5ZURNMG44R2M4RU1jOW0zZUZiZDg4M3VGQ3VEWFVWMzFwVEpfNzl4ZmFCRlk",
+          "authority": 9,
+          "published": "2026-12-22T16:42:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW"
+        ],
+        "queued": []
+      }
+    },
     "b029293767fe": {
       "id": "DEV-2026-12-13-002",
       "fingerprint": "b029293767fe",
@@ -12501,6 +12839,53 @@
         "queued": []
       }
     },
+    "ba0c0b75cb8c": {
+      "id": "DEV-2026-12-22-006",
+      "fingerprint": "ba0c0b75cb8c",
+      "entity_id": "DEV-YOSEMITE-NATIONAL-PARK",
+      "entity_name": "Yosemite National Park",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "pause",
+      "status": "paused",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 43,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Las Vegas Sun — News",
+          "url": "https://lasvegassun.com/news/2026/dec/21/trump-shakes-up-agencies-overseeing-parks-wildlife",
+          "authority": 8,
+          "published": "2026-12-22T00:30:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "FAIR_HOUSING_SUBJECT"
+        ],
+        "queued": []
+      }
+    },
     "bb60507a7e8d": {
       "id": "DEV-2026-09-25-003",
       "fingerprint": "bb60507a7e8d",
@@ -12778,11 +13163,15 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-06",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-06",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-22",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -13663,13 +14052,17 @@
       "status": "proposed",
       "prior_status": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "times_seen": 1,
-      "lifecycle": "NEW",
+      "last_seen": "2026-12-22",
+      "times_seen": 2,
+      "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
           "date": "2026-12-21",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-22",
+          "lifecycle": "PERSISTING"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -13682,6 +14075,12 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb3YwaVpZa0RqbUN1LTE1SFl4YnU5SDlQNlpxbVhsSVExSFBnOXM3VDhyTUdNdWRqOHBkQVJCWFNGaWdQcWZ3MF9QdW80VFNwXzRYQW1xTkdfN19UcXBhMWsybDJtQ1k3aVR0aWFHTjhpVk9wUFl3bDRyTkFreDJick5JMXdGcHpjWTVLNkFFVnM3ejVia1hIZVpianQ",
           "authority": 9,
           "published": "2026-12-21T15:28:29.000Z"
+        },
+        {
+          "name": "102.7 Coyote Country",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTgzVlJ5bDdWX0tzWEJuXzJIcURKb09RdUd3aC1qU21taHItNmRUcVFJU0I2UWo1Y3dwQTRMLVBVY3pSdUk4LTlZOFRTQ0kwb2I4aEo5UjZZSXZLSWZoby14RmxBWTZqU0E4WWdMczBBOVV1dDFTVDREWVF4VXRla1A3bHN2MTlYSUJGdklvbTRGVlEwZU5LQmFoNnBWMGNESHpNSF9yZw",
+          "authority": 9,
+          "published": "2026-12-21T15:28:29.000Z"
         }
       ],
       "superseded_by": null,
@@ -13692,6 +14091,7 @@
           "SCORE_BELOW_THRESHOLD",
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -15535,6 +15935,59 @@
         "queued": []
       }
     },
+    "ee7e94d387de": {
+      "id": "DEV-2026-12-22-005",
+      "fingerprint": "ee7e94d387de",
+      "entity_id": "DEV-P-82B4B1CE",
+      "entity_name": "Unnamed mixed use (Las Vegas (valley-wide)) — \"Plans unveiled for 26-acre NBA arena and entertainment district in Las Vegas\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "announced",
+      "prior_status": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-22",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 43,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "KTNV Las Vegas",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVVROTVHSXNIcWxQVzFXRUpDQXdURDFraU0wcmpkUEQ1T3lXUXllaFc5R1UwUm1fTFZ3M0w4WXYtTnVOdmRMNkRHVXFhS2RxbFhsYW5rMEQtTDRfSlN1VjZGYTAzMkozSzkyaDVlSFd4ZGdlSU1YQVRHZWJreGxpSmlwQmp3aVdyb0hQcFp5aVpNX0pGYW04UmphX2hick8wVW50OVZiMA",
+          "authority": 8,
+          "published": "2026-12-22T00:12:04.000Z"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUEtZmNieGNYOGpjRVY4WTNuR0dLVV9EMUg3ZEVMS0VidjJMSWpoRFE2aklLOTJKTEFrQTUyMUEtY2I5czl5ejg1SE8xUXBXS2Y1WDI0NGdSMVdONWtKamYxYTR1cUczeXlhY01YZUd0Ulg3RGxEbGFFYlZPaTlpUzFmYk1ZNWNjQ0dLMlcwOGlvX3loUG1FRUZPMndRSUo0RkoxNUp6ZHItZDlnYzZoNFF6ZkkwcUFCTEdiVDN3",
+          "authority": 9,
+          "published": "2026-12-22T00:47:36.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "f06e19f29f62": {
       "id": "DEV-2026-10-15-002",
       "fingerprint": "f06e19f29f62",
@@ -16514,8 +16967,8 @@
       "status": "under construction",
       "prior_status": "under construction",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "times_seen": 2,
+      "last_seen": "2026-12-22",
+      "times_seen": 3,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -16529,7 +16982,7 @@
       ],
       "action": "DUPLICATE",
       "target": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
-      "score": 43,
+      "score": 49,
       "confidence": "Low",
       "sources": [
         {
@@ -16549,6 +17002,12 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNkwzR2FGYkhKX09uc1dlaFhiZlRYZjRmNFZENWZXazAxekpvNXhfbFZjcFpZczdKRTZoVjdUdzdyNjZRemUzVzE2akFpNTdnbVZhSXhvVlhwWUJzSi1keUVEZWhyd2lBd0N5a1NDNDJReFVxd0t1ZVdWUmFmOHVzMHdBOHZKLVQzRVZKTzZGX1dTZw",
           "authority": 9,
           "published": "2026-12-18T00:50:00.000Z"
+        },
+        {
+          "name": "96.3 KKLZ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOS1MYzYtV1FuNklhTVRZQTJ2ZjVqTXZhY0hhekczR043U2FrWU9JS0thMlc4bTZ0Qm9lTEVxdVRYUk44TDZ1UlVwYV9TejNXS21ZcWRXY3BYZjl0MjRoVHNyZ0w5QnlkUE9rQzFDd1NCU1BEYnRRTU81TUtqak9kNjlkRGUwX0JRdTVwTEhUTk1DTGZHcXhJXzFEbXB5WUpqMmRiZU56WQ",
+          "authority": 9,
+          "published": "2026-12-22T15:44:29.000Z"
         }
       ],
       "superseded_by": null,
@@ -16668,12 +17127,12 @@
       "changes": [
         "approved → partially open"
       ],
-      "event_type": "access change",
+      "event_type": "partial opening",
       "status": "partially open",
       "prior_status": "partially open",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-18",
-      "times_seen": 27,
+      "last_seen": "2026-12-22",
+      "times_seen": 28,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -16695,33 +17154,9 @@
       ],
       "action": "DUPLICATE",
       "target": "/guides/aries-henderson",
-      "score": 46,
-      "confidence": "Low",
+      "score": 62,
+      "confidence": "Medium",
       "sources": [
-        {
-          "name": "News 3 Las Vegas",
-          "url": "https://news3lv.com/news/local/from-iraq-tours-to-outdoor-guide-vegas-marine-finds-healing-on-the-trail",
-          "authority": 8,
-          "published": "2026-11-12T21:42:04.000Z"
-        },
-        {
-          "name": "News 3 Las Vegas",
-          "url": "https://news3lv.com/news/local/new-mosaic-mural-the-wonder-of-nature-unveiled-at-centennial-hills-park",
-          "authority": 8,
-          "published": "2026-11-15T02:05:26.000Z"
-        },
-        {
-          "name": "News 3 Las Vegas",
-          "url": "https://news3lv.com/news/local/vehicle-fire-blocks-two-lanes-on-northbound-i-15-near-jean-traffic-alert-primm",
-          "authority": 8,
-          "published": "2026-11-16T00:21:15.000Z"
-        },
-        {
-          "name": "Nevada Business Magazine",
-          "url": "https://nevadabusiness.com/2026/11/the-mob-museum-expands-downtown-las-vegas-footprint-with-new-land-acquisition",
-          "authority": 8,
-          "published": "2026-11-17T16:30:27.000Z"
-        },
         {
           "name": "News 3 Las Vegas",
           "url": "https://news3lv.com/news/local/nevada-office-of-safety-grant-to-fund-childrens-traffic-garden-at-wells-park",
@@ -16817,6 +17252,30 @@
           "url": "https://news3lv.com/news/local/nevada-gas-average-falls-14-cents-to-428-as-holiday-travel-ramps-up",
           "authority": 8,
           "published": "2026-12-17T20:51:38.000Z"
+        },
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/nevada-launches-10m-push-train-doctors-at-home-keep-them-in-rural-areas-las-vegas-reno-carson-city-healthcare-medical-services-funding-physicians",
+          "authority": 8,
+          "published": "2026-12-22T18:36:29.000Z"
+        },
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/another-nba-arena-proposed-as-las-vegas-nears-expansion-vote",
+          "authority": 8,
+          "published": "2026-12-22T02:04:59.000Z"
+        },
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/clark-county-plans-approved-for-major-resort-and-mixed-use-project-near-chinatown-las-vegas-strip-spring-mountain-polaris",
+          "authority": 8,
+          "published": "2026-12-22T00:11:54.000Z"
+        },
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/paradise-park-unveils-plans-for-proposed-nba-arena-district-near-las-vegas-strip",
+          "authority": 8,
+          "published": "2026-12-21T23:04:34.000Z"
         }
       ],
       "superseded_by": "aa389dac718a",
