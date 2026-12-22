@@ -245,6 +245,25 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "pacific-place-resort-spring-mountain-road-chinatown-las-vegas",
+    title: "Pacific Place: The 65-Story Resort Planned at Chinatown's I-15 Entrance, and Why It Still Isn't Built",
+    dek: "Clark County commissioners approved plans for a 28-acre resort, condo and office project at Spring Mountain Road and I-15, News 3 reports. The site was first approved for a resort in 2007. What's planned, the traffic concerns, and what has to happen first.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-22",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-PACIFIC-PLACE-CHINATOWN-GATEWAY-RESORT (approval per News 3,
+    // 2026-12-21). No first-party photo of the site exists, so it carries a
+    // generated LVINIT editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug pacific-place-resort-spring-mountain-road-chinatown-las-vegas \
+    //     --category "Local Feature" --subject "Pacific Place" \
+    //     --out pacific-place-chinatown-resort-editorial-cover.webp
+    image: "/images/covers/pacific-place-chinatown-resort-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/pacific-place-resort-spring-mountain-road-chinatown-las-vegas",
+  },
+  {
     slug: "las-vegas-bus-fares-august-2027-rtc-deuce-prices",
     title: "Las Vegas Bus Fares Go Up in August 2027: What Every RTC and Deuce Pass Will Cost",
     dek: "The RTC approved its first fare increase since 2010: $2.50 a ride, $7 for 24 hours, $80 for 31 days and $5 a ride on the Strip. Every new price, the passes going away, and who still pays half.",
