@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "agent": "content-brief-generator",
-  "generatedAt": "2026-12-16T06:26:47.382Z",
-  "reportDate": "2026-12-16",
-  "sourceGeneratedAt": "2026-12-16T06:26:31.208Z",
+  "generatedAt": "2026-12-22T19:52:42.945Z",
+  "reportDate": "2026-12-22",
+  "sourceGeneratedAt": "2026-12-22T19:52:19.632Z",
   "fixture": false,
   "status": "ok",
   "source": {
-    "gscReportDate": "2026-12-15",
+    "gscReportDate": "2026-12-21",
     "gscAvailable": true,
     "gscLowVolume": false,
     "handoffMode": "dry-run"
   },
   "scope": "Publisher actions only. Monitor-only and rejected intents are left out; the full report stays in the content-briefs artifact.",
   "skippedByAction": {
-    "MONITOR_ONLY": 6,
-    "REJECT_DUPLICATE": 6
+    "MONITOR_ONLY": 3,
+    "REJECT_DUPLICATE": 8
   },
   "privacy": {
     "rawQueriesIncluded": false,
@@ -24,7 +24,138 @@
   "publisherNote": "Briefs are inference from search demand. Research and confirm every fact before publishing; never publish Search Console figures as editorial facts.",
   "items": [
     {
-      "id": "BRIEF-2026-12-16-001",
+      "id": "BRIEF-2026-12-22-001",
+      "fingerprint": "1d4bd80a998c",
+      "intentKey": "topic:concept:mortgage-rates+place:north-las-vegas",
+      "workingTitle": null,
+      "primaryQuestion": "What does someone deciding where to live need to understand about North Las Vegas and mortgage rates?",
+      "intent": "informational",
+      "cluster": "market",
+      "contentType": "expansion of an existing page",
+      "recommendedAction": "EXPAND_EXISTING",
+      "target": "/guides/las-vegas-mortgage-rates",
+      "proposedRoute": null,
+      "keyQuestions": [
+        "What does someone deciding where to live need to understand about North Las Vegas and mortgage rates?",
+        "What do the current numbers actually mean for someone deciding now?",
+        "What would change that reading?"
+      ],
+      "relatedPages": [
+        {
+          "route": "/guides/las-vegas-mortgage-rates",
+          "relation": "substantial",
+          "overlap": 0.5
+        },
+        {
+          "route": "/neighborhoods/north-las-vegas",
+          "relation": "substantial",
+          "overlap": 0.5
+        },
+        {
+          "route": "/guides/las-vegas-mortgage-rates-19-month-high",
+          "relation": "adjacent",
+          "overlap": 0.433
+        },
+        {
+          "route": "/guides/las-vegas-mortgage-rates-september-2026",
+          "relation": "adjacent",
+          "overlap": 0.433
+        },
+        {
+          "route": "/guides/las-vegas-mortgage-rates-approach-7-percent",
+          "relation": "adjacent",
+          "overlap": 0.4
+        }
+      ],
+      "duplicateCheck": {
+        "verdict": "substantial",
+        "ambiguous": true,
+        "bestMatch": {
+          "route": "/guides/las-vegas-mortgage-rates",
+          "overlap": 0.5,
+          "relation": "substantial"
+        },
+        "cannibalization": "none"
+      },
+      "flags": [],
+      "score": 76.7,
+      "confidence": "low",
+      "status": "NEW",
+      "handoffStatus": "REPORT_ONLY",
+      "persistenceRuns": 3,
+      "sourceGscReportDate": "2026-12-21",
+      "fairHousingFlag": false,
+      "sourceValidation": "ok"
+    },
+    {
+      "id": "BRIEF-2026-12-22-002",
+      "fingerprint": "42abfe06376f",
+      "intentKey": "topic:concept:development",
+      "workingTitle": null,
+      "primaryQuestion": "What is actually happening with local development, and what could it change for people who live nearby or are deciding where to buy?",
+      "intent": "informational",
+      "cluster": "development",
+      "contentType": "expansion of an existing page",
+      "recommendedAction": "EXPAND_EXISTING",
+      "target": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+      "proposedRoute": null,
+      "keyQuestions": [
+        "What is actually happening with local development, and what could it change for people who live nearby or are deciding where to buy?",
+        "What is confirmed by a primary source today, and what is still only planned or proposed?",
+        "What is the realistic timeline, and who says so?",
+        "What could it change for people who already live nearby?"
+      ],
+      "relatedPages": [
+        {
+          "route": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+          "relation": "substantial",
+          "overlap": 0.733
+        },
+        {
+          "route": "/guides/fiesta-henderson-redevelopment",
+          "relation": "substantial",
+          "overlap": 0.733
+        },
+        {
+          "route": "/guides/sloan-junction-industrial-master-plan-south-las-vegas",
+          "relation": "substantial",
+          "overlap": 0.733
+        },
+        {
+          "route": "/guides/one-civic-center-north-las-vegas-redevelopment",
+          "relation": "substantial",
+          "overlap": 0.7
+        },
+        {
+          "route": "/guides/life-time-durango-opening-southwest-las-vegas",
+          "relation": "substantial",
+          "overlap": 0.68
+        }
+      ],
+      "duplicateCheck": {
+        "verdict": "substantial",
+        "ambiguous": true,
+        "bestMatch": {
+          "route": "/guides/ccsd-facility-master-plan-school-consolidations-las-vegas",
+          "overlap": 0.733,
+          "relation": "substantial"
+        },
+        "cannibalization": "none"
+      },
+      "flags": [
+        "CURRENT_RESEARCH_REQUIRED"
+      ],
+      "score": 68.3,
+      "confidence": "low",
+      "status": "NEW",
+      "handoffStatus": "REPORT_ONLY",
+      "persistenceRuns": 2,
+      "sourceGscReportDate": "2026-12-21",
+      "fairHousingFlag": false,
+      "sourceValidation": "ok"
+    },
+    {
+      "id": "BRIEF-2026-12-22-003",
       "fingerprint": "02fc0cb6353e",
       "intentKey": "topic:concept:mortgage-rates",
       "workingTitle": null,
@@ -80,17 +211,81 @@
       "flags": [
         "CANNIBALIZATION"
       ],
-      "score": 71.3,
+      "score": 67,
       "confidence": "low",
       "status": "PERSISTING",
       "handoffStatus": "REPORT_ONLY",
-      "persistenceRuns": 8,
-      "sourceGscReportDate": "2026-12-15",
+      "persistenceRuns": 9,
+      "sourceGscReportDate": "2026-12-21",
       "fairHousingFlag": false,
       "sourceValidation": "ok"
     },
     {
-      "id": "BRIEF-2026-12-16-002",
+      "id": "BRIEF-2026-12-22-004",
+      "fingerprint": "d585c5768966",
+      "intentKey": "topic:place:summerlin",
+      "workingTitle": null,
+      "primaryQuestion": "What does someone deciding where to live need to understand about Summerlin?",
+      "intent": "discovery",
+      "cluster": "neighborhood-orientation",
+      "contentType": "focused update of an existing page",
+      "recommendedAction": "UPDATE_EXISTING",
+      "target": "/neighborhoods/summerlin",
+      "proposedRoute": null,
+      "keyQuestions": [
+        "What does someone deciding where to live need to understand about Summerlin?",
+        "What do people misunderstand about this area before they move?",
+        "What is the tradeoff this area asks you to accept?"
+      ],
+      "relatedPages": [
+        {
+          "route": "/neighborhoods/summerlin",
+          "relation": "same",
+          "overlap": 1
+        },
+        {
+          "route": "/guides/summerlin-parkway-trail-summerlin-las-vegas",
+          "relation": "same",
+          "overlap": 0.8
+        },
+        {
+          "route": "/guides/municipal-gym-downtown-summerlin",
+          "relation": "substantial",
+          "overlap": 0.7
+        },
+        {
+          "route": "/neighborhoods/summerlin/fourth-of-july-parade",
+          "relation": "substantial",
+          "overlap": 0.7
+        },
+        {
+          "route": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+          "relation": "substantial",
+          "overlap": 0.68
+        }
+      ],
+      "duplicateCheck": {
+        "verdict": "same",
+        "ambiguous": false,
+        "bestMatch": {
+          "route": "/neighborhoods/summerlin",
+          "overlap": 1,
+          "relation": "same"
+        },
+        "cannibalization": "none"
+      },
+      "flags": [],
+      "score": 62.1,
+      "confidence": "high",
+      "status": "PERSISTING",
+      "handoffStatus": "REPORT_ONLY",
+      "persistenceRuns": 13,
+      "sourceGscReportDate": "2026-12-21",
+      "fairHousingFlag": false,
+      "sourceValidation": "ok"
+    },
+    {
+      "id": "BRIEF-2026-12-22-005",
       "fingerprint": "157ac9e8134c",
       "intentKey": "topic:concept:home-prices",
       "workingTitle": null,
@@ -145,81 +340,17 @@
         "cannibalization": "none"
       },
       "flags": [],
-      "score": 68.2,
+      "score": 61.6,
       "confidence": "low",
-      "status": "NEW",
-      "handoffStatus": "REPORT_ONLY",
-      "persistenceRuns": 6,
-      "sourceGscReportDate": "2026-12-15",
-      "fairHousingFlag": false,
-      "sourceValidation": "ok"
-    },
-    {
-      "id": "BRIEF-2026-12-16-003",
-      "fingerprint": "d585c5768966",
-      "intentKey": "topic:place:summerlin",
-      "workingTitle": null,
-      "primaryQuestion": "What does someone deciding where to live need to understand about Summerlin?",
-      "intent": "discovery",
-      "cluster": "neighborhood-orientation",
-      "contentType": "focused update of an existing page",
-      "recommendedAction": "UPDATE_EXISTING",
-      "target": "/neighborhoods/summerlin",
-      "proposedRoute": null,
-      "keyQuestions": [
-        "What does someone deciding where to live need to understand about Summerlin?",
-        "What do people misunderstand about this area before they move?",
-        "What is the tradeoff this area asks you to accept?"
-      ],
-      "relatedPages": [
-        {
-          "route": "/neighborhoods/summerlin",
-          "relation": "same",
-          "overlap": 1
-        },
-        {
-          "route": "/guides/summerlin-parkway-trail-summerlin-las-vegas",
-          "relation": "same",
-          "overlap": 0.8
-        },
-        {
-          "route": "/guides/municipal-gym-downtown-summerlin",
-          "relation": "substantial",
-          "overlap": 0.7
-        },
-        {
-          "route": "/neighborhoods/summerlin/fourth-of-july-parade",
-          "relation": "substantial",
-          "overlap": 0.7
-        },
-        {
-          "route": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
-          "relation": "substantial",
-          "overlap": 0.68
-        }
-      ],
-      "duplicateCheck": {
-        "verdict": "same",
-        "ambiguous": false,
-        "bestMatch": {
-          "route": "/neighborhoods/summerlin",
-          "overlap": 1,
-          "relation": "same"
-        },
-        "cannibalization": "none"
-      },
-      "flags": [],
-      "score": 62.3,
-      "confidence": "high",
       "status": "PERSISTING",
       "handoffStatus": "REPORT_ONLY",
-      "persistenceRuns": 12,
-      "sourceGscReportDate": "2026-12-15",
+      "persistenceRuns": 7,
+      "sourceGscReportDate": "2026-12-21",
       "fairHousingFlag": false,
       "sourceValidation": "ok"
     },
     {
-      "id": "BRIEF-2026-12-16-009",
+      "id": "BRIEF-2026-12-22-008",
       "fingerprint": "fa1538f133ab",
       "intentKey": "topic:facet:commute",
       "workingTitle": null,
@@ -238,12 +369,17 @@
           "overlap": null
         },
         {
+          "route": "/guides/holiday-lights-las-vegas-2026",
+          "relation": "ranking",
+          "overlap": null
+        },
+        {
           "route": "/guides/i-215-northern-beltway-trail-north-las-vegas",
           "relation": "ranking",
           "overlap": null
         },
         {
-          "route": "/guides/holiday-lights-las-vegas-2026",
+          "route": "/guides/summerlin-parkway-215-interchange-ramp-shift-las-vegas",
           "relation": "ranking",
           "overlap": null
         },
@@ -269,12 +405,12 @@
         "cannibalization": "none"
       },
       "flags": [],
-      "score": 57.1,
+      "score": 60.2,
       "confidence": "low",
-      "status": "NEW",
+      "status": "PERSISTING",
       "handoffStatus": "NOT_APPLICABLE",
-      "persistenceRuns": 1,
-      "sourceGscReportDate": "2026-12-15",
+      "persistenceRuns": 2,
+      "sourceGscReportDate": "2026-12-21",
       "fairHousingFlag": false,
       "sourceValidation": "ok"
     }
