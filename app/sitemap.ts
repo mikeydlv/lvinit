@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/pacific-place-resort-spring-mountain-road-chinatown-las-vegas`,
+      lastModified: new Date("2026-12-22"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/las-vegas-bus-fares-august-2027-rtc-deuce-prices`,
       lastModified: new Date("2026-12-21"),
       changeFrequency: "monthly",
