@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -1115,11 +1115,15 @@
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-07",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-23",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -2392,6 +2396,60 @@
         "queued": []
       }
     },
+    "24163eb38fa0": {
+      "id": "DEV-2026-12-23-004",
+      "fingerprint": "24163eb38fa0",
+      "entity_id": "DEV-CASHMAN-CENTER",
+      "entity_name": "Cashman Center",
+      "change_class": "DUPLICATE",
+      "changes": [
+        "same as tracked record"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "lifecycle": "DUPLICATE",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-23",
+          "lifecycle": "DUPLICATE"
+        }
+      ],
+      "action": "DUPLICATE",
+      "target": "/guides/binions-horseshoe-sign-neon-museum-relighting-downtown-las-vegas",
+      "score": 51,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZk1Ld19UOFhITHRqNEJtRnRjb3ZMQlEwOUduV0Z6VGV3by1BQlZySzRWT1ljaU5oT3FuNjVwU3VYLU9KYjF3b0dvMEdCR1l1ZG9zTV9sOVA3Q0tvYUJxMkdxdDhiSzI0b0JVTFU4SUxlWVpFWHVwa2R5YWoyX3B3OVp5UnNXekV4Yk5kLVNULU1WMGs",
+          "authority": 9,
+          "published": "2026-12-18T17:12:34.000Z"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkowdkJwWVJkcU9jVFBLd3oyRU05WHVWd1NsM0RTWDk3d2otQkllOUlIanhmN0E2a1pibUY0UmIzTkx1MWJlcmJ2NVdrc19Nc1lXZHBLSmlTM2FHN1I1dThNRkNVd0FRWmo1N2RMQXN5c19rYlhkTGNaS1hiemtNenp6bW5SeUhORzd4VXdObXFkNThDa28xRS14QWpLaUlobjhiN2hQZlhHRFNpWkhJ",
+          "authority": 9,
+          "published": "2026-12-17T22:05:05.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_MATERIAL",
+          "NOT_NEW"
+        ],
+        "queued": []
+      }
+    },
     "260cbb374858": {
       "id": "DEV-2026-12-22-004",
       "fingerprint": "260cbb374858",
@@ -2534,6 +2592,55 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "FAIR_HOUSING_SUBJECT",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "26de9c07b575": {
+      "id": "DEV-2026-12-23-005",
+      "fingerprint": "26de9c07b575",
+      "entity_id": "DEV-P-20D5228E",
+      "entity_name": "Unnamed road (Las Vegas (valley-wide)) — \"Santa Rosa County announces temporary Las Vegas Trail road closure in Navarre\"",
+      "change_class": "DUPLICATE",
+      "changes": [
+        "same as tracked record"
+      ],
+      "event_type": "access change",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "lifecycle": "DUPLICATE",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-23",
+          "lifecycle": "DUPLICATE"
+        }
+      ],
+      "action": "DUPLICATE",
+      "target": null,
+      "score": 34,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "WKRG",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUFua29qRVdXTXByVWY3ejBrbGk2SnZTdXJOeHE5dTBPQ0hqWksyWS0wNjRXd2tfWXBPX2szVlJ6U2xsWnRMYVNySmhCLXkyTzVmc1Q1RW1oTWFKTjl4QnRDdms3WDZVTy0zMXhnZkFBbzJmSXpHQTRjUURSREtNRGtHTlF1WEp3VFBrV0lmNXZuVUkzSlc0Vmk4Z3g1QlpGRzJQTzhZYktRY2VBRWlfbHUyalFTcHRUYmJ4UDVVNVk2RlnSAcgBQVVfeXFMTTZ0UmlIYU9aQnJHazZjalN2Y1lRMXh6dGE1ZzVvakJZZjZPeXpJS1NMZ2lDM0loUEJTUEFfLWdaYUVJQmY2SFpBbDBCOWRXVmtIRVA1ZWc0RkpOcEE4Y1BHd05aVWM2QmItQ0pKMGxFd3ptQkZTYzFGMVYteVdSNnI4cDg5dXJTb09lX2VMd0lNXy0xcUhLYUhSN2hfNW9TWkZMZWg3M2hzb29KaDFmdkZNa3BOc3JyZEsyZTU4MDFYRW9reTVELUg",
+          "authority": 9,
+          "published": "2026-12-21T14:42:09.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_MATERIAL",
+          "NOT_NEW",
           "PROVISIONAL_ENTITY"
         ],
         "queued": []
@@ -9235,6 +9342,54 @@
         "queued": []
       }
     },
+    "878cd5d189b9": {
+      "id": "DEV-2026-12-23-003",
+      "fingerprint": "878cd5d189b9",
+      "entity_id": "DEV-P-5629096B",
+      "entity_name": "Unnamed residential (Las Vegas (valley-wide)) — \"Selling your Las Vegas home? 5 best plumbing and HVAC companies to fix inspection repairs \"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-23",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 32,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "AZ Big Media",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkxQbzcxazJIalpaQ2lYQzVDTmo2a01icGpldDZZWE9TWXVXZVp1OVBVZXB3Mk90TGMwcXY1TmVheFBQd2liUFZ1SkVGOTdQTzV0bUdIYVBZZldFeFIxUlN2X1FKV0lXZFc1SnhCaF80RE9ZR0hHYWJ4bkc3WENaa0pPblpFa1NPRXZFY2VUWkMxZkR4ekhVb2hWcnVSOHZ1bjdxTVIyUlhVRHFrd0JWWUhqUmxFZF94bWlqYWhPbVhuZ0VXZzBhazRtOXBTYkZpaWk4SUx3",
+          "authority": 9,
+          "published": "2026-12-17T08:00:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
     "8adb6795ecc4": {
       "id": "DEV-2026-12-22-002",
       "fingerprint": "8adb6795ecc4",
@@ -11204,11 +11359,15 @@
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-07",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-23",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -11955,6 +12114,52 @@
         "queued": []
       }
     },
+    "ab0e571445ee": {
+      "id": "DEV-2026-12-23-001",
+      "fingerprint": "ab0e571445ee",
+      "entity_id": "DEV-HENRY",
+      "entity_name": "Henry",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "filing",
+      "status": "filed",
+      "prior_status": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-23",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "CONTENT_BRIEF_INPUT",
+      "target": null,
+      "score": 58,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal — Business",
+          "url": "https://reviewjournal.com/business/vegas-business/building-las-vegas/developer-buying-closed-henderson-dmv-for-new-retail-project-3930725",
+          "authority": 8,
+          "published": "2026-12-23T17:16:46.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
     "acd4c87d02f1": {
       "id": "DEV-2026-10-28-002",
       "fingerprint": "acd4c87d02f1",
@@ -12066,8 +12271,8 @@
       "status": "announced",
       "prior_status": null,
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "times_seen": 1,
+      "last_seen": "2026-12-23",
+      "times_seen": 2,
       "lifecycle": "REJECTED",
       "lifecycle_history": [
         {
@@ -12075,9 +12280,9 @@
           "lifecycle": "REJECTED"
         }
       ],
-      "action": "REJECT_LOW_VALUE",
+      "action": "MONITOR_ONLY",
       "target": null,
-      "score": 39,
+      "score": 44,
       "confidence": "Low",
       "sources": [
         {
@@ -12091,6 +12296,24 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazQ2THktaFQ1QXlQV1k0d1A4NmhlcW1taURGNjMzQzRqYVBOSUZvV1BKamNPWGdJR3M2OUNZOUhKUUprM2gyQ3N1RDVab2hZeFZ6NXpjWW9jRmV3OUVmcS12QXVTbldGVjhaNjR1aWw0LWp5ZURNMG44R2M4RU1jOW0zZUZiZDg4M3VGQ3VEWFVWMzFwVEpfNzl4ZmFCRlk",
           "authority": 9,
           "published": "2026-12-22T16:42:00.000Z"
+        },
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUNOZVJfd204eVB5ekdZcGVoYW1NMDhEODY2bk9ibGdyOHE0QjdVUHlIUlFpWUJadUotZzVORUFraExqcDJHYU1HZGFXUXNMMjdqWE9XakR3ZnhRNTVoR0QycTh1enZZMTF0Nml4Y3JaN2dwa3dRNHpTUDdQR0NjVE1xS3JJLU95bDFNbmJRa1UyOVA4RWQtYUdYbmNFZUR1RVJoZjFPLUNwRG1DR1Nvb3JuYmFyelBDdmxFcF9KS1NncWxWWlE",
+          "authority": 8,
+          "published": "2026-12-22T02:47:27.000Z"
+        },
+        {
+          "name": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUUVzeTBNdm5pVGFzekNCX1hDZUU4S0QwM2JXNzdDc3dFRlhoMDVrYjRnbWZHeG5vS3BZYTZKbTlpYndjanhadklKOFF6dmxaUjVNRU9pZ3NIa2diWmI5SW12T3pyWVVnM2M0WFB5R3FEeFlBX1BzRUE0ZGdFdDVNcTZjTG1xaVFkbFlQR0MzRldTeWVhVVA3anp4RW4zWDA0UG9fdlliTWpUblVxTm1ORkEwRDVDVDU0U3Bz",
+          "authority": 8,
+          "published": "2026-12-21T23:12:58.000Z"
+        },
+        {
+          "name": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZczJHNjR6S2ViaDNlaVUyemJ5TVlxTFJwcHpXaXN6eUVkS1ZOM0VIbWVHenhOejNBNmFXME1NMzl5QVd0SFFzVXpDdFhYUHc",
+          "authority": 9,
+          "published": "2026-12-22T04:33:00.000Z"
         }
       ],
       "superseded_by": null,
@@ -13566,6 +13789,53 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_MATERIAL",
+          "NOT_NEW"
+        ],
+        "queued": []
+      }
+    },
+    "c6630267ed92": {
+      "id": "DEV-2026-12-23-002",
+      "fingerprint": "c6630267ed92",
+      "entity_id": "DEV-NATIONAL-PARK",
+      "entity_name": "National Park",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "proposed",
+      "prior_status": null,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-23",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 36,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Nevada Current",
+          "url": "https://nevadacurrent.com/2026/12/22/repub/trump-reshuffle-of-national-park-service-draws-promise-of-dem-scrutiny",
+          "authority": 8,
+          "published": "2026-12-22T21:14:54.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
           "NOT_NEW"
         ],
         "queued": []
@@ -17127,12 +17397,12 @@
       "changes": [
         "approved → partially open"
       ],
-      "event_type": "partial opening",
+      "event_type": "access change",
       "status": "partially open",
       "prior_status": "partially open",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-22",
-      "times_seen": 28,
+      "last_seen": "2026-12-23",
+      "times_seen": 29,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -17154,27 +17424,9 @@
       ],
       "action": "DUPLICATE",
       "target": "/guides/aries-henderson",
-      "score": 62,
+      "score": 63,
       "confidence": "Medium",
       "sources": [
-        {
-          "name": "News 3 Las Vegas",
-          "url": "https://news3lv.com/news/local/nevada-office-of-safety-grant-to-fund-childrens-traffic-garden-at-wells-park",
-          "authority": 8,
-          "published": "2026-11-23T21:05:48.000Z"
-        },
-        {
-          "name": "KTNV 13 Action News",
-          "url": "https://ktnv.com/news/rtc-warns-of-heavy-thanksgiving-traffic-on-i-15-announces-holiday-bus-schedules",
-          "authority": 8,
-          "published": "2026-11-24T21:14:14.000Z"
-        },
-        {
-          "name": "8 News Now",
-          "url": "https://8newsnow.com/news/local-news/city-of-las-vegas-stops-popular-backyard-horse-show-gladius-the-show-after-complaint",
-          "authority": 8,
-          "published": "2026-11-26T00:08:27.000Z"
-        },
         {
           "name": "KTNV 13 Action News",
           "url": "https://ktnv.com/news/crime/sentencing-delayed-for-man-who-admitted-to-killing-las-vegas-couple-inside-smiths-grocery-store",
@@ -17276,6 +17528,24 @@
           "url": "https://news3lv.com/news/local/paradise-park-unveils-plans-for-proposed-nba-arena-district-near-las-vegas-strip",
           "authority": 8,
           "published": "2026-12-21T23:04:34.000Z"
+        },
+        {
+          "name": "KTNV 13 Action News",
+          "url": "https://ktnv.com/news/las-vegas-parents-weigh-in-on-trump-proposal-for-stay-at-home-childcare-subsidies",
+          "authority": 8,
+          "published": "2026-12-23T05:18:38.000Z"
+        },
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/investigators/clark-county-budget-unsustainable-potential-cuts-set-for-affordable-housing",
+          "authority": 8,
+          "published": "2026-12-23T02:09:06.000Z"
+        },
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/las-vegas-historic-westside-grocery-store-receives-50k-donation-amid-struggles",
+          "authority": 8,
+          "published": "2026-12-23T01:51:07.000Z"
         }
       ],
       "superseded_by": "aa389dac718a",
@@ -17287,7 +17557,8 @@
           "CONFIDENCE_NOT_HIGH",
           "NO_PRIMARY_SOURCE",
           "NOT_MATERIAL",
-          "NOT_NEW"
+          "NOT_NEW",
+          "FAIR_HOUSING_SUBJECT"
         ],
         "queued": []
       }
