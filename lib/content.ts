@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "las-vegas-nba-team-arena-location",
+    title: "Las Vegas Is Getting an NBA Team. Where Will the Arena Go?",
+    dek: "The NBA awarded Las Vegas its 31st team, starting in 2029-30, but the owners haven't said where they'll build the arena. The two north Strip favorites, the other sites in play, and what each would mean if you live here.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-23",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-NBA-LAS-VEGAS-EXPANSION-TEAM-ARENA-SITE. No first-party photo of the
+    // north Strip sites exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug las-vegas-nba-team-arena-location \
+    //     --category "Local Feature" --subject "NBA Arena" \
+    //     --out las-vegas-nba-arena-location-editorial-cover.webp
+    image: "/images/covers/las-vegas-nba-arena-location-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/las-vegas-nba-team-arena-location",
+  },
+  {
     slug: "pacific-place-resort-spring-mountain-road-chinatown-las-vegas",
     title: "Pacific Place: The 65-Story Resort Planned at Chinatown's I-15 Entrance, and Why It Still Isn't Built",
     dek: "Clark County commissioners approved plans for a 28-acre resort, condo and office project at Spring Mountain Road and I-15, News 3 reports. The site was first approved for a resort in 2007. What's planned, the traffic concerns, and what has to happen first.",
