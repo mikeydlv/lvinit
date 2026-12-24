@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "christmas-tree-recycling-las-vegas-drop-off-locations",
+    title: "Where to Recycle Your Christmas Tree in Las Vegas, by Part of Town",
+    dek: "More than 30 free drop-off sites across the valley, sorted by part of town. When each city takes trees, what to strip off first, two sites that moved, and where Henderson residents can get free mulch.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-24",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-CHRISTMAS-TREE-RECYCLING-2026-27. No first-party photo of a drop site
+    // exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug christmas-tree-recycling-las-vegas-drop-off-locations \
+    //     --category "Local Feature" --subject "Tree Recycling" \
+    //     --out christmas-tree-recycling-las-vegas-editorial-cover.webp
+    image: "/images/covers/christmas-tree-recycling-las-vegas-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/christmas-tree-recycling-las-vegas-drop-off-locations",
+  },
+  {
     slug: "las-vegas-nba-team-arena-location",
     title: "Las Vegas Is Getting an NBA Team. Where Will the Arena Go?",
     dek: "The NBA awarded Las Vegas its 31st team, starting in 2029-30, but the owners haven't said where they'll build the arena. The two north Strip favorites, the other sites in play, and what each would mean if you live here.",
