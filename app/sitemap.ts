@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/summerlin-west-valley-name-change-clark-county`,
+      lastModified: new Date("2026-12-25"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/christmas-tree-recycling-las-vegas-drop-off-locations`,
       lastModified: new Date("2026-12-24"),
       changeFrequency: "monthly",

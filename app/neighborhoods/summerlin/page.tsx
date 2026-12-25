@@ -104,7 +104,7 @@ const meta: StoryMeta = {
   imageHeight: 1650,
   imageAlt: HERO_ALT,
   datePublished: "2026-07-04",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-25",
   author: "Mikey Del Rosario",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -376,7 +376,16 @@ export default function SummerlinPage() {
           drawn for a different purpose. Neither is simply a synonym for
           &ldquo;the southern villages.&rdquo; If someone tells you a home is in
           Summerlin South, ask whether they mean the county planning area or just
-          the general direction.
+          the general direction. The county is also weighing a proposal to
+          rename its town here; we explain{" "}
+          <Link
+            href="/guides/summerlin-west-valley-name-change-clark-county"
+            className="text-lvinit-blue underline underline-offset-4 decoration-transparent hover:decoration-lvinit-blue"
+          >
+            what the &ldquo;West Valley&rdquo; name change would and
+            wouldn&rsquo;t do
+          </Link>
+          .
         </p>
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
