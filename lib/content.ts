@@ -245,6 +245,22 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "summerlin-west-valley-name-change-clark-county",
+    title: "Is Summerlin Being Renamed “West Valley”? What the County Proposal Would Actually Change",
+    dek: "The community keeps its name. Clark County will hear a proposal January 6 to rename the government town that covers Summerlin's southern side. What would change, what wouldn't, and what else is in the deal.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-25",
+    category: "Neighborhoods",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-SUMMERLIN-TOWN-WEST-VALLEY-RENAME. First-party drone photo of Mesa
+    // Ridge Park, at Summerlin's southern end; first hero use.
+    image: "/images/features/summerlin-mesa-ridge-park-drone.webp",
+    imageAlt:
+      "Aerial view east over Mesa Ridge Park at the southern end of Summerlin, with tile-roofed homes and the Las Vegas Strip on the horizon.",
+    href: "/guides/summerlin-west-valley-name-change-clark-county",
+  },
+  {
     slug: "christmas-tree-recycling-las-vegas-drop-off-locations",
     title: "Where to Recycle Your Christmas Tree in Las Vegas, by Part of Town",
     dek: "More than 30 free drop-off sites across the valley, sorted by part of town. When each city takes trees, what to strip off first, two sites that moved, and where Henderson residents can get free mulch.",
