@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "nevada-crosswalk-parking-law-20-feet-las-vegas",
+    title: "Parking Near a Crosswalk in Las Vegas: The 20-Foot Rule Gets Real Tickets January 1",
+    dek: "From New Year's Day, police can ticket you for parking within 20 feet of a crosswalk, painted or not. What counts, how far 20 feet really is, and what a ticket could cost.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-26",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-NV-CROSSWALK-PARKING-20-FEET-JAN-2027. No hero-eligible first-party
+    // photo of a crosswalk exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug nevada-crosswalk-parking-law-20-feet-las-vegas \
+    //     --category "Local Feature" --subject "Crosswalk Parking" \
+    //     --out nevada-crosswalk-parking-law-las-vegas-editorial-cover.webp
+    image: "/images/covers/nevada-crosswalk-parking-law-las-vegas-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/nevada-crosswalk-parking-law-20-feet-las-vegas",
+  },
+  {
     slug: "summerlin-west-valley-name-change-clark-county",
     title: "Is Summerlin Being Renamed “West Valley”? What the County Proposal Would Actually Change",
     dek: "The community keeps its name. Clark County will hear a proposal January 6 to rename the government town that covers Summerlin's southern side. What would change, what wouldn't, and what else is in the deal.",
