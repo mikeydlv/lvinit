@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/marble-manor-redevelopment-historic-westside-las-vegas`,
+      lastModified: new Date("2026-12-27"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/nevada-crosswalk-parking-law-20-feet-las-vegas`,
       lastModified: new Date("2026-12-26"),
       changeFrequency: "monthly",
