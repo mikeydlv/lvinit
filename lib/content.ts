@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "marble-manor-redevelopment-historic-westside-las-vegas",
+    title: "Marble Manor: What's Being Built on Las Vegas's Historic Westside",
+    dek: "A 1953 public housing complex is being replaced with 627 homes, and the city just approved the next 166. Who they're for, where each phase stands, and when the first ones could open.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-27",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-MARBLE-MANOR-REDEVELOPMENT-HISTORIC-WESTSIDE. No first-party photo of
+    // Marble Manor exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug marble-manor-redevelopment-historic-westside-las-vegas \
+    //     --category "Local Feature" --subject "Marble Manor" \
+    //     --out marble-manor-historic-westside-editorial-cover.webp
+    image: "/images/covers/marble-manor-historic-westside-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/marble-manor-redevelopment-historic-westside-las-vegas",
+  },
+  {
     slug: "nevada-crosswalk-parking-law-20-feet-las-vegas",
     title: "Parking Near a Crosswalk in Las Vegas: The 20-Foot Rule Gets Real Tickets January 1",
     dek: "From New Year's Day, police can ticket you for parking within 20 feet of a crosswalk, painted or not. What counts, how far 20 feet really is, and what a ticket could cost.",
