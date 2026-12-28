@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "macys-spring-mountain-road-food-court-event-center-chinatown-las-vegas",
+    title: "What's Planned for the Macy's Building on Spring Mountain Road",
+    dek: "Clark County approved a plan for shops, a food court and an event center in Chinatown. What's in it, why county staff objected, and what isn't decided yet.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-28",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-4450-SPRING-MTN-MACYS-BACKSTAGE-CONVERSION. No first-party photo of
+    // the building exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug macys-spring-mountain-road-food-court-event-center-chinatown-las-vegas \
+    //     --category "Local Feature" --subject "4450 Spring Mountain" \
+    //     --out 4450-spring-mountain-chinatown-editorial-cover.webp
+    image: "/images/covers/4450-spring-mountain-chinatown-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/macys-spring-mountain-road-food-court-event-center-chinatown-las-vegas",
+  },
+  {
     slug: "marble-manor-redevelopment-historic-westside-las-vegas",
     title: "Marble Manor: What's Being Built on Las Vegas's Historic Westside",
     dek: "A 1953 public housing complex is being replaced with 627 homes, and the city just approved the next 166. Who they're for, where each phase stands, and when the first ones could open.",
