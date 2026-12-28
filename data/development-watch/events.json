@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -966,11 +966,15 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-12",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-28",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -11355,6 +11359,56 @@
         "queued": []
       }
     },
+    "a3a6cb2a70a5": {
+      "id": "DEV-2026-12-28-001",
+      "fingerprint": "a3a6cb2a70a5",
+      "entity_id": "DEV-BELTWAY",
+      "entity_name": "Beltway",
+      "change_class": "MATERIAL_UPDATE",
+      "changes": [
+        "opening 2028 → 2027 (earlier)"
+      ],
+      "event_type": "timeline change",
+      "status": "partially open",
+      "prior_status": "partially open",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-28",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "UPDATE_EXISTING_ARTICLE",
+      "target": "/guides/beltway-trail-charleston-undercrossing-summerlin-las-vegas",
+      "score": 79,
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal — Business",
+          "url": "https://reviewjournal.com/business/vegas-business/building-las-vegas/new-retail-project-underway-in-downtown-summerlin-area-3932193",
+          "authority": 8,
+          "published": "2026-12-28T17:03:09.000Z"
+        },
+        {
+          "name": "Las Vegas Review-Journal — Local",
+          "url": "https://reviewjournal.com/news/news-columns/road-warrior/major-215-beltway-road-projects-advance-across-las-vegas-in-2027-3932105",
+          "authority": 8,
+          "published": "2026-12-28T14:04:07.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
     "a3bb18fb9681": {
       "id": "DEV-2026-10-26-003",
       "fingerprint": "a3bb18fb9681",
@@ -11896,6 +11950,54 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWHoxMjlRZlRtdUMxcDRsLUx5dHlDZ2J5Ul9tU0E3S2RfYkxyZjFwNndmNGdORFBPS0o2ZjFpa2ZMNnRjZnFXanlXdzhUa2ROYjIzdUU4TnZxdHVWam8wRGNNM2RzOGNpZ3JldGdYcHZzTmNadFJnTDZNMVJxNUNWSUM2YXNueFM5QlBwaE9MS0ZudVY2RHNVWmZaa3JoMm5EN25iMWJCY29GMmd1TFEtTFRhSDd5SHhSNVNXc3NSazEyTjgtUVlsRkJn0gHPAUFVX3lxTE1POENYTVZsMTNvZ1V6VEJqVDJkUXByNHZaZG1UUFltQ2tmZzdCTnA5Z2hlV0RuNm5vRVIxSTNNaGRNRHNYY3JjbVhTQnp6LUpuTERwOVFOT3BFNFRkc1VzRVBSSmZBRllhdDRib2U5MGtPTTFBUVdtZXgyZ1RFRFpUejUtY1V4aS0yN21QZUxhTWxKeTBrWl9CUzA3dy16OXpGN0JzVnJFNUlLUjA2NHZMSGpfRU5xN3hRT0NCMVpWZVNhY3htZGxwdGVIbHdEOA",
           "authority": 8,
           "published": "2026-09-17T00:37:30.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE",
+          "NOT_NEW",
+          "PROVISIONAL_ENTITY"
+        ],
+        "queued": []
+      }
+    },
+    "a8002643fa46": {
+      "id": "DEV-2026-12-28-002",
+      "fingerprint": "a8002643fa46",
+      "entity_id": "DEV-P-A13B9FE9",
+      "entity_name": "Unnamed road (Las Vegas Strip) — \"I-15 ramps to the Las Vegas Strip closing early on New Year's Eve\"",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "access change",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "times_seen": 1,
+      "lifecycle": "REJECTED",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-28",
+          "lifecycle": "REJECTED"
+        }
+      ],
+      "action": "REJECT_LOW_VALUE",
+      "target": null,
+      "score": 38,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "8 News Now",
+          "url": "https://8newsnow.com/news/local-news/i-15-ramps-to-the-las-vegas-strip-closing-early-on-new-years-eve",
+          "authority": 8,
+          "published": "2026-12-28T23:34:35.000Z"
         }
       ],
       "superseded_by": null,
@@ -12674,11 +12776,15 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-12",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-28",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -13286,11 +13392,15 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-12-26",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-28",
+          "lifecycle": "RESOLVED"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -13305,7 +13415,7 @@
           "published": "2026-12-25T03:14:47.000Z"
         }
       ],
-      "superseded_by": null,
+      "superseded_by": "a3a6cb2a70a5",
       "handoff": {
         "eligible": false,
         "blockers": [
