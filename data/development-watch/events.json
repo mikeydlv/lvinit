@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "agent": "development-watch",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": {
     "008ac47b2e23": {
       "id": "DEV-2026-12-07-005",
@@ -2042,11 +2042,15 @@
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-13",
       "times_seen": 1,
-      "lifecycle": "NEW",
+      "lifecycle": "RESOLVED",
       "lifecycle_history": [
         {
           "date": "2026-11-13",
           "lifecycle": "NEW"
+        },
+        {
+          "date": "2026-12-29",
+          "lifecycle": "RESOLVED (aged out)"
         }
       ],
       "action": "MONITOR_ONLY",
@@ -12813,6 +12817,52 @@
         "queued": []
       }
     },
+    "b14de8c7e454": {
+      "id": "DEV-2026-12-29-001",
+      "fingerprint": "b14de8c7e454",
+      "entity_id": "DEV-HENDERSON-S-MOUNTAIN-BLUEBIRD-PARK",
+      "entity_name": "Henderson’s Mountain Bluebird Park",
+      "change_class": "NEW",
+      "changes": [
+        "first time this project has been seen"
+      ],
+      "event_type": "announcement",
+      "status": "unclear",
+      "prior_status": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "times_seen": 1,
+      "lifecycle": "NEW",
+      "lifecycle_history": [
+        {
+          "date": "2026-12-29",
+          "lifecycle": "NEW"
+        }
+      ],
+      "action": "MONITOR_ONLY",
+      "target": null,
+      "score": 45,
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "FOX5 Vegas",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTkFIdUxiYVItNXV2V3g1Q19FTWR3MWYzbE1lUzR2WlhuZG5RODBsSDlFcXAwSWZIMmpCeEFBNmE3XzBqZXRhT2txVnJrTDA0alhaeDZXb0pRTTdlLVZ2TnNkXzl5aHVqTlp4ZVlyWVJObGNfQ1JFZlNKX2ZIWm1nTko4ZVd6R05GbnI0eTlXN0xiVENTc044b0syQ2g2aGNlYWE5Q3YyLWc4aW4zRDcwUXNXaFJSUQ",
+          "authority": 8,
+          "published": "2026-12-29T02:53:00.000Z"
+        }
+      ],
+      "superseded_by": null,
+      "handoff": {
+        "eligible": false,
+        "blockers": [
+          "NOT_A_PUBLISHER_ACTION",
+          "SCORE_BELOW_THRESHOLD",
+          "CONFIDENCE_NOT_HIGH",
+          "NO_PRIMARY_SOURCE"
+        ],
+        "queued": []
+      }
+    },
     "b2156ca07efe": {
       "id": "DEV-2026-10-16-001",
       "fingerprint": "b2156ca07efe",
@@ -17971,12 +18021,12 @@
       "changes": [
         "approved → partially open"
       ],
-      "event_type": "announcement",
+      "event_type": "access change",
       "status": "partially open",
       "prior_status": "partially open",
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-27",
-      "times_seen": 33,
+      "last_seen": "2026-12-29",
+      "times_seen": 34,
       "lifecycle": "PERSISTING",
       "lifecycle_history": [
         {
@@ -17998,15 +18048,9 @@
       ],
       "action": "DUPLICATE",
       "target": "/guides/aries-henderson",
-      "score": 36,
+      "score": 48,
       "confidence": "Low",
       "sources": [
-        {
-          "name": "KTNV 13 Action News",
-          "url": "https://ktnv.com/neighborhoods/east-las-vegas/peace-of-mind-25m-expansion-brings-specialized-childrens-heart-care-closer-to-home-in-las-vegas",
-          "authority": 8,
-          "published": "2026-12-10T00:58:31.000Z"
-        },
         {
           "name": "News 3 Las Vegas",
           "url": "https://news3lv.com/news/local/summerlin-parkway-westbound-on-ramp-to-cc-215-north-closes-dec-17-new-ramp-opens",
@@ -18120,6 +18164,12 @@
           "url": "https://ktnv.com/news/exclusive-rare-abraham-lincoln-artifacts-find-new-home-in-las-vegas",
           "authority": 8,
           "published": "2026-12-26T19:10:13.000Z"
+        },
+        {
+          "name": "News 3 Las Vegas",
+          "url": "https://news3lv.com/news/local/traffic-restrictions-planned-near-i-15-and-strip-roads-for-new-years-eve-thursday",
+          "authority": 8,
+          "published": "2026-12-29T00:03:50.000Z"
         }
       ],
       "superseded_by": "aa389dac718a",
