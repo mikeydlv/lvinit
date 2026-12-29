@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "las-vegas-museum-of-art-grand-central-galleries-symphony-park",
+    title: "Las Vegas Is Getting an Art Museum. Its First Gallery Opens in April",
+    dek: "Grand Central Galleries is planned for Symphony Park in April 2027, starting with a Monet show. Where it is, what's inside, and when the main museum follows.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-29",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-LVMA-GRAND-CENTRAL-GALLERIES-SYMPHONY-PARK. No first-party photo of
+    // Symphony Park exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug las-vegas-museum-of-art-grand-central-galleries-symphony-park \
+    //     --category "Local Feature" --subject "Las Vegas Museum of Art" \
+    //     --out las-vegas-museum-of-art-symphony-park-editorial-cover.webp
+    image: "/images/covers/las-vegas-museum-of-art-symphony-park-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/las-vegas-museum-of-art-grand-central-galleries-symphony-park",
+  },
+  {
     slug: "macys-spring-mountain-road-food-court-event-center-chinatown-las-vegas",
     title: "What's Planned for the Macy's Building on Spring Mountain Road",
     dek: "Clark County approved a plan for shops, a food court and an event center in Chinatown. What's in it, why county staff objected, and what isn't decided yet.",
