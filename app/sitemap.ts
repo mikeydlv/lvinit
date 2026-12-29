@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/las-vegas-museum-of-art-grand-central-galleries-symphony-park`,
+      lastModified: new Date("2026-12-29"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/macys-spring-mountain-road-food-court-event-center-chinatown-las-vegas`,
       lastModified: new Date("2026-12-28"),
       changeFrequency: "monthly",
