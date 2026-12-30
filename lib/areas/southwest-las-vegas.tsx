@@ -277,12 +277,12 @@ export const developmentProjects: DevelopmentProject[] = [
     name: "Durango Casino & Resort: third expansion phase",
     status: "under-construction",
     where: "Durango Dr at the CC-215, on the north parking lot",
-    what: "Station Casinos began a $385 million, roughly 275,000 sq ft expansion in January 2026, adding a 36-lane bowling center, movie theaters, restaurants and food-hall outlets, more gaming and further entertainment space. The resort stays open throughout.",
+    what: "Station Casinos began a roughly 275,000 sq ft expansion in January 2026, adding a 36-lane bowling center, movie theaters, restaurants and food-hall outlets, more gaming and further entertainment space. In November 2026 its parent company put the cost at about $430 million, up from $385 million. The resort stays open throughout.",
     caveat:
-      "Reported as roughly an 18-month build. No firm opening date has been published, and no hotel tower is part of this phase.",
+      "The company expects to open it in the third quarter of 2027 but hasn't given an exact date. No hotel tower is part of this phase.",
     source: {
-      label: "CDC Gaming, January 2026",
-      url: "https://cdcgaming.com/durango-casino-starts-385-million-expansion/",
+      label: "Red Rock Resorts earnings call, November 2026",
+      url: "https://www.fool.com/earnings/call-transcripts/2026/11/04/red-rock-resorts-rrr-q3-2026-earnings-call-transcript/",
     },
   },
   {
@@ -588,7 +588,12 @@ export const sources: AreaSource[] = [
   {
     label: "CDC Gaming: Durango Casino expansion",
     url: "https://cdcgaming.com/durango-casino-starts-385-million-expansion/",
-    used: "The $385 million third-phase expansion, its January 2026 start and what it adds.",
+    used: "The third-phase expansion's January 2026 start, original $385 million cost and what it adds.",
+  },
+  {
+    label: "Red Rock Resorts: third-quarter 2026 earnings call (Motley Fool transcript)",
+    url: "https://www.fool.com/earnings/call-transcripts/2026/11/04/red-rock-resorts-rrr-q3-2026-earnings-call-transcript/",
+    used: "The Durango expansion's updated cost of about $430 million and third-quarter 2027 opening target.",
   },
   {
     label: "Las Vegas Review-Journal: projects to watch in 2026",
