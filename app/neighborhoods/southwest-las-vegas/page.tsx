@@ -85,7 +85,7 @@ const meta: StoryMeta = {
     "A quiet street through the UnCommons mixed-use campus in southwest Las Vegas at mid-morning, with three- and four-story offices housing BDO and CBRE, young shade trees, and desert landscaping along the curb.",
   datePublished: "2026-07-16",
   // 2026-10-27: added one first-party aerial to the offices gallery.
-  dateModified: "2026-10-27",
+  dateModified: "2026-12-30",
   author: "Mikey Del Rosario",
   breadcrumbs: [
     { name: "Home", path: "/" },

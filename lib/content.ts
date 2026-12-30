@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "durango-casino-north-expansion-southwest-las-vegas",
+    title: "Bowling, Movies and a Country Bar: What's Being Built at Durango",
+    dek: "Durango Casino's north expansion is expected to open in the third quarter of 2027. What's going in, what changed, and what hasn't been announced.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-30",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-DURANGO-CASINO-NORTH-EXPANSION. The only first-party photo of the
+    // expansion is a small crop, used inline, so the card is an editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug durango-casino-north-expansion-southwest-las-vegas \
+    //     --category "Local Feature" --subject "Durango's Expansion" \
+    //     --out durango-casino-north-expansion-editorial-cover.webp
+    image: "/images/covers/durango-casino-north-expansion-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/durango-casino-north-expansion-southwest-las-vegas",
+  },
+  {
     slug: "las-vegas-museum-of-art-grand-central-galleries-symphony-park",
     title: "Las Vegas Is Getting an Art Museum. Its First Gallery Opens in April",
     dek: "Grand Central Galleries is planned for Symphony Park in April 2027, starting with a Monet show. Where it is, what's inside, and when the main museum follows.",
