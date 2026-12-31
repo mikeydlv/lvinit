@@ -245,6 +245,21 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "las-vegas-sewer-rates-increase-january-2027",
+    title: "Las Vegas Sewer Bills Go Up Jan. 1. Here's Who Pays",
+    dek: "City of Las Vegas sewer fees rise 8.2%, or $30.06 a year for a house without a pool. How to tell if it applies to you, and the rebate for homeowners 60 and older.",
+    byline: "LVINIT Editorial",
+    date: "December 2026",
+    publishedAt: "2026-12-31",
+    category: "Cost of Living",
+    // Built by the LVINIT Daily Publisher from Local Radar primary assignment
+    // LR-CLV-SEWER-RATES-JAN-2027. Photo is The Lakes, inside city limits.
+    image: "/images/editorial/the-lakes-las-vegas-waterfront-homes-aerial.jpg",
+    imageAlt:
+      "Aerial of large waterfront homes with boat docks along a man-made lake at The Lakes in Las Vegas, with mountains at dusk.",
+    href: "/guides/las-vegas-sewer-rates-increase-january-2027",
+  },
+  {
     slug: "durango-casino-north-expansion-southwest-las-vegas",
     title: "Bowling, Movies and a Country Bar: What's Being Built at Durango",
     dek: "Durango Casino's north expansion is expected to open in the third quarter of 2027. What's going in, what changed, and what hasn't been announced.",
@@ -536,8 +551,8 @@ export const guides: Guide[] = [
   },
   {
     slug: "first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils",
-    title: "First Day Hikes Near Las Vegas: New Year's Eve and Jan. 1 Walks at Valley of Fire, Ice Age Fossils, the Old Fort and Spring Mountain Ranch",
-    dek: "Nevada State Parks posted its 2027 First Day Hikes. Near Las Vegas: a midnight hike at Ice Age Fossils, six guided Valley of Fire hikes on Jan. 1, a Lake Harriet loop and two Old Fort programs. Times, fees and which need sign-up.",
+    title: "First Day Hikes Near Las Vegas: What's Canceled and What's Still On for Jan. 1",
+    dek: "Updated Dec. 31: Ice Age Fossils and Spring Mountain Ranch canceled over the weather forecast. Valley of Fire's six volunteer-led hikes were still listed for Jan. 1.",
     byline: "LVINIT Editorial",
     date: "December 2026",
     publishedAt: "2026-12-14",

@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/las-vegas-sewer-rates-increase-january-2027`,
+      lastModified: new Date("2026-12-31"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/durango-casino-north-expansion-southwest-las-vegas`,
       lastModified: new Date("2026-12-30"),
       changeFrequency: "monthly",
@@ -376,7 +382,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides/first-day-hikes-2027-las-vegas-valley-of-fire-ice-age-fossils`,
-      lastModified: new Date("2026-12-14"),
+      lastModified: new Date("2026-12-31"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
