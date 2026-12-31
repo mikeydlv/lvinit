@@ -121,7 +121,7 @@ export default function MunicipalGymDowntownSummerlinPage() {
     >
       <StoryLede
         kicker="New & Noteworthy"
-        lead="Municipal Gym, the fitness brand tied to actor Mark Wahlberg, is coming to Downtown Summerlin at 2315 Summa Drive. It is not open. Update, Dec. 5: Wahlberg announced in a social video that it opens Monday, December 29, 2026, earlier than the early 2027 timeline first reported (Fox5, Dec. 2). The one-day, online-only Founding Members sale ran Monday, November 2. Here's what the official page and local reporting actually say."
+        lead="Municipal Gym, the fitness brand tied to actor Mark Wahlberg, is coming to Downtown Summerlin at 2315 Summa Drive. It is not open. Update, Dec. 5: Wahlberg announced in a social video that it opens Tuesday, December 29, 2026, earlier than the early 2027 timeline first reported (Fox5, Dec. 2). The one-day, online-only Founding Members sale ran Monday, November 2. Here's what the official page and local reporting actually say."
       />
 
       <StorySection heading="What's confirmed">

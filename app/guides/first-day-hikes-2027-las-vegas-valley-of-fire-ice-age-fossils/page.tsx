@@ -52,6 +52,10 @@ import { StoryPage, StoryLede, StorySection } from "@/components/story";
 //   annual maintenance closure Dec. 1-14. Old Fort: 1855, "first permanent,
 //   non-native settlement in the Las Vegas Valley"; Nov 20, 2026 news notice
 //   of road construction near the entrance.
+// UPDATE 2026-12-31 (event pages re-read ~1:15 p.m. PT): the state canceled
+//   both Ice Age Fossils hikes and Spring Mountain Ranch over the forecast. The
+//   Valley of Fire advanced hike is full. Volunteer hikes and both Old Fort
+//   programs still listed with no cancellation.
 // OMITTED ON PURPOSE: a statewide event count (Fox5 says "more than 20"; not
 // needed); drive times; any claim that Mikey attended a past First Day Hike;
 // weather; Vegas Hikers details beyond what the state's page says.
@@ -84,16 +88,16 @@ const SRC = {
 };
 
 const TITLE =
-  "First Day Hikes Near Las Vegas: New Year's Eve and Jan. 1 Walks at Valley of Fire, Ice Age Fossils, the Old Fort and Spring Mountain Ranch";
+  "First Day Hikes Near Las Vegas: What's Canceled and What's Still On for Jan. 1";
 
 const meta: StoryMeta = {
-  title: "First Day Hikes 2027 Near Las Vegas: Times, Fees, Sign-Up | LVINIT",
+  title: "First Day Hikes 2027 Near Las Vegas: What's Canceled | LVINIT",
   headline: TITLE,
   description:
-    "Nevada State Parks' First Day Hikes near Las Vegas: a midnight hike at Ice Age Fossils, Valley of Fire's guided Jan. 1 hikes, a Lake Harriet loop at Spring Mountain Ranch and two Old Fort programs. Times, fees and which ones need registration.",
+    "Ice Age Fossils and Spring Mountain Ranch canceled their First Day Hikes over the weather forecast. Valley of Fire's volunteer-led Jan. 1 hikes were still listed as of Dec. 31. Times and fees.",
   path: PATH,
   datePublished: "2026-12-14",
-  dateModified: "2026-12-14",
+  dateModified: "2026-12-31",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -120,7 +124,7 @@ export default function FirstDayHikes2027Page() {
         category: "New & Noteworthy",
         headline: TITLE,
         subheadline:
-          "Nevada State Parks posted its New Year's lineup. Near Las Vegas, that means a midnight countdown on a fossil trail, guided hikes all morning at Valley of Fire, a short loop at Spring Mountain Ranch and two easy programs at the Old Fort downtown. Two of them need you to sign up first.",
+          "Updated Dec. 31: the state canceled the hikes at Ice Age Fossils and Spring Mountain Ranch because of the weather forecast. Valley of Fire's volunteer-led hikes were still listed this afternoon.",
         backLink: { label: "All guides", href: "/guides" },
       }}
       relatedStories={{
@@ -155,30 +159,50 @@ export default function FirstDayHikes2027Page() {
     >
       <StoryLede
         kicker="New & Noteworthy"
-        lead="If your idea of New Year's in Las Vegas doesn't involve the Strip, Nevada State Parks has a better plan. Every year the state runs First Day Hikes, guided walks meant to get people outside to start the year, and the 2027 lineup is posted. Four state parks near Las Vegas are taking part, with programs on New Year's Eve and New Year's Day. Some are easy and free with park admission, a couple are real hikes, and two need you to register ahead of time. Here's the whole local list, with times and fees, straight from the state's event pages."
+        lead="If your idea of New Year's in Las Vegas doesn't involve the Strip, Nevada State Parks has a better plan. Every year the state runs First Day Hikes, guided walks meant to get people outside to start the year. The weather has cut this year's list down. Here's what's canceled, what was still on as of Dec. 31, and the times and fees from the state's event pages."
       />
+
+      <StorySection muted heading="Update, Dec. 31: three hikes are canceled">
+        <p className="text-body-lg text-lvinit-warmgray">
+          The state canceled these because of potentially hazardous weather in
+          the forecast:
+        </p>
+        <ul className="mt-5 list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
+          <li>
+            <Ext href={SRC.iafMidnight}>Ice Age Fossils midnight hike</Ext>,
+            Dec. 31.
+          </li>
+          <li>
+            <Ext href={SRC.iafAfternoon}>Ice Age Fossils afternoon hike</Ext>,
+            Jan. 1.
+          </li>
+          <li>
+            <Ext href={SRC.smr}>Spring Mountain Ranch hike</Ext>, Jan. 1.
+          </li>
+        </ul>
+        <p className="mt-5 text-body-lg text-lvinit-warmgray">
+          When we checked early in the afternoon on Dec. 31, Valley of
+          Fire&rsquo;s{" "}
+          <Ext href={SRC.vofVolunteer}>volunteer-led hikes</Ext> were still
+          listed for Jan. 1. That page says rain alone won&rsquo;t cancel them,
+          but lightning, a flash flood risk or moderate to heavy downpours will.
+          Check it again before you drive out. The advanced off-trail hike there
+          is full.
+        </p>
+      </StorySection>
+
 
       <StorySection heading="The short version">
         <ul className="list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
           <li>
-            <span className="text-lvinit-black">Most unusual:</span> the Ice
-            Age Fossils midnight hike in North Las Vegas on New Year&rsquo;s
-            Eve. It&rsquo;s capped at 30 people and you must register.
-          </li>
-          <li>
             <span className="text-lvinit-black">Most choice:</span> Valley of
             Fire on Jan. 1, with six volunteer-led hikes through the day (no
-            sign-up) plus one advanced off-trail hike (sign-up required).
+            sign-up). The separate advanced off-trail hike is full.
           </li>
           <li>
             <span className="text-lvinit-black">Easiest with kids:</span> the
-            Ice Age Fossils afternoon walk on Jan. 1, or the Fallout scavenger
-            hunt at the Old Fort downtown on Dec. 31.
-          </li>
-          <li>
-            <span className="text-lvinit-black">Closest to Red Rock:</span> a
-            1-mile loop around Lake Harriet at Spring Mountain Ranch on Jan.
-            1. Registration required.
+            Fallout scavenger hunt at the Old Fort downtown, noon to 3 p.m. on
+            Dec. 31.
           </li>
           <li>
             <span className="text-lvinit-black">Cost:</span> the programs are
@@ -186,9 +210,8 @@ export default function FirstDayHikes2027Page() {
             to $10 a car ($15 for non-Nevada plates).
           </li>
           <li>
-            <span className="text-lvinit-black">Dogs:</span> no pets at Ice
-            Age Fossils, the Old Fort, Spring Mountain Ranch or the advanced
-            Valley of Fire hike. The Valley of Fire volunteer hikes allow
+            <span className="text-lvinit-black">Dogs:</span> no pets at
+            the Old Fort. The Valley of Fire volunteer hikes allow
             them, per the state&rsquo;s listing.
           </li>
         </ul>
@@ -196,41 +219,13 @@ export default function FirstDayHikes2027Page() {
 
       <StorySection muted heading="New Year's Eve, Thursday, Dec. 31">
         <h3 className="font-display text-subhead font-bold text-lvinit-black">
-          Ice Age Fossils State Park: Midnight Hike
+          Canceled: Ice Age Fossils State Park: Midnight Hike
         </h3>
         <p className="mt-4 text-body-lg text-lvinit-warmgray">
-          This is the one I&rsquo;d jump on first. You walk the Big Dig Trail
-          at night and count down to midnight at the Camp Site shade structure
-          along the trail. The park is at 8660 N. Decatur Blvd. in North Las
-          Vegas, where you can walk through trenches dug by earlier fossil
-          expeditions.
+          The state called this one off because of the forecast. Don&rsquo;t head to
+          the park tonight.{" "}
+          <Ext href={SRC.iafMidnight}>Event page</Ext>.
         </p>
-        <ul className="mt-5 list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
-          <li>10:30 p.m. to 12:30 a.m., meeting at the visitor center.</li>
-          <li>
-            You have to arrive between 10:15 and 10:45 p.m. The park says the
-            gates close outside that window.
-          </li>
-          <li>
-            Registration is required and capped at the first 30 people.
-            It closes when it fills or at noon Dec. 31, whichever comes
-            first. Unregistered walk-ups get turned away.{" "}
-            <Ext href={SRC.iafMidnight}>Event page and sign-up form</Ext>.
-          </li>
-          <li>
-            About 2 miles on uneven, gravelly ground with some steps and
-            steep slopes.
-          </li>
-          <li>
-            Bring flashlights, at least one for every two people. The park
-            prefers red lights because they&rsquo;re easier on wildlife, and
-            says UV lights are welcome. Bring warm layers and a blanket, too.
-          </li>
-          <li>
-            $3 a person, kids 12 and under free. The museum is closed for
-            this one, but the gift shop and restrooms are open at check-in.
-          </li>
-        </ul>
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
           Old Las Vegas Mormon Fort: Cool Birds and Hot Drinks
@@ -321,63 +316,29 @@ export default function FirstDayHikes2027Page() {
         </p>
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
-          Valley of Fire State Park: Advanced Off-Trail Hike
+          Valley of Fire State Park: Advanced Off-Trail Hike (Full)
         </h3>
         <p className="mt-4 text-body-lg text-lvinit-warmgray">
-          A separate hike led by park staff to features most visitors never
-          see. This is the hard one.
+          All the spots on this 9 a.m. staff-led hike are taken. The park is
+          pointing people to the volunteer-led hikes above instead.{" "}
+          <Ext href={SRC.vofAdvanced}>Event page</Ext>.
         </p>
-        <ul className="mt-5 list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
-          <li>9 a.m. The meeting spot goes only to registered hikers.</li>
-          <li>
-            About 3.5 miles on sandy, rocky terrain with a lot of elevation
-            gain. The park is clear that you need to know your own limits.
-          </li>
-          <li>
-            Registration is required by email to the park interpreter. The
-            address is on the <Ext href={SRC.vofAdvanced}>event page</Ext>,
-            and the park says it will update the page when the hike fills.
-          </li>
-          <li>Park entry is $10 a vehicle, or $15 for non-Nevada plates.</li>
-        </ul>
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
-          Spring Mountain Ranch State Park: Lake Harriet Loop
+          Canceled: Spring Mountain Ranch State Park: Lake Harriet Loop
         </h3>
         <p className="mt-4 text-body-lg text-lvinit-warmgray">
-          Spring Mountain Ranch sits off State Route 159 (6375 Hwy. 159) on
-          the Red Rock side of the valley. Park staff will lead a 1-mile loop
-          around Lake Harriet and talk about the ranch&rsquo;s history.
+          This 9 a.m. guided walk is off because of the forecast.{" "}
+          <Ext href={SRC.smr}>Event page</Ext>.
         </p>
-        <ul className="mt-5 list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
-          <li>9 a.m. The meeting spot goes to registered hikers.</li>
-          <li>Moderate, with a little elevation gain and small obstacles.</li>
-          <li>
-            Registration is required through the form on the{" "}
-            <Ext href={SRC.smr}>event page</Ext>.
-          </li>
-          <li>Park entry is $10 a vehicle, or $15 for non-Nevada plates.</li>
-        </ul>
 
         <h3 className="mt-10 font-display text-subhead font-bold text-lvinit-black">
-          Ice Age Fossils State Park: Afternoon Hike
+          Canceled: Ice Age Fossils State Park: Afternoon Hike
         </h3>
         <p className="mt-4 text-body-lg text-lvinit-warmgray">
-          If midnight is too late, this is the daytime version. A guided walk
-          along the Las Vegas Wash Trail, with staff explaining what lived
-          here during the Ice Age.
+          The 11:45 a.m. walk is off for the same reason.{" "}
+          <Ext href={SRC.iafAfternoon}>Event page</Ext>.
         </p>
-        <ul className="mt-5 list-disc space-y-3 pl-5 text-body-lg text-lvinit-warmgray">
-          <li>11:45 a.m., meeting at the visitor center.</li>
-          <li>
-            About 1.5 miles on uneven, gravelly ground with some steps and
-            steep slopes.
-          </li>
-          <li>
-            No registration. $3 a person, kids 12 and under free.{" "}
-            <Ext href={SRC.iafAfternoon}>Event page</Ext>.
-          </li>
-        </ul>
       </StorySection>
 
       <StorySection muted heading="Before you go">
