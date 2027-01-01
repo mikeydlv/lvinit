@@ -33,6 +33,8 @@ import { StoryPage, StoryLede, StorySection } from "@/components/story";
 //   Kahre 7887 W Gowan Rd 89129; Eisenberg 7770 W Delhi Ave 89129; McCall 800
 //   E Carey Ave, Cahlan 2801 Fort Sumter Dr, Bridger 2505 N Bruce St, all
 //   North Las Vegas 89030; Sewell and Brown, Henderson 89015.
+// UPDATE 2027-01-01: Jan. 6 work session, possible action (KSNV, Dec 30, read).
+//   The Dec. 2 outcome was not checked, so none is stated.
 // MUST NOT CLAIM / OMITTED: that anything is approved or final; a vote date;
 // the full 19/8 lists (Draft Options PDF not read); the meeting room (KSNV
 // only); public-comment procedure specifics; locations for Molasky, Leavitt,
@@ -60,6 +62,8 @@ const KELLY_URL =
   "https://www.ccsd.net/about/newsroom/new-details/~board/ccsd-newsroom/post/ccsd-breaks-ground-on-new-matt-kelly-elementary-school-campus";
 const KSNV_URL =
   "https://news3lv.com/news/local/ccsd-recommends-consolidating-six-schools-in-37-billion-facility-plan";
+const JAN_URL =
+  "https://news3lv.com/news/local/clark-county-school-consolidation-plan-returning-discussion-ccsd-trustees-board-work-session-las-vegas-education-westside-nevada-facilities";
 const linkCls =
   "text-lvinit-blue underline underline-offset-4 decoration-transparent hover:decoration-lvinit-blue";
 const extCls = "text-lvinit-blue underline underline-offset-4";
@@ -70,14 +74,14 @@ const meta: StoryMeta = {
   title: "CCSD Facility Master Plan: School Consolidations & Rebuilds | LVINIT",
   headline: TITLE,
   description:
-    "CCSD's draft facility plan would spend $3.7B to renovate 19 schools, replace 8 and consolidate 6. Here are the named schools by area and year, what's not decided, and the Dec. 2 board work session.",
+    "CCSD's draft facility plan would spend $3.7B to renovate 19 schools, replace 8 and consolidate 6. Here are the named schools by area and year, what's not decided, and the Jan. 6 board work session.",
   path: PATH,
   image: HERO,
   imageWidth: 1672,
   imageHeight: 941,
   imageAlt: HERO_ALT,
   datePublished: "2026-11-24",
-  dateModified: "2026-11-26",
+  dateModified: "2027-01-01",
   author: "LVINIT Editorial",
   breadcrumbs: [
     { name: "Home", path: "/" },
@@ -133,7 +137,7 @@ export default function CcsdFacilityMasterPlanPage() {
     >
       <StoryLede
         kicker="Neighborhoods & Living"
-        lead="The Clark County School District has released the first recommendations from its Facility Master Plan. The draft would spend $3.7 billion in restricted bond money to renovate 19 schools, replace eight and consolidate six, with the changes phased in from the 2027-28 school year through 2029-30. None of it is final. The Board of School Trustees is scheduled to discuss the recommendations at a work session on Wednesday, Dec. 2, at 4 p.m."
+        lead="The Clark County School District has released the first recommendations from its Facility Master Plan. The draft would spend $3.7 billion in restricted bond money to renovate 19 schools, replace eight and consolidate six, with the changes phased in from the 2027-28 school year through 2029-30. None of it is final. Update, Jan. 1: the plan goes back to the Board of School Trustees at a work session on Wednesday, Jan. 6, for discussion and possible action, News 3 reports. A Dec. 2 work session was the first one scheduled."
       />
 
       <StorySection heading="Why CCSD is doing this">
@@ -258,10 +262,9 @@ export default function CcsdFacilityMasterPlanPage() {
             for it, including mine.
           </li>
           <li>
-            <span className={strong}>A vote date.</span> Dec. 2 is a work
-            session for discussion. CCSD hasn&rsquo;t published when the board
-            would vote on a final plan, and the &ldquo;Final Plan&rdquo; is
-            still listed as coming soon.
+            <span className={strong}>A vote date.</span> The January 6
+            work session lists possible action, but we haven&rsquo;t seen a
+            date for a vote on a final plan.
           </li>
           <li>
             <span className={strong}>What happens to surplus buildings.</span>{" "}
@@ -278,8 +281,17 @@ export default function CcsdFacilityMasterPlanPage() {
           If your kids go to one of the schools above, the honest takeaway is
           that nothing changes this year or next. The earliest moves are
           proposed for fall 2027, and every piece of this can still change
-          before the board acts. The Dec. 2 work session is the first real
-          checkpoint. CCSD posts the agenda, livestream and public comment
+          before the board acts. The next date to watch is the January 6 work
+          session, where{" "}
+          <a
+            href={JAN_URL}
+            className={extCls}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            News 3 reports
+          </a>{" "}
+          trustees could take action. CCSD posts the agenda, livestream and public comment
           details through its board meeting portal at ccsd.net.
         </p>
         <p className={`mt-5 ${pCls}`}>
@@ -321,7 +333,7 @@ export default function CcsdFacilityMasterPlanPage() {
         <p className={`mt-5 ${pCls}`}>
           The photo at the top is a general school scene, not one of the
           campuses named in the plan. We&rsquo;ll update this after the
-          Dec. 2 work session.
+          January 6 work session.
         </p>
       </StorySection>
 

@@ -245,6 +245,24 @@ export type Guide = {
  */
 export const guides: Guide[] = [
   {
+    slug: "csn-medical-education-training-center-las-vegas-medical-district",
+    title: "A Medical Job Training Center With Childcare Is Planned Near UMC",
+    dek: "CSN and the city want to build it at Shadow Lane and Wellness Way. What's planned, which jobs it would train for, who's paying, and what isn't set yet.",
+    byline: "LVINIT Editorial",
+    date: "January 2027",
+    publishedAt: "2027-01-01",
+    category: "Local Feature",
+    // Built by the LVINIT Daily Publisher from Local Radar fallback #1,
+    // LR-CSN-MEDICAL-EDUCATION-TRAINING-CENTER. No first-party photo of the
+    // Medical District exists, so it carries a generated editorial cover.
+    //   node scripts/generate-guide-cover.mjs --slug csn-medical-education-training-center-las-vegas-medical-district \
+    //     --category "Local Feature" --subject "Medical Training" \
+    //     --out csn-medical-training-center-las-vegas-editorial-cover.webp
+    image: "/images/covers/csn-medical-training-center-las-vegas-editorial-cover.webp",
+    imageMode: "editorial-cover",
+    href: "/guides/csn-medical-education-training-center-las-vegas-medical-district",
+  },
+  {
     slug: "las-vegas-sewer-rates-increase-january-2027",
     title: "Las Vegas Sewer Bills Go Up Jan. 1. Here's Who Pays",
     dek: "City of Las Vegas sewer fees rise 8.2%, or $30.06 a year for a house without a pool. How to tell if it applies to you, and the rebate for homeowners 60 and older.",
