@@ -279,6 +279,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${BASE_URL}/guides/csn-medical-education-training-center-las-vegas-medical-district`,
+      lastModified: new Date("2027-01-01"),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${BASE_URL}/guides/las-vegas-sewer-rates-increase-january-2027`,
       lastModified: new Date("2026-12-31"),
       changeFrequency: "monthly",
@@ -490,7 +496,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${BASE_URL}/guides/ccsd-facility-master-plan-school-consolidations-las-vegas`,
-      lastModified: new Date("2026-11-26"),
+      lastModified: new Date("2027-01-01"),
       changeFrequency: "monthly",
       priority: 0.7,
     },
